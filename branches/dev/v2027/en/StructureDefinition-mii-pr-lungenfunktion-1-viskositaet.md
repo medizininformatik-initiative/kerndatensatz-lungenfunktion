@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-1-viskositaet | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_Lungenfunktion_1_Viskositaet |
+| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_1_Viskositaet |
 
  
 The profile describes a observation for testing of lungfunction. 
@@ -45,7 +45,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -186,7 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

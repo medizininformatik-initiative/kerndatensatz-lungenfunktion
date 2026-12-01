@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_DLCO |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_DLCO |
 
  
 Dieses Profil beschreibt die Messung der Diffusionskapazität von Kohlenstoffmonoxid. 
@@ -226,7 +226,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="2ee53a69-49ce-4a67-9e81-c3126eef8b27"/>
+  <id value="c926d7f7-5b8a-4463-8cb0-e877073718a4"/>
   <meta>
-    <lastUpdated value="2026-11-25T14:01:33.847+00:00"/>
+    <lastUpdated value="2026-12-01T13:53:32.017+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -150,7 +150,7 @@
         <title value="MII VS Lufu LNC DLCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -159,8 +159,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e9a8ac29-faea-40f2-b8ac-72e59fad4982"/>
-          <timestamp value="2026-11-25T14:11:47+00:00"/>
+          <identifier value="urn:uuid:b53a1331-b539-4cd6-b665-33e631214b31"/>
+          <timestamp value="2026-12-01T14:00:32+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -372,7 +372,7 @@
         <title value="MII VS Lufu LNC DLCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -381,8 +381,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e9a8ac29-faea-40f2-b8ac-72e59fad4982"/>
-          <timestamp value="2026-11-25T14:11:47+00:00"/>
+          <identifier value="urn:uuid:b53a1331-b539-4cd6-b665-33e631214b31"/>
+          <timestamp value="2026-12-01T14:00:32+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -594,7 +594,7 @@
         <title value="MII VS Lufu LNC DLCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -603,8 +603,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:91bb79e7-c574-43a0-99bb-625fe3daa999"/>
-          <timestamp value="2026-11-25T14:11:49+00:00"/>
+          <identifier value="urn:uuid:daaf468b-9e83-408d-ac66-ab981a05d7fe"/>
+          <timestamp value="2026-12-01T14:00:34+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -791,7 +791,7 @@
         <title value="MII VS Lufu LNC DLCOc"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -800,8 +800,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3051b1c4-2fa5-47a8-879b-98dab3844837"/>
-          <timestamp value="2026-11-25T14:11:49+00:00"/>
+          <identifier value="urn:uuid:2f3eff6e-368c-47a0-82b9-a57468d25ff8"/>
+          <timestamp value="2026-12-01T14:00:34+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -988,7 +988,7 @@
         <title value="MII VS Lufu LNC DLCOc"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -997,8 +997,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3051b1c4-2fa5-47a8-879b-98dab3844837"/>
-          <timestamp value="2026-11-25T14:11:49+00:00"/>
+          <identifier value="urn:uuid:2f3eff6e-368c-47a0-82b9-a57468d25ff8"/>
+          <timestamp value="2026-12-01T14:00:34+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1185,7 +1185,7 @@
         <title value="MII VS Lufu LNC DLCOc"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1194,8 +1194,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4cf3fb85-2ebd-4cb3-885b-16086771349b"/>
-          <timestamp value="2026-11-25T14:11:51+00:00"/>
+          <identifier value="urn:uuid:f562d43d-9094-43e8-9f83-4d1552bd488c"/>
+          <timestamp value="2026-12-01T14:00:35+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1378,7 +1378,7 @@
         <title value="MII VS Lufu LNC FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1387,8 +1387,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c00fbc1c-ab37-48ac-a95e-7293121e0d8a"/>
-          <timestamp value="2026-11-25T14:11:53+00:00"/>
+          <identifier value="urn:uuid:fd251564-d440-4cb0-b7ef-9c58445579af"/>
+          <timestamp value="2026-12-01T14:00:38+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1575,7 +1575,7 @@
         <title value="MII VS Lufu LNC FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1584,8 +1584,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c00fbc1c-ab37-48ac-a95e-7293121e0d8a"/>
-          <timestamp value="2026-11-25T14:11:53+00:00"/>
+          <identifier value="urn:uuid:fd251564-d440-4cb0-b7ef-9c58445579af"/>
+          <timestamp value="2026-12-01T14:00:38+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1772,7 +1772,7 @@
         <title value="MII VS Lufu LNC FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1781,8 +1781,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:16aaf904-ff3d-49ff-9205-49444c73edb3"/>
-          <timestamp value="2026-11-25T14:11:54+00:00"/>
+          <identifier value="urn:uuid:cabf3bb6-3e81-4d37-90fb-6c23814d65a0"/>
+          <timestamp value="2026-12-01T14:00:39+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2525,7 +2525,7 @@
         <title value="MII VS Lufu LNC FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2534,8 +2534,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0bb9a215-3c6b-43b4-94b6-bb92f33787b2"/>
-          <timestamp value="2026-11-25T14:11:55+00:00"/>
+          <identifier value="urn:uuid:68d0dc14-eb7a-4ac0-b284-fa799e3d1d23"/>
+          <timestamp value="2026-12-01T14:00:40+00:00"/>
           <total value="32"/>
           <offset value="0"/>
           <parameter>
@@ -3422,7 +3422,7 @@
         <title value="MII VS Lufu LNC FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3431,8 +3431,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0bb9a215-3c6b-43b4-94b6-bb92f33787b2"/>
-          <timestamp value="2026-11-25T14:11:55+00:00"/>
+          <identifier value="urn:uuid:68d0dc14-eb7a-4ac0-b284-fa799e3d1d23"/>
+          <timestamp value="2026-12-01T14:00:40+00:00"/>
           <total value="32"/>
           <offset value="0"/>
           <parameter>
@@ -4319,7 +4319,7 @@
         <title value="MII VS Lufu LNC FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4328,8 +4328,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3ffbfa47-27eb-42b8-a793-2b271182bcda"/>
-          <timestamp value="2026-11-25T14:11:56+00:00"/>
+          <identifier value="urn:uuid:806f4408-bc2d-4c10-8281-6e2025feb54f"/>
+          <timestamp value="2026-12-01T14:00:41+00:00"/>
           <total value="32"/>
           <offset value="0"/>
           <parameter>
@@ -4684,7 +4684,7 @@
         <title value="MII VS Lufu LNC FRC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4693,8 +4693,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:724dd555-1598-43e0-88b8-934442949630"/>
-          <timestamp value="2026-11-25T14:11:57+00:00"/>
+          <identifier value="urn:uuid:a4f5a39d-3a77-4636-8921-b0cf62377936"/>
+          <timestamp value="2026-12-01T14:00:42+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -4956,7 +4956,7 @@
         <title value="MII VS Lufu LNC FRC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4965,8 +4965,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:724dd555-1598-43e0-88b8-934442949630"/>
-          <timestamp value="2026-11-25T14:11:57+00:00"/>
+          <identifier value="urn:uuid:a4f5a39d-3a77-4636-8921-b0cf62377936"/>
+          <timestamp value="2026-12-01T14:00:42+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -5228,7 +5228,7 @@
         <title value="MII VS Lufu LNC FRC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5237,8 +5237,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cf3278cd-172d-447b-994a-d1f6a07155ad"/>
-          <timestamp value="2026-11-25T14:11:59+00:00"/>
+          <identifier value="urn:uuid:a780f027-6c20-4fcf-b3e1-f967ecc5c0fb"/>
+          <timestamp value="2026-12-01T14:00:43+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -5573,7 +5573,7 @@
         <title value="MII VS Lufu LNC Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5582,8 +5582,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f66f96ae-b002-48be-876f-fa9bbe465b24"/>
-          <timestamp value="2026-11-25T14:12:00+00:00"/>
+          <identifier value="urn:uuid:204e28fa-a07d-4705-8d72-784239c8e245"/>
+          <timestamp value="2026-12-01T14:00:44+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -5945,7 +5945,7 @@
         <title value="MII VS Lufu LNC Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5954,8 +5954,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f66f96ae-b002-48be-876f-fa9bbe465b24"/>
-          <timestamp value="2026-11-25T14:12:00+00:00"/>
+          <identifier value="urn:uuid:204e28fa-a07d-4705-8d72-784239c8e245"/>
+          <timestamp value="2026-12-01T14:00:44+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -6317,7 +6317,7 @@
         <title value="MII VS Lufu LNC Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6326,8 +6326,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:924ee831-ca37-44d9-9d47-c576e725697f"/>
-          <timestamp value="2026-11-25T14:12:01+00:00"/>
+          <identifier value="urn:uuid:c8e61431-8f4c-4014-bc48-b2253326e98c"/>
+          <timestamp value="2026-12-01T14:00:45+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -6678,7 +6678,7 @@
         <title value="MII VS Lufu LNC Inspiratory Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6687,8 +6687,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9e0a123e-02d3-4802-b164-a68c9f2995c0"/>
-          <timestamp value="2026-11-25T14:12:02+00:00"/>
+          <identifier value="urn:uuid:cf9b6ef6-925e-4296-9e08-c7087f404641"/>
+          <timestamp value="2026-12-01T14:00:46+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -7050,7 +7050,7 @@
         <title value="MII VS Lufu LNC Inspiratory Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7059,8 +7059,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9e0a123e-02d3-4802-b164-a68c9f2995c0"/>
-          <timestamp value="2026-11-25T14:12:02+00:00"/>
+          <identifier value="urn:uuid:cf9b6ef6-925e-4296-9e08-c7087f404641"/>
+          <timestamp value="2026-12-01T14:00:46+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -7422,7 +7422,7 @@
         <title value="MII VS Lufu LNC Inspiratory Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7431,8 +7431,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ecfa4774-3445-40c6-87ad-04953e91750c"/>
-          <timestamp value="2026-11-25T14:12:03+00:00"/>
+          <identifier value="urn:uuid:075b230a-f905-4311-b301-ad45c2ff9a3a"/>
+          <timestamp value="2026-12-01T14:00:47+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -7663,7 +7663,7 @@
         <title value="MII VS Lufu LNC IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7672,8 +7672,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:026abdda-e280-4d1d-bd7d-460372129aeb"/>
-          <timestamp value="2026-11-25T14:12:04+00:00"/>
+          <identifier value="urn:uuid:8c18af79-dd90-42eb-8775-b9f0b675004a"/>
+          <timestamp value="2026-12-01T14:00:48+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -7885,7 +7885,7 @@
         <title value="MII VS Lufu LNC IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7894,8 +7894,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:026abdda-e280-4d1d-bd7d-460372129aeb"/>
-          <timestamp value="2026-11-25T14:12:04+00:00"/>
+          <identifier value="urn:uuid:8c18af79-dd90-42eb-8775-b9f0b675004a"/>
+          <timestamp value="2026-12-01T14:00:48+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -8107,7 +8107,7 @@
         <title value="MII VS Lufu LNC IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8116,8 +8116,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:99d05002-ae0d-4853-b7c6-46d7b5a76174"/>
-          <timestamp value="2026-11-25T14:12:05+00:00"/>
+          <identifier value="urn:uuid:572d6480-ced7-491a-b506-b34a4c679109"/>
+          <timestamp value="2026-12-01T14:00:49+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -8344,7 +8344,7 @@
         <title value="MII VS Lufu LNC KCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8353,8 +8353,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:408c463d-7c33-4384-a8c1-f38964357762"/>
-          <timestamp value="2026-11-25T14:12:05+00:00"/>
+          <identifier value="urn:uuid:714542d5-9518-46ae-8df4-07d06fb4f370"/>
+          <timestamp value="2026-12-01T14:00:50+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -8591,7 +8591,7 @@
         <title value="MII VS Lufu LNC KCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8600,8 +8600,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:408c463d-7c33-4384-a8c1-f38964357762"/>
-          <timestamp value="2026-11-25T14:12:05+00:00"/>
+          <identifier value="urn:uuid:714542d5-9518-46ae-8df4-07d06fb4f370"/>
+          <timestamp value="2026-12-01T14:00:50+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -8838,7 +8838,7 @@
         <title value="MII VS Lufu LNC KCO"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8847,8 +8847,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:42feef01-0d26-497a-be22-9339bfd09000"/>
-          <timestamp value="2026-11-25T14:12:06+00:00"/>
+          <identifier value="urn:uuid:0d3f78ef-6ef7-43a3-a8c2-d8851123bcca"/>
+          <timestamp value="2026-12-01T14:00:51+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -9139,7 +9139,7 @@
         <title value="MII VS Lufu LNC MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9148,8 +9148,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1cb0bf2b-9100-4039-85ae-bab776ab9195"/>
-          <timestamp value="2026-11-25T14:12:09+00:00"/>
+          <identifier value="urn:uuid:63c328b0-2192-4972-8440-584d04329622"/>
+          <timestamp value="2026-12-01T14:00:53+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -9461,7 +9461,7 @@
         <title value="MII VS Lufu LNC MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9470,8 +9470,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1cb0bf2b-9100-4039-85ae-bab776ab9195"/>
-          <timestamp value="2026-11-25T14:12:09+00:00"/>
+          <identifier value="urn:uuid:63c328b0-2192-4972-8440-584d04329622"/>
+          <timestamp value="2026-12-01T14:00:53+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -9783,7 +9783,7 @@
         <title value="MII VS Lufu LNC MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9792,8 +9792,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0639c9e0-64dc-4b37-91c8-14c0b5bc2678"/>
-          <timestamp value="2026-11-25T14:12:10+00:00"/>
+          <identifier value="urn:uuid:e36a8638-e7e5-4026-a12d-106eceab8832"/>
+          <timestamp value="2026-12-01T14:00:55+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -26416,7 +26416,7 @@
         <title value="MII VS Lufu LNC Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -26425,8 +26425,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:706afd49-ec9b-43d5-b4c8-79bb0b94d021"/>
-          <timestamp value="2026-11-25T14:11:36+00:00"/>
+          <identifier value="urn:uuid:3dba5e1b-4fd3-4081-ac2f-7e7ad72733f2"/>
+          <timestamp value="2026-12-01T14:00:20+00:00"/>
           <total value="825"/>
           <offset value="0"/>
           <parameter>
@@ -47138,7 +47138,7 @@
         <title value="MII VS Lufu LNC Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -47147,8 +47147,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:706afd49-ec9b-43d5-b4c8-79bb0b94d021"/>
-          <timestamp value="2026-11-25T14:11:36+00:00"/>
+          <identifier value="urn:uuid:3dba5e1b-4fd3-4081-ac2f-7e7ad72733f2"/>
+          <timestamp value="2026-12-01T14:00:20+00:00"/>
           <total value="825"/>
           <offset value="0"/>
           <parameter>
@@ -67860,7 +67860,7 @@
         <title value="MII VS Lufu LNC Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -67869,8 +67869,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d2ed35ca-305d-4b8f-9f26-87624050fdb7"/>
-          <timestamp value="2026-11-25T14:11:39+00:00"/>
+          <identifier value="urn:uuid:df00aa63-07c3-482c-b929-514d3fc93a83"/>
+          <timestamp value="2026-12-01T14:00:22+00:00"/>
           <total value="825"/>
           <offset value="0"/>
           <parameter>
@@ -71517,7 +71517,7 @@
         <title value="MII VS Lufu LNC PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -71526,8 +71526,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5046db56-2a5b-407a-94e9-17f1cc19c2ab"/>
-          <timestamp value="2026-11-25T14:12:12+00:00"/>
+          <identifier value="urn:uuid:546236f7-77e3-4665-bc81-13420ca25dbd"/>
+          <timestamp value="2026-12-01T14:00:57+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -71939,7 +71939,7 @@
         <title value="MII VS Lufu LNC PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -71948,8 +71948,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5046db56-2a5b-407a-94e9-17f1cc19c2ab"/>
-          <timestamp value="2026-11-25T14:12:12+00:00"/>
+          <identifier value="urn:uuid:546236f7-77e3-4665-bc81-13420ca25dbd"/>
+          <timestamp value="2026-12-01T14:00:57+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -72361,7 +72361,7 @@
         <title value="MII VS Lufu LNC PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -72370,8 +72370,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bcd1ced1-4822-4e32-a5ef-85bfca1c1250"/>
-          <timestamp value="2026-11-25T14:12:13+00:00"/>
+          <identifier value="urn:uuid:5b52662d-b9d9-46b9-82d5-7b2715d825bd"/>
+          <timestamp value="2026-12-01T14:00:58+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -72690,7 +72690,7 @@
         <title value="MII VS Lufu LNC R"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -72699,8 +72699,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5333cc76-f77d-46e3-aa1c-164d264c21f2"/>
-          <timestamp value="2026-11-25T14:12:19+00:00"/>
+          <identifier value="urn:uuid:06de52b2-298e-4751-97f6-f48d07fbaa7d"/>
+          <timestamp value="2026-12-01T14:01:03+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -73012,7 +73012,7 @@
         <title value="MII VS Lufu LNC R"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -73021,8 +73021,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5333cc76-f77d-46e3-aa1c-164d264c21f2"/>
-          <timestamp value="2026-11-25T14:12:19+00:00"/>
+          <identifier value="urn:uuid:06de52b2-298e-4751-97f6-f48d07fbaa7d"/>
+          <timestamp value="2026-12-01T14:01:03+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -73334,7 +73334,7 @@
         <title value="MII VS Lufu LNC R"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -73343,8 +73343,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:db5afaa9-8ef0-4383-8ad5-c3329669d5a1"/>
-          <timestamp value="2026-11-25T14:12:20+00:00"/>
+          <identifier value="urn:uuid:c95c30af-838b-4aef-93b6-7b897bbe87ea"/>
+          <timestamp value="2026-12-01T14:01:04+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -73527,7 +73527,7 @@
         <title value="MII VS Lufu LNC RV TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -73536,8 +73536,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:15651d0c-4267-489d-919f-441ad3181ff7"/>
-          <timestamp value="2026-11-25T14:12:20+00:00"/>
+          <identifier value="urn:uuid:4a9aa80d-3776-4cd6-a26d-4cfaee366e0e"/>
+          <timestamp value="2026-12-01T14:01:05+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -73699,7 +73699,7 @@
         <title value="MII VS Lufu LNC RV TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -73708,8 +73708,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:15651d0c-4267-489d-919f-441ad3181ff7"/>
-          <timestamp value="2026-11-25T14:12:20+00:00"/>
+          <identifier value="urn:uuid:4a9aa80d-3776-4cd6-a26d-4cfaee366e0e"/>
+          <timestamp value="2026-12-01T14:01:05+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -73871,7 +73871,7 @@
         <title value="MII VS Lufu LNC RV TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -73880,8 +73880,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ebd040e0-3d58-4d38-b5ce-627e6252973c"/>
-          <timestamp value="2026-11-25T14:12:21+00:00"/>
+          <identifier value="urn:uuid:3bfa0c45-0fc3-4747-9be0-ae07fcc7f507"/>
+          <timestamp value="2026-12-01T14:01:06+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -74120,7 +74120,7 @@
         <title value="MII VS Lufu LNC RV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -74129,8 +74129,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ca8845b2-bcdf-4d64-bba9-e44f5918095e"/>
-          <timestamp value="2026-11-25T14:12:21+00:00"/>
+          <identifier value="urn:uuid:a37dd14e-a27d-4204-9b0e-2a6998fbce49"/>
+          <timestamp value="2026-12-01T14:01:06+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -74392,7 +74392,7 @@
         <title value="MII VS Lufu LNC RV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -74401,8 +74401,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ca8845b2-bcdf-4d64-bba9-e44f5918095e"/>
-          <timestamp value="2026-11-25T14:12:21+00:00"/>
+          <identifier value="urn:uuid:a37dd14e-a27d-4204-9b0e-2a6998fbce49"/>
+          <timestamp value="2026-12-01T14:01:06+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -74664,7 +74664,7 @@
         <title value="MII VS Lufu LNC RV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -74673,8 +74673,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d82e2f08-7967-4da9-9725-ac9585f79dfc"/>
-          <timestamp value="2026-11-25T14:12:23+00:00"/>
+          <identifier value="urn:uuid:df4a57fc-0e00-4036-a601-b4d199544755"/>
+          <timestamp value="2026-12-01T14:01:07+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -74869,7 +74869,7 @@
         <title value="MII VS Lufu LNC sR eff"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -74878,8 +74878,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:70ac055f-5119-4fd8-933a-e3f0546045fa"/>
-          <timestamp value="2026-11-25T14:12:15+00:00"/>
+          <identifier value="urn:uuid:e490d527-be0c-421f-be3f-e49cf9863396"/>
+          <timestamp value="2026-12-01T14:01:00+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -75066,7 +75066,7 @@
         <title value="MII VS Lufu LNC sR eff"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -75075,8 +75075,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:70ac055f-5119-4fd8-933a-e3f0546045fa"/>
-          <timestamp value="2026-11-25T14:12:15+00:00"/>
+          <identifier value="urn:uuid:e490d527-be0c-421f-be3f-e49cf9863396"/>
+          <timestamp value="2026-12-01T14:01:00+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -75263,7 +75263,7 @@
         <title value="MII VS Lufu LNC sR eff"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -75272,8 +75272,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fa8e468e-8875-47b8-8000-161c8e457ad8"/>
-          <timestamp value="2026-11-25T14:12:17+00:00"/>
+          <identifier value="urn:uuid:28a9ab6f-aaf2-4622-aa98-3f8882b04964"/>
+          <timestamp value="2026-12-01T14:01:01+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -75456,7 +75456,7 @@
         <title value="MII VS Lufu LNC sR"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -75465,8 +75465,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:eca7df9e-e706-422a-af47-3895ba773147"/>
-          <timestamp value="2026-11-25T14:12:17+00:00"/>
+          <identifier value="urn:uuid:2aa69bbe-64c9-4057-8779-155552cf87d4"/>
+          <timestamp value="2026-12-01T14:01:02+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -75653,7 +75653,7 @@
         <title value="MII VS Lufu LNC sR"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -75662,8 +75662,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:eca7df9e-e706-422a-af47-3895ba773147"/>
-          <timestamp value="2026-11-25T14:12:17+00:00"/>
+          <identifier value="urn:uuid:2aa69bbe-64c9-4057-8779-155552cf87d4"/>
+          <timestamp value="2026-12-01T14:01:02+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -75850,7 +75850,7 @@
         <title value="MII VS Lufu LNC sR"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -75859,8 +75859,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ce5ffe2e-8a6f-4e1c-b222-4b13c140e158"/>
-          <timestamp value="2026-11-25T14:12:18+00:00"/>
+          <identifier value="urn:uuid:a42411a7-8bef-4386-b9ae-81866937790a"/>
+          <timestamp value="2026-12-01T14:01:03+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -76183,7 +76183,7 @@
         <title value="MII VS Lufu LNC TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -76192,8 +76192,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cc321896-2e0c-461f-8a01-bd8a35389433"/>
-          <timestamp value="2026-11-25T14:12:25+00:00"/>
+          <identifier value="urn:uuid:c303a8d4-dde3-4aab-b409-6a58b10f183d"/>
+          <timestamp value="2026-12-01T14:01:09+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -76555,7 +76555,7 @@
         <title value="MII VS Lufu LNC TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -76564,8 +76564,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cc321896-2e0c-461f-8a01-bd8a35389433"/>
-          <timestamp value="2026-11-25T14:12:25+00:00"/>
+          <identifier value="urn:uuid:c303a8d4-dde3-4aab-b409-6a58b10f183d"/>
+          <timestamp value="2026-12-01T14:01:09+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -76927,7 +76927,7 @@
         <title value="MII VS Lufu LNC TLC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -76936,8 +76936,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d630e9ab-c42e-4ec7-baf8-437d7654a8a1"/>
-          <timestamp value="2026-11-25T14:12:26+00:00"/>
+          <identifier value="urn:uuid:2b733a9d-d9bd-4c6e-b231-21ababbd326c"/>
+          <timestamp value="2026-12-01T14:01:11+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -77268,7 +77268,7 @@
         <title value="MII VS Lufu LNC Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -77277,8 +77277,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b0ac554b-7bd7-4ac1-bf65-d038655bd6e9"/>
-          <timestamp value="2026-11-25T14:12:30+00:00"/>
+          <identifier value="urn:uuid:a24cd66f-19c2-4430-aec6-ab671575b98e"/>
+          <timestamp value="2026-12-01T14:01:14+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -77615,7 +77615,7 @@
         <title value="MII VS Lufu LNC Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -77624,8 +77624,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b0ac554b-7bd7-4ac1-bf65-d038655bd6e9"/>
-          <timestamp value="2026-11-25T14:12:30+00:00"/>
+          <identifier value="urn:uuid:a24cd66f-19c2-4430-aec6-ab671575b98e"/>
+          <timestamp value="2026-12-01T14:01:14+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -77962,7 +77962,7 @@
         <title value="MII VS Lufu LNC Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -77971,8 +77971,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:92fb674e-e09b-47fd-a0ae-090afc6179ae"/>
-          <timestamp value="2026-11-25T14:12:31+00:00"/>
+          <identifier value="urn:uuid:71935390-367c-48c2-81cd-0dc4f6683efa"/>
+          <timestamp value="2026-12-01T14:01:15+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -78279,7 +78279,7 @@
         <title value="MII VS Lufu SCT FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -78288,8 +78288,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:dfd19048-9ed0-401b-bc9c-f5efaf6f5dc6"/>
-          <timestamp value="2026-11-25T14:11:52+00:00"/>
+          <identifier value="urn:uuid:5a27c5be-017c-4246-a40d-54d843452e85"/>
+          <timestamp value="2026-12-01T14:00:37+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -78597,7 +78597,7 @@
         <title value="MII VS Lufu SCT FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -78606,8 +78606,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:dfd19048-9ed0-401b-bc9c-f5efaf6f5dc6"/>
-          <timestamp value="2026-11-25T14:11:52+00:00"/>
+          <identifier value="urn:uuid:5a27c5be-017c-4246-a40d-54d843452e85"/>
+          <timestamp value="2026-12-01T14:00:37+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -78915,7 +78915,7 @@
         <title value="MII VS Lufu SCT FEV FVC"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -78924,8 +78924,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:64ccd2f4-3794-4a80-af65-b6bccb653c93"/>
-          <timestamp value="2026-11-25T14:11:54+00:00"/>
+          <identifier value="urn:uuid:47ca5f13-f4c0-4439-99a1-316550c08f60"/>
+          <timestamp value="2026-12-01T14:00:39+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -79324,7 +79324,7 @@
         <title value="MII VS Lufu SCT FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -79333,8 +79333,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a2d6ac5-3cd3-47de-9ab9-da6824b93b61"/>
-          <timestamp value="2026-11-25T14:11:54+00:00"/>
+          <identifier value="urn:uuid:b8de80a2-247c-4892-9ef7-66422bed2e5b"/>
+          <timestamp value="2026-12-01T14:00:39+00:00"/>
           <total value="14"/>
           <offset value="0"/>
           <parameter>
@@ -79767,7 +79767,7 @@
         <title value="MII VS Lufu SCT FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -79776,8 +79776,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a2d6ac5-3cd3-47de-9ab9-da6824b93b61"/>
-          <timestamp value="2026-11-25T14:11:54+00:00"/>
+          <identifier value="urn:uuid:b8de80a2-247c-4892-9ef7-66422bed2e5b"/>
+          <timestamp value="2026-12-01T14:00:39+00:00"/>
           <total value="14"/>
           <offset value="0"/>
           <parameter>
@@ -80210,7 +80210,7 @@
         <title value="MII VS Lufu SCT FEV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -80219,8 +80219,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:af4c2474-4129-43f8-8446-cc27bfef2c2e"/>
-          <timestamp value="2026-11-25T14:11:56+00:00"/>
+          <identifier value="urn:uuid:d21dda64-ae6a-4889-ac69-1f8ee173f8ce"/>
+          <timestamp value="2026-12-01T14:00:41+00:00"/>
           <total value="14"/>
           <offset value="0"/>
           <parameter>
@@ -100359,7 +100359,7 @@
         <title value="MII VS Lufu SCT Findings"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -100368,8 +100368,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1867ac99-90f2-4be2-b5c0-3110a821a9e7"/>
-          <timestamp value="2026-11-25T14:12:36+00:00"/>
+          <identifier value="urn:uuid:333911a6-fbf1-4fea-bf5d-e2404264b531"/>
+          <timestamp value="2026-12-01T14:01:20+00:00"/>
           <total value="5103"/>
           <offset value="0"/>
           <parameter>
@@ -125452,7 +125452,7 @@
         <title value="MII VS Lufu SCT Findings"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -125461,8 +125461,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1867ac99-90f2-4be2-b5c0-3110a821a9e7"/>
-          <timestamp value="2026-11-25T14:12:36+00:00"/>
+          <identifier value="urn:uuid:333911a6-fbf1-4fea-bf5d-e2404264b531"/>
+          <timestamp value="2026-12-01T14:01:20+00:00"/>
           <total value="5103"/>
           <offset value="0"/>
           <parameter>
@@ -150545,7 +150545,7 @@
         <title value="MII VS Lufu SCT Findings"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -150554,8 +150554,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4ada4519-4ac9-474f-ac7a-4764a36ca59d"/>
-          <timestamp value="2026-11-25T14:12:37+00:00"/>
+          <identifier value="urn:uuid:f10615d0-b559-47e5-b7f8-550ad315f0ab"/>
+          <timestamp value="2026-12-01T14:01:21+00:00"/>
           <total value="5103"/>
           <offset value="0"/>
           <parameter>
@@ -154738,7 +154738,7 @@
         <title value="MII VS Lufu SCT Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -154747,8 +154747,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6f477c8f-29f3-433f-995d-17c926cb7390"/>
-          <timestamp value="2026-11-25T14:11:59+00:00"/>
+          <identifier value="urn:uuid:a3dcd316-eb0c-45fc-b6a0-b3947d2d3882"/>
+          <timestamp value="2026-12-01T14:00:43+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -154956,7 +154956,7 @@
         <title value="MII VS Lufu SCT Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -154965,8 +154965,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6f477c8f-29f3-433f-995d-17c926cb7390"/>
-          <timestamp value="2026-11-25T14:11:59+00:00"/>
+          <identifier value="urn:uuid:a3dcd316-eb0c-45fc-b6a0-b3947d2d3882"/>
+          <timestamp value="2026-12-01T14:00:43+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -155174,7 +155174,7 @@
         <title value="MII VS Lufu SCT Forced Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155183,8 +155183,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:37502159-854d-41e2-b754-ecbf338b409d"/>
-          <timestamp value="2026-11-25T14:12:01+00:00"/>
+          <identifier value="urn:uuid:cecc54f6-6666-40d9-82fb-c204cb0c6319"/>
+          <timestamp value="2026-12-01T14:00:45+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -155327,7 +155327,7 @@
         <title value="MII VS Lufu SCT IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155336,8 +155336,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1a0bd487-adc2-47b9-a54d-e67f22a88ac9"/>
-          <timestamp value="2026-11-25T14:12:03+00:00"/>
+          <identifier value="urn:uuid:de8530fd-6ecb-4986-aad7-8de960532535"/>
+          <timestamp value="2026-12-01T14:00:48+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -155470,7 +155470,7 @@
         <title value="MII VS Lufu SCT IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155479,8 +155479,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1a0bd487-adc2-47b9-a54d-e67f22a88ac9"/>
-          <timestamp value="2026-11-25T14:12:03+00:00"/>
+          <identifier value="urn:uuid:de8530fd-6ecb-4986-aad7-8de960532535"/>
+          <timestamp value="2026-12-01T14:00:48+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -155613,7 +155613,7 @@
         <title value="MII VS Lufu SCT IRV &amp; ERV"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155622,8 +155622,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0ff7e6c5-ada3-469e-92e0-fe4477dca195"/>
-          <timestamp value="2026-11-25T14:12:05+00:00"/>
+          <identifier value="urn:uuid:896d83a1-1288-4e18-a627-9861fa01b475"/>
+          <timestamp value="2026-12-01T14:00:49+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -155754,7 +155754,7 @@
         <title value="MII VS Lufu SCT Location"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155763,8 +155763,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f256e986-65e5-44ee-8d8e-c309c2faa66c"/>
-          <timestamp value="2026-11-25T14:12:37+00:00"/>
+          <identifier value="urn:uuid:a6a17d8c-03bd-4444-83ad-5c7b104f7cf2"/>
+          <timestamp value="2026-12-01T14:01:21+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -155897,7 +155897,7 @@
         <title value="MII VS Lufu SCT Location"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155906,8 +155906,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f256e986-65e5-44ee-8d8e-c309c2faa66c"/>
-          <timestamp value="2026-11-25T14:12:37+00:00"/>
+          <identifier value="urn:uuid:a6a17d8c-03bd-4444-83ad-5c7b104f7cf2"/>
+          <timestamp value="2026-12-01T14:01:21+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -156040,7 +156040,7 @@
         <title value="MII VS Lufu SCT Location"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -156049,8 +156049,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d56a2dfb-5a88-4308-98a6-8ebbd8250561"/>
-          <timestamp value="2026-11-25T14:12:38+00:00"/>
+          <identifier value="urn:uuid:91cc50bf-1fe0-4bcf-9621-474c20074c1c"/>
+          <timestamp value="2026-12-01T14:01:22+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -156281,7 +156281,7 @@
         <title value="MII VS Lufu SCT MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -156290,8 +156290,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8300d209-ad3f-4995-96e8-f21fe0bdf277"/>
-          <timestamp value="2026-11-25T14:12:08+00:00"/>
+          <identifier value="urn:uuid:a8ca53a7-d909-4703-9455-fad844c487fc"/>
+          <timestamp value="2026-12-01T14:00:53+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -156549,7 +156549,7 @@
         <title value="MII VS Lufu SCT MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -156558,8 +156558,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8300d209-ad3f-4995-96e8-f21fe0bdf277"/>
-          <timestamp value="2026-11-25T14:12:08+00:00"/>
+          <identifier value="urn:uuid:a8ca53a7-d909-4703-9455-fad844c487fc"/>
+          <timestamp value="2026-12-01T14:00:53+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -156817,7 +156817,7 @@
         <title value="MII VS Lufu SCT MEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -156826,8 +156826,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6f326ad1-347d-4452-bfb7-8e11bf8d8578"/>
-          <timestamp value="2026-11-25T14:12:10+00:00"/>
+          <identifier value="urn:uuid:c6e00ae1-b012-476d-99c5-9e432d039fbe"/>
+          <timestamp value="2026-12-01T14:00:55+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -160738,7 +160738,7 @@
         <title value="MII VS Lufu SCT Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -160747,8 +160747,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e3d0cd5e-645c-4d10-8c0d-f74bcc75822f"/>
-          <timestamp value="2026-11-25T14:11:36+00:00"/>
+          <identifier value="urn:uuid:139b521a-c0f6-401d-a038-01da9cf475e1"/>
+          <timestamp value="2026-12-01T14:00:19+00:00"/>
           <total value="190"/>
           <offset value="0"/>
           <parameter>
@@ -165581,7 +165581,7 @@
         <title value="MII VS Lufu SCT Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -165590,8 +165590,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e3d0cd5e-645c-4d10-8c0d-f74bcc75822f"/>
-          <timestamp value="2026-11-25T14:11:36+00:00"/>
+          <identifier value="urn:uuid:139b521a-c0f6-401d-a038-01da9cf475e1"/>
+          <timestamp value="2026-12-01T14:00:19+00:00"/>
           <total value="190"/>
           <offset value="0"/>
           <parameter>
@@ -170424,7 +170424,7 @@
         <title value="MII VS Lufu SCT Observable"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -170433,8 +170433,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:838fbc42-1b07-4635-8c15-16c16afaab6d"/>
-          <timestamp value="2026-11-25T14:11:39+00:00"/>
+          <identifier value="urn:uuid:2e320108-6fac-4194-bc7b-f7f21c8349b5"/>
+          <timestamp value="2026-12-01T14:00:22+00:00"/>
           <total value="190"/>
           <offset value="0"/>
           <parameter>
@@ -171537,7 +171537,7 @@
         <title value="MII VS Lufu SCT PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -171546,8 +171546,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bff82c16-fd0f-49d8-9c5e-bce6936af289"/>
-          <timestamp value="2026-11-25T14:12:11+00:00"/>
+          <identifier value="urn:uuid:67b95722-e742-449b-a372-c855e7c539aa"/>
+          <timestamp value="2026-12-01T14:00:56+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -171955,7 +171955,7 @@
         <title value="MII VS Lufu SCT PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -171964,8 +171964,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bff82c16-fd0f-49d8-9c5e-bce6936af289"/>
-          <timestamp value="2026-11-25T14:12:11+00:00"/>
+          <identifier value="urn:uuid:67b95722-e742-449b-a372-c855e7c539aa"/>
+          <timestamp value="2026-12-01T14:00:56+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -172373,7 +172373,7 @@
         <title value="MII VS Lufu SCT PEF"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -172382,8 +172382,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3853ce81-91b4-4cd8-9029-7c8b573cb7b9"/>
-          <timestamp value="2026-11-25T14:12:13+00:00"/>
+          <identifier value="urn:uuid:5606f96e-08fc-4179-8504-e4dc7eda37e2"/>
+          <timestamp value="2026-12-01T14:00:58+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -192518,7 +192518,7 @@
         <title value="MII VS Lufu SCT Procedure"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -192527,8 +192527,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:eefc1870-677d-460f-9f2b-8324c7aac37f"/>
-          <timestamp value="2026-11-25T14:12:38+00:00"/>
+          <identifier value="urn:uuid:7425cb58-e549-4813-9cb6-0aa5b2421d48"/>
+          <timestamp value="2026-12-01T14:01:22+00:00"/>
           <total value="7154"/>
           <offset value="0"/>
           <parameter>
@@ -217611,7 +217611,7 @@
         <title value="MII VS Lufu SCT Procedure"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -217620,8 +217620,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:eefc1870-677d-460f-9f2b-8324c7aac37f"/>
-          <timestamp value="2026-11-25T14:12:38+00:00"/>
+          <identifier value="urn:uuid:7425cb58-e549-4813-9cb6-0aa5b2421d48"/>
+          <timestamp value="2026-12-01T14:01:22+00:00"/>
           <total value="7154"/>
           <offset value="0"/>
           <parameter>
@@ -242704,7 +242704,7 @@
         <title value="MII VS Lufu SCT Procedure"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -242713,8 +242713,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:24e0f9d8-47e2-4fbf-be71-85fe66966aee"/>
-          <timestamp value="2026-11-25T14:12:39+00:00"/>
+          <identifier value="urn:uuid:2f6ef683-c4bd-449a-acb2-7f243d61130e"/>
+          <timestamp value="2026-12-01T14:01:23+00:00"/>
           <total value="7154"/>
           <offset value="0"/>
           <parameter>
@@ -247017,7 +247017,7 @@
         <title value="MII VS Lufu SCT Technique"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -247026,8 +247026,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d90c2b03-4114-400f-b38f-cf2d92138783"/>
-          <timestamp value="2026-11-25T14:11:48+00:00"/>
+          <identifier value="urn:uuid:fb875db0-d8cc-4add-9a10-afc410f0d5e6"/>
+          <timestamp value="2026-12-01T14:00:32+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -247385,7 +247385,7 @@
         <title value="MII VS Lufu SCT Technique"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -247394,8 +247394,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d90c2b03-4114-400f-b38f-cf2d92138783"/>
-          <timestamp value="2026-11-25T14:11:48+00:00"/>
+          <identifier value="urn:uuid:fb875db0-d8cc-4add-9a10-afc410f0d5e6"/>
+          <timestamp value="2026-12-01T14:00:32+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -247753,7 +247753,7 @@
         <title value="MII VS Lufu SCT Technique"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -247762,8 +247762,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d4f01999-64be-43c1-af99-22016ceff1e1"/>
-          <timestamp value="2026-11-25T14:11:49+00:00"/>
+          <identifier value="urn:uuid:9c0070c2-236b-4d4f-a988-2eb08cd59097"/>
+          <timestamp value="2026-12-01T14:00:34+00:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -248010,7 +248010,7 @@
         <title value="MII VS Lufu SCT Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -248019,8 +248019,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:17be93aa-650b-4868-82c3-0dbe964ff6e6"/>
-          <timestamp value="2026-11-25T14:12:29+00:00"/>
+          <identifier value="urn:uuid:59825bb5-0528-4127-b54e-7556f8723e7b"/>
+          <timestamp value="2026-12-01T14:01:13+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -248253,7 +248253,7 @@
         <title value="MII VS Lufu SCT Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -248262,8 +248262,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:17be93aa-650b-4868-82c3-0dbe964ff6e6"/>
-          <timestamp value="2026-11-25T14:12:29+00:00"/>
+          <identifier value="urn:uuid:59825bb5-0528-4127-b54e-7556f8723e7b"/>
+          <timestamp value="2026-12-01T14:01:13+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -248496,7 +248496,7 @@
         <title value="MII VS Lufu SCT Vital Capacity"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-09-15"/>
+        <date value="2026-12-19"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -248505,8 +248505,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:da5d38f7-21c3-4b3b-b265-1ec5e8e1d620"/>
-          <timestamp value="2026-11-25T14:12:31+00:00"/>
+          <identifier value="urn:uuid:8115df97-92f7-4484-aab7-8a864db36035"/>
+          <timestamp value="2026-12-01T14:01:15+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>

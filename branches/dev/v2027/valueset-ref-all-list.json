@@ -1212,6 +1212,21 @@
     "StructureDefinition-mii-pr-lungenfunktion-umgebung.html" : "MII PR Lungenfunktion Umgebung"
   },
   {
+    "url" : "https://fhir.kbv.de/ValueSet/KBV_VS_SFHIR_ICD_SEITENLOKALISATION",
+    "version" : "1.00",
+    "status" : "active",
+    "name" : "KBV_VS_SFHIR_ICD_SEITENLOKALISATION",
+    "title" : "KBV_VS_SFHIR_ICD_SEITENLOKALISATION",
+    "description" : "Das Valueset enthält alle Codes aus dem Codesystem https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION",
+    "systems" : ["https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.html" : "MII PR Lungenfunktion Provokations Messung",
+    "StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.html" : "MII PR Lungenfunktion Bodyplethysmographie Messung",
+    "StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.html" : "MII PR Lungenfunktion Diffusion Messung",
+    "StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.html" : "MII PR Lungenfunktion Spirometire Messung"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-ask",
     "version" : "2027.0.0-ballot",
     "status" : "active",

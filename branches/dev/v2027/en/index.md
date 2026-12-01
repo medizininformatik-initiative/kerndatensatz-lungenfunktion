@@ -18,8 +18,8 @@ The Pulmonary Function module covers measurements and the classification of pulm
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-15 |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Date | 2026-12-19 |
+| Version | 2027.0.0 |
 | Status | Ballot |
 | Realm | DE |
 
