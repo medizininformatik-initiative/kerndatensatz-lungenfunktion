@@ -70,6 +70,21 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 </div>
 
 ---
+#### Version 2027.0.0
+
+**Datum:** 2026-12-19
+
+**Changed:** **Breaking** "/ext/" aus den URLs entfernt
+**Fixed:** Lizenz in Umgebungsvariablen eingefügt 
+**Fixed:** Tippfehler im ValueSet SCT Procedure
+**Fixed:** UCUM Einheiten ausgebessert in BF, sG und Hb
+**Fixed:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
+**Fixed:** Slicing-Regeln angepasst für Validierung
+**Fixed:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation
+**Added:** CRMI in allen Ressourcen hinzugefügt
+**Removed:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt
+**Removed:** Alle TODO-Codes entfernt aus Profilen
+
 #### Version 2027.0.0-ballot.1
 
 **Date:** 2026-09-15

@@ -29,8 +29,8 @@ ausführliche fachliche Einordnung steht unter
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-09-15    |
-| Version          | 2027.0.0-ballot.1 (CalVer `JJJJ.n.n`) |
+| Datum            | 2026-12-19    |
+| Version          | 2027.0.0      |
 | Status           | Ballot        |
 | Realm            | DE            |
 
