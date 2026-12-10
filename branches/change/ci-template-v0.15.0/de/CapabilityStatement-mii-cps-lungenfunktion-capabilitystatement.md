@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_CPS_Lungenfunktion_CapabilityStatement |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_CPS_Lungenfunktion_CapabilityStatement |
 
  
 Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Lungenfunktion der Medizininformatik Initiative zu implementieren. 
@@ -32,7 +32,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -148,7 +148,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
   "title" : "MII CPS Lungenfunktion CapabilityStatement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
