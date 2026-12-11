@@ -3,19 +3,45 @@
   "id": "mii-exa-lungenfunktion-hb",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"
+      "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"
     ]
   },
   "category": [
     {
       "coding": [
         {
-          "code": "procedure",
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "procedure"
         }
       ]
     }
   ],
+  "identifier": [
+    {
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "OBI"
+          }
+        ]
+      },
+      "system": "https://example.org/fhir/sid/test-lab-results",
+      "value": "59826-8_1234567890",
+      "assigner": {
+        "identifier": {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+          "value": "DIZ-ID"
+        }
+      }
+    }
+  ],
+  "valueQuantity": {
+    "system": "http://unitsofmeasure.org",
+    "value": 15,
+    "code": "g{Hemoglobin}/dL",
+    "unit": "g{Hemoglobin}/dL"
+  },
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -34,12 +60,8 @@
   "subject": {
     "reference": "Patient/mii-exa-lungenfunktion-patient"
   },
-  "issued": "2024-07-19T13:03:20+02:00",
-  "valueQuantity": {
-    "value": 15,
-    "code": "g{Hemoglobin}/dL",
-    "system": "http://unitsofmeasure.org"
-  },
+  "effectiveDateTime": "2018-11-20T08:00:00+01:00",
+  "issued": "2018-11-20T14:30:00+01:00",
   "interpretation": [
     {
       "coding": [
