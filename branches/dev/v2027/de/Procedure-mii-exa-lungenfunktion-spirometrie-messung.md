@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
+Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
 
 **status**: Completed
 

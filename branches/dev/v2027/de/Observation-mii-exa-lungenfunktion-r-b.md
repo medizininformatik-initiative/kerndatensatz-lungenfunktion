@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)
+Profil: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)
 
 **partOf**: [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
 

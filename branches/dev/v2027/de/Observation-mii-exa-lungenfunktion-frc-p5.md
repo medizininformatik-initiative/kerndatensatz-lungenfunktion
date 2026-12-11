@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md)
+Profil: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md)
 
 **partOf**: 
 

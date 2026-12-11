@@ -14,7 +14,7 @@
 
 Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md)
 
-## Total body plethysmography (procedure) (Pulmonary function report (record artifact)) 
+### Total body plethysmography (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |

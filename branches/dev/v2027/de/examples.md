@@ -5,7 +5,7 @@
 
 ## Beispiele
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Das Modul liefert 63 Beispielinstanzen, die vier vollständige Untersuchungen abbilden. Jede besteht aus einem Befund (DiagnosticReport), der zugehörigen Messung (Procedure) und den referenzierten Messwerten (Observation):
 

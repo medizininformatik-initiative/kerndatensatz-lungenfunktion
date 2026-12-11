@@ -18,9 +18,9 @@ Das Messverfahren der Provokationstestung wird mittels dieser Procedure abgebild
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
-* Examples for this Profile: [Procedure/mii-exa-lungenfunktion-provokationstest-messung](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
+* Examples for this Profil: [Procedure/mii-exa-lungenfunktion-provokationstest-messung](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.json)
 
@@ -48,16 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Provokationstest (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest)](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,16 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Provokationstest (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest)](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
 
  
 

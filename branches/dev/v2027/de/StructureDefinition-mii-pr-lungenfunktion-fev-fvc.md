@@ -18,9 +18,9 @@ Diese Observation beschreibt das gemessene Verhältnis von forciertem exspirator
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-fev-fvc.json)
 
@@ -48,16 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Prozent](StructureDefin
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometire Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung)](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
-* [MII PR Lungenfunktion FEV (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev)](StructureDefinition-mii-pr-lungenfunktion-fev.md)
-* [MII PR Lungenfunktion FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc)](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,16 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Prozent](StructureDefin
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometire Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung)](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
-* [MII PR Lungenfunktion FEV (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev)](StructureDefinition-mii-pr-lungenfunktion-fev.md)
-* [MII PR Lungenfunktion FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc)](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
 
  
 

@@ -18,9 +18,9 @@ Der Befund der Spirometire wird in diesem DiagnosticReport abgebildet. Die Messw
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
-* Examples for this Profile: [DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund](DiagnosticReport-mii-exa-lungenfunktion-spirometrie-befund.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund](DiagnosticReport-mii-exa-lungenfunktion-spirometrie-befund.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-spirometrie.json)
 
@@ -46,30 +46,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Befund](StructureDefini
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md) 
 
-** Summary **
-
-Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion BF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf)](StructureDefinition-mii-pr-lungenfunktion-bf.md)
-* [MII PR Lungenfunktion FEV/FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc)](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md)
-* [MII PR Lungenfunktion FEV (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev)](StructureDefinition-mii-pr-lungenfunktion-fev.md)
-* [MII PR Lungenfunktion FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc)](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
-* [MII PR Lungenfunktion IC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic)](StructureDefinition-mii-pr-lungenfunktion-ic.md)
-* [MII PR Lungenfunktion MEF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef)](StructureDefinition-mii-pr-lungenfunktion-mef.md)
-* [MII PR Lungenfunktion PEF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef)](StructureDefinition-mii-pr-lungenfunktion-pef.md)
-* [MII PR Lungenfunktion Reserve Volumen (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv)](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md)
-* [MII PR Lungenfunktion VC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc)](StructureDefinition-mii-pr-lungenfunktion-vc.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -87,30 +63,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Befund](StructureDefini
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md) 
-
-** Summary **
-
-Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion BF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf)](StructureDefinition-mii-pr-lungenfunktion-bf.md)
-* [MII PR Lungenfunktion FEV/FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc)](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md)
-* [MII PR Lungenfunktion FEV (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev)](StructureDefinition-mii-pr-lungenfunktion-fev.md)
-* [MII PR Lungenfunktion FVC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc)](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
-* [MII PR Lungenfunktion IC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic)](StructureDefinition-mii-pr-lungenfunktion-ic.md)
-* [MII PR Lungenfunktion MEF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef)](StructureDefinition-mii-pr-lungenfunktion-mef.md)
-* [MII PR Lungenfunktion PEF (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef)](StructureDefinition-mii-pr-lungenfunktion-pef.md)
-* [MII PR Lungenfunktion Reserve Volumen (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv)](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md)
-* [MII PR Lungenfunktion VC (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc)](StructureDefinition-mii-pr-lungenfunktion-vc.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
 
  
 

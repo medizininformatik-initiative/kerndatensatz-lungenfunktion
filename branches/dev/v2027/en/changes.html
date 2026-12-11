@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -259,6 +260,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -271,6 +273,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -320,8 +323,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#version-202700" id="markdown-toc-version-202700">Version 2027.0.0</a></li>
+  <li><a href="#version-202700-ballot1" id="markdown-toc-version-202700-ballot1">Version 2027.0.0-ballot.1</a></li>
+  <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
+  <li><a href="#version-202700-ballotrc2" id="markdown-toc-version-202700-ballotrc2">Version 2027.0.0-ballot.rc2</a></li>
+  <li><a href="#version-202700-ballotrc1" id="markdown-toc-version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</a></li>
+</ul>
+
 </div>
 
 <!-- markdownlint-disable MD041 -->
@@ -358,7 +368,7 @@ by category:</p>
 issue or a pull request, link it.</p>
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking changes MUST be reported and explained</h5>
+<h4>Breaking changes MUST be reported and explained</h4>
 <p>A version section that contains a breaking change is not complete until it
 answers, explicitly and in this changelog:</p>
 <ul>
@@ -398,7 +408,7 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 </div>
 
 <hr />
-<h4 id="version-202700">Version 2027.0.0</h4>
+<h3 id="version-202700">Version 2027.0.0</h3>
 
 <p><strong>Datum:</strong> 2026-12-19</p>
 
@@ -413,7 +423,7 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 <strong>Removed:</strong> ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt
 <strong>Removed:</strong> Alle TODO-Codes entfernt aus Profilen</p>
 
-<h4 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h4>
+<h3 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h3>
 
 <p><strong>Date:</strong> 2026-09-15</p>
 
@@ -421,7 +431,7 @@ section, so the prose explanation and the technical diff sit side by side.</p>
   <li><strong>Changed</strong> update dependencies to ballot-level</li>
 </ul>
 
-<h4 id="version-202700-ballot">Version 2027.0.0-ballot</h4>
+<h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
 
 <p><strong>Date:</strong> 2026-09-15</p>
 
@@ -429,7 +439,7 @@ section, so the prose explanation and the technical diff sit side by side.</p>
   <li><strong>Changed</strong> Merge license-pages and allign ValueSets to it</li>
 </ul>
 
-<h4 id="version-202700-ballotrc2">Version 2027.0.0-ballot.rc2</h4>
+<h3 id="version-202700-ballotrc2">Version 2027.0.0-ballot.rc2</h3>
 
 <p><strong>Date:</strong> 2026-09-09</p>
 
@@ -444,11 +454,11 @@ section, so the prose explanation and the technical diff sit side by side.</p>
   <li><strong>Changed</strong> Rename Reservevolume Ressource from RV to IRV_ERV</li>
 </ul>
 
-<h4 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h4>
+<h3 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h3>
 
 <p><strong>Date:</strong> 2026-09-01</p>
 
-<h5 id="added">Added</h5>
+<h4 id="added">Added</h4>
 
 <ul>
   <li>First publication of the <strong>Lungenfunktion (Pulmonary Function)</strong> module —
@@ -489,7 +499,7 @@ bronchial provocation testing.</li>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0-ballot.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 1, 2026 13:53+0000">2026-12-01</span>
+          Generated <span title="Fri, Dec 11, 2026 13:15+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -512,10 +522,23 @@ bronchial provocation testing.</li>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

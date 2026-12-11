@@ -16,8 +16,8 @@ Dieses Beobachtung beschreibt eine Widerstandsmessung.
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Derived from this Profil: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-widerstand.json)
 
@@ -45,20 +45,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 42 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.code.coding
-* The element 1 is sliced based on the value of Observation.component.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,20 +64,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 42 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.code.coding
-* The element 1 is sliced based on the value of Observation.component.value[x]
 
  
 

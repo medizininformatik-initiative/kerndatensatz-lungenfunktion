@@ -18,9 +18,9 @@ Diese Observation beschreibt die gemessene spezifische, totale Leitfähigkeit de
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-sg-total.json)
 
@@ -46,14 +46,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_1_Viskositaet](Structur
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -71,14 +63,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_1_Viskositaet](Structur
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md)
 
  
 

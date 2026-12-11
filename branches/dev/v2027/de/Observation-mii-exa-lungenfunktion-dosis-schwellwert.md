@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
+Profil: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
 
 **partOf**: 
 

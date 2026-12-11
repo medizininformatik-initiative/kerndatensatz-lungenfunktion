@@ -16,8 +16,8 @@ Dieses Beobachtung beschreibt eine Volumenmessung.
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic.md)... Show 5 more, [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md) and [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Derived from this Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic.md)... Show 5 more, [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md) and [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-volumen.json)
 
@@ -45,20 +45,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 42 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.code.coding
-* The element 1 is sliced based on the value of Observation.component.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,20 +64,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 42 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.code.coding
-* The element 1 is sliced based on the value of Observation.component.value[x]
 
  
 

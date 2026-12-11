@@ -18,9 +18,9 @@ Das Messverfahren der Diffusionsmessung wird mittels dieser Procedure abgebildet
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md) and [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md)
-* Examples for this Profile: [Procedure/mii-exa-lungenfunktion-diffusion-messung](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md) and [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md)
+* Examples for this Profil: [Procedure/mii-exa-lungenfunktion-diffusion-messung](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.json)
 
@@ -48,16 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion)](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,16 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion)](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
 
  
 

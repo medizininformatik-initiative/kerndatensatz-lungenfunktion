@@ -18,9 +18,9 @@ Diese Observation beschreibt den gemessene totalen, spezifischen Atemwegswiderst
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md) and [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md) and [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.json)
 
@@ -48,14 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Viskositaet](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -75,14 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Viskositaet](StructureD
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md)
 
  
 

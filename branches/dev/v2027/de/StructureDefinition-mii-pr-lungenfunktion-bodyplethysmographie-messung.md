@@ -18,9 +18,9 @@ Das Messverfahren der Bodyplethysmographie wird mittels dieser Procedure abgebil
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)... Show 4 more, [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md) and [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md)
-* Examples for this Profile: [Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)... Show 4 more, [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md) and [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md)
+* Examples for this Profil: [Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.json)
 
@@ -48,16 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,16 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Bodyplethysmographie (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie)](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md)
 
  
 

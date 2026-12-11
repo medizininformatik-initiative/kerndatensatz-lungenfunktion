@@ -18,9 +18,9 @@ Diese Observation beschreibt das gemessene forcierte expiratorische Volumen.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md) and [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md) and [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md) and [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md) and [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-fev.json)
 
@@ -48,14 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Volumen](StructureDefin
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometire Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung)](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -75,14 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Volumen](StructureDefin
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometire Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung)](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
 
  
 

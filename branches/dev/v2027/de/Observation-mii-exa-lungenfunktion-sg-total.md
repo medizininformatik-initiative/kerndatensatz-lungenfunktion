@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md)
+Profil: [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md)
 
 **partOf**: [Procedure Total body plethysmography (procedure)](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 

@@ -5,7 +5,7 @@
 
 ## Änderungshistorie
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des Moduls **Lungenfunktion (Pulmonary Function)** fest, die neueste Version zuerst. Sie folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem KDS-CalVer-Schema, das die Seite [Versionierung](version-history.md) beschreibt.
 
@@ -20,7 +20,7 @@ Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach 
 
 Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue oder einen Pull-Request zurück, wird darauf verlinkt.
 
-##### Breaking Changes MÜSSEN berichtet und erläutert werden
+#### Breaking Changes MÜSSEN berichtet und erläutert werden
 
 Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn er ausdrücklich und in diesem Changelog beantwortet:
 
@@ -40,25 +40,25 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 
 -------
 
-#### Version 2027.0.0
+### Version 2027.0.0
 
 **Datum:** 2026-12-19
 
 **Geändert:** **Breaking** "/ext/" aus den URLs entfernt **Behoben:** Lizenz in Umgebungsvariablen eingefügt **Behoben:** Tippfehler im ValueSet SCT Procedure **Behoben:** UCUM Einheiten ausgebessert in BF, sG und Hb **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe **Behoben:** Slicing-Regeln angepasst für Validierung **Behoben:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt **Entfernt:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt **Entfernt:** Alle TODO-Codes entfernt aus Profilen
 
-#### Version 2027.0.0-ballot.1
+### Version 2027.0.0-ballot.1
 
 **Datum:** 2026-09-15
 
 * **Geändert:** Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
 
-#### Version 2027.0.0-ballot
+### Version 2027.0.0-ballot
 
 **Datum:** 2026-09-15
 
 * **Geändert** Merge License-pages and allign ValueSets to ist
 
-#### Version 2027.0.0-ballot.rc2
+### Version 2027.0.0-ballot.rc2
 
 **Datum:** 2026-09-09
 
@@ -71,11 +71,11 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 * **Geändert** Umbenennung Residualvolumen Ressource von RVL zu RV
 * **Geändert** Umbenennung Reservevolumen Ressource von RV zu IRV_ERV
 
-#### Version 2027.0.0-ballot.rc1
+### Version 2027.0.0-ballot.rc1
 
 **Datum:** 2026-09-01
 
-##### Hinzugefügt
+#### Hinzugefügt
 
 * Erstveröffentlichung des Moduls **Lungenfunktion** — Profile, ValueSets, das logische Modell, das CapabilityStatement sowie die Beispielinstanzen für Spirometrie, Bodyplethysmographie, Diffusionsmessung und Broncho-Provokationstestung.
 * Erste Ausgabe dieses Implementierungsleitfadens auf dem MII-KDS-Modul-Template (zweisprachig: Englisch als Standardsprache, Deutsch als Übersetzung).

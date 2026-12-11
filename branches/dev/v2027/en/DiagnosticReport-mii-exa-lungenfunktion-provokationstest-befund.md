@@ -14,7 +14,7 @@
 
 Profile: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
 
-## Methacholine challenge (procedure) (Pulmonary function report (record artifact)) 
+### Methacholine challenge (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |

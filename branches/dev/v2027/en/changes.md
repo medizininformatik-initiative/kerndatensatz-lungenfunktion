@@ -18,7 +18,7 @@ Each version gets its own section with the release date and the changes grouped 
 
 Leave out the categories with nothing to report. Where a change is driven by an issue or a pull request, link it.
 
-##### Breaking changes MUST be reported and explained
+#### Breaking changes MUST be reported and explained
 
 A version section that contains a breaking change is not complete until it answers, explicitly and in this changelog:
 
@@ -38,25 +38,25 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 -------
 
-#### Version 2027.0.0
+### Version 2027.0.0
 
 **Datum:** 2026-12-19
 
 **Changed:** **Breaking** "/ext/" aus den URLs entfernt **Fixed:** Lizenz in Umgebungsvariablen eingefügt **Fixed:** Tippfehler im ValueSet SCT Procedure **Fixed:** UCUM Einheiten ausgebessert in BF, sG und Hb **Fixed:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe **Fixed:** Slicing-Regeln angepasst für Validierung **Fixed:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation **Added:** CRMI in allen Ressourcen hinzugefügt **Removed:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt **Removed:** Alle TODO-Codes entfernt aus Profilen
 
-#### Version 2027.0.0-ballot.1
+### Version 2027.0.0-ballot.1
 
 **Date:** 2026-09-15
 
 * **Changed** update dependencies to ballot-level
 
-#### Version 2027.0.0-ballot
+### Version 2027.0.0-ballot
 
 **Date:** 2026-09-15
 
 * **Changed** Merge license-pages and allign ValueSets to it
 
-#### Version 2027.0.0-ballot.rc2
+### Version 2027.0.0-ballot.rc2
 
 **Date:** 2026-09-09
 
@@ -69,11 +69,11 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 * **Changed** Rename Residualvolume Ressource from RVL to RV
 * **Changed** Rename Reservevolume Ressource from RV to IRV_ERV
 
-#### Version 2027.0.0-ballot.rc1
+### Version 2027.0.0-ballot.rc1
 
 **Date:** 2026-09-01
 
-##### Added
+#### Added
 
 * First publication of the **Lungenfunktion (Pulmonary Function)** module — profiles, value sets, the logical model, the CapabilityStatement and the example instances for spirometry, body plethysmography, diffusing capacity and bronchial provocation testing.
 * First edition of this implementation guide on the MII KDS module template (bilingual: English default, German translation).

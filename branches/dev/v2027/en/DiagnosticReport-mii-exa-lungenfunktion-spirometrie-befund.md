@@ -14,7 +14,7 @@
 
 Profile: [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
 
-## Open spirometry (procedure) (Pulmonary function report (record artifact)) 
+### Open spirometry (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |

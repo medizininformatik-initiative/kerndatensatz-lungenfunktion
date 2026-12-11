@@ -2,7 +2,7 @@
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* ****MII VS Lufu LNC IRV & ERV/b>
+* **MII VS Lufu LNC IRV & ERV**
 
 ## ValueSet: MII VS Lufu LNC IRV & ERV 
 

@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md)
+Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 

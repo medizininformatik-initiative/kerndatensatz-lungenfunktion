@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md)
+Profil: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md)
 
 **partOf**: [Procedure Carbon monoxide diffusing capacity measurement (procedure)](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 

@@ -18,9 +18,9 @@ Diese Medikation beschreibt das Provokations-Medikament.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
-* Examples for this Profile: [Medication/mii-exa-lungenfunktion-methacholine](Medication-mii-exa-lungenfunktion-methacholine.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
+* Examples for this Profil: [Medication/mii-exa-lungenfunktion-methacholine](Medication-mii-exa-lungenfunktion-methacholine.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-methacholine.json)
 
@@ -46,16 +46,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_Medication](https://medizin
 
 Diese Struktur ist abgeleitet von [MII_PR_Medikation_Medication](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication.html) 
 
-** Summary **
-
-Mandatory: 0 element(2 nested mandatory elements)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Medication.ingredient
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -73,16 +63,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_Medication](https://medizin
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Medikation_Medication](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication.html) 
-
-** Summary **
-
-Mandatory: 0 element(2 nested mandatory elements)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Medication.ingredient
 
  
 

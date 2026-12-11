@@ -18,9 +18,9 @@ Das Messverfahren der Spirometrie wird mittels dieser Procedure abgebildet.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic.md)... Show 4 more, [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md) and [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
-* Examples for this Profile: [Procedure/mii-exa-lungenfunktion-spirometrie-messung](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic.md)... Show 4 more, [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md) and [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
+* Examples for this Profil: [Procedure/mii-exa-lungenfunktion-spirometrie-messung](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.json)
 
@@ -48,16 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometrie (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie)](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,16 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Spirometrie (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie)](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
 
  
 

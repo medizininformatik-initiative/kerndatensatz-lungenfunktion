@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md)
+Profil: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md)
 
 **partOf**: [Procedure Carbon monoxide diffusing capacity measurement (procedure)](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 

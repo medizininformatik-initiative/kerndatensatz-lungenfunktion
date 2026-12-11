@@ -18,8 +18,8 @@ Diese Location beschreibt die Umgebung in der sich der Patient befindet.
 
 **Usages:**
 
-* Examples for this Profile: [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Examples for this Profil: [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-umgebung.json)
 
@@ -47,11 +47,6 @@ Diese Struktur ist abgeleitet von [Location](http://hl7.org/fhir/R4/location.htm
 
 Diese Struktur ist abgeleitet von [Location](http://hl7.org/fhir/R4/location.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -71,11 +66,6 @@ Diese Struktur ist abgeleitet von [Location](http://hl7.org/fhir/R4/location.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Location](http://hl7.org/fhir/R4/location.html) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
 
  
 

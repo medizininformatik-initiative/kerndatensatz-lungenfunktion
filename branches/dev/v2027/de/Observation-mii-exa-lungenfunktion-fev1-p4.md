@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md)
+Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md)
 
 **partOf**: 
 

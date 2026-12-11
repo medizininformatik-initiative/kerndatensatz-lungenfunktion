@@ -18,9 +18,9 @@ Diese Observation beschreibt die gemessene, korrigierte Diffusionskapzität der 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-dlcoc.json)
 
@@ -48,15 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Diffusionskapzitaet](St
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung)](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md)
-* [MII PR Lungenfunktion Hb (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb)](StructureDefinition-mii-pr-lungenfunktion-hb.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -76,15 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Diffusionskapzitaet](St
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung)](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md)
-* [MII PR Lungenfunktion Hb (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb)](StructureDefinition-mii-pr-lungenfunktion-hb.md)
 
  
 

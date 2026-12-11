@@ -22,7 +22,7 @@ Profile: [MII PR Lungenfunktion Lufttemperatur](StructureDefinition-mii-pr-lunge
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
-**focus**: [Location: type = Patient's Residence; physicalType = Location inside building (environment)](Location-mii-exa-lungenfunktion-location.md)
+**focus**: [Unnamed Location (Patient's Residence)](Location-mii-exa-lungenfunktion-location.md)
 
 **issued**: 2024-07-19 13:03:20+0200
 

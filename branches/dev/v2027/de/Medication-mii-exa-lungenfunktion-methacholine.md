@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
+Profil: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
 
 **code**: Provokit® 0,33%
 

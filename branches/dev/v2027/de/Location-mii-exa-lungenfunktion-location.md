@@ -12,11 +12,16 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md)
+Profil: [MII PR Lungenfunktion Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md)
 
-**type**: Patient's Residence
+Unnamed Location (Patient's Residence)
 
-**physicalType**: Location inside building (environment)
+-------
+
+| | |
+| :--- | :--- |
+| Form: | Location inside building (environment) |
+| Type: | Patient's Residence |
 
 
 

@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md)
+Profil: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md)
 
 **partOf**: [Procedure Total body plethysmography (procedure)](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 

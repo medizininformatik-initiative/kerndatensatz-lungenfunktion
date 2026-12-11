@@ -18,9 +18,9 @@ Diese Observation beschreibt den korrigiert berechneten Transferkoeffizient für
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
-* Examples for this Profile: [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
+* Examples for this Profil: [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-kcoc.json)
 
@@ -48,17 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Transferkoeffizient](St
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md) 
 
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung)](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md)
-* [MII PR Lungenfunktion DLCO (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco)](StructureDefinition-mii-pr-lungenfunktion-dlco.md)
-* [MII PR Lungenfunktion VA (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va)](StructureDefinition-mii-pr-lungenfunktion-va.md)
-* [MII PR Lungenfunktion Hb (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb)](StructureDefinition-mii-pr-lungenfunktion-hb.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,17 +67,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Transferkoeffizient](St
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md) 
-
-** Summary **
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Diffusion Messung (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung)](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md)
-* [MII PR Lungenfunktion DLCO (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco)](StructureDefinition-mii-pr-lungenfunktion-dlco.md)
-* [MII PR Lungenfunktion VA (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va)](StructureDefinition-mii-pr-lungenfunktion-va.md)
-* [MII PR Lungenfunktion Hb (https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb)](StructureDefinition-mii-pr-lungenfunktion-hb.md)
 
  
 

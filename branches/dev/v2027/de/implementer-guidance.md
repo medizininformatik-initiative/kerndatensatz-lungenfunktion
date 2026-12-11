@@ -6,6 +6,8 @@
 
 ## Anleitung für Implementierende
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese Seite richtet sich an Datenintegrationszentren und Implementierende. Sie beschreibt, wie das Modul Lungenfunktion im Gesamtkerndatensatz verortet ist, welche Inhalte es bewusst aus anderen Modulen nachnutzt und auf welchen Standards es beruht.
 
 ### Kontext im Gesamtprojekt

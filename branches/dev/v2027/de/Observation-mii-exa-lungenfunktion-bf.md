@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)
+Profil: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 

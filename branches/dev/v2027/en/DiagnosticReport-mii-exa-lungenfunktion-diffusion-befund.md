@@ -14,7 +14,7 @@
 
 Profile: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
 
-## Carbon monoxide diffusing capacity measurement (procedure) (Pulmonary function report (record artifact)) 
+### Carbon monoxide diffusing capacity measurement (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |
