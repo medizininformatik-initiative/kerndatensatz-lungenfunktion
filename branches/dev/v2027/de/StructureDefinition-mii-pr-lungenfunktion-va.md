@@ -1,4 +1,4 @@
-# MII PR Lungenfunktion VA - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII PR Lungenfunktion VA - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va | *Version*:2027.0.0-ballot.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va | *Version*:2027.0.0 |
 | Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_VA |
 
  
@@ -18,7 +18,7 @@ Diese Observation beschreibt den gemessene alveoläre Volumen.
 
 **Usages:**
 
-* Refer to this Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md) and [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md)
+* Refer to this Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md) and [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md)
 * Examples for this Profil: [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md)
 * CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
@@ -100,6 +100,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "publishable"
   },
   {
@@ -144,12 +148,18 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
@@ -158,12 +168,18 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
@@ -180,7 +196,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_VA",
   "_name" : {
     "extension" : [{

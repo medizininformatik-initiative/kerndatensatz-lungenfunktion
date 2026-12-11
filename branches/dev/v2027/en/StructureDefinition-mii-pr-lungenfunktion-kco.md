@@ -1,4 +1,4 @@
-# MII PR Lungenfunktion KCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII PR Lungenfunktion KCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco | *Version*:2027.0.0-ballot.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_KCO |
 
  
@@ -18,7 +18,7 @@ This Observation represents the calculated transfer coefficient for carbon monox
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
+* Refer to this Profile: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md) and [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md)
 * Examples for this Profile: [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md)
 * CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
@@ -57,6 +57,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -104,12 +108,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
@@ -118,12 +128,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
@@ -140,7 +156,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_KCO",
   "_name" : {
     "extension" : [{

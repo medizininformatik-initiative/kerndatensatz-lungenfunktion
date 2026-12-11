@@ -1,4 +1,4 @@
-# MII VS Lufu LNC FEV FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII VS Lufu LNC FEV FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev-fvc | *Version*:2027.0.0-ballot.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev-fvc | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_VS_Lufu_LNC_FEV_FVC |
 | **Copyright/Legal**: This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc) | |
 
@@ -49,7 +49,7 @@ Import the ValueSet for lungfunction Tiffeneau-Index
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev-fvc",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Lufu_LNC_FEV_FVC",
   "title" : "MII VS Lufu LNC FEV FVC",
   "status" : "active",

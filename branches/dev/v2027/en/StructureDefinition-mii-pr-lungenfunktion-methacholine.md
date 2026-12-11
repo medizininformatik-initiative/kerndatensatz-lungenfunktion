@@ -1,4 +1,4 @@
-# MII PR Lungenfunktion Methacholine - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII PR Lungenfunktion Methacholine - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine | *Version*:2027.0.0-ballot.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_Methacholine |
 
  
@@ -165,7 +165,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_Methacholine",
   "_name" : {
     "extension" : [{

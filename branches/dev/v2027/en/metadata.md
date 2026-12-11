@@ -1,4 +1,4 @@
-# Metadata Overview - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# Metadata Overview - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Metadata Overview**

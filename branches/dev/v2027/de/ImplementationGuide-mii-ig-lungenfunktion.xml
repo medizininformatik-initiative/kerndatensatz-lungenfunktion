@@ -13,7 +13,7 @@
 </div></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
+    <valueDate value="2026-12-19"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -35,7 +35,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.lungenfunktion"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot.1"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion"/>
@@ -121,12 +121,12 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_Lungenfunktion"/>
   <title value="MII IG Kerndatensatz-Modul Lungenfunktion"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-15"/>
+  <date value="2026-12-19"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -159,6 +159,11 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_medikation">
     <uri value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.medikation"/>
+    <version value="2027.0.0-ballot"/>
+  </dependsOn>
+  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_laborbefund">
+    <uri value="http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.laborbefund"/>
+    <packageId value="de.medizininformatikinitiative.kerndatensatz.laborbefund"/>
     <version value="2027.0.0-ballot"/>
   </dependsOn>
   <dependsOn id="de_basisprofil_r4">
@@ -763,7 +768,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-hb"/>
       </reference>
       <name value="MII Example Lungenfunktion Hb"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">

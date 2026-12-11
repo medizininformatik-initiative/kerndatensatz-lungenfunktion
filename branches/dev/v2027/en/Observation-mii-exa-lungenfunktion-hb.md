@@ -1,4 +1,4 @@
-# MII Example Lungenfunktion Hb - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII Example Lungenfunktion Hb - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -12,7 +12,9 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md)
+Profile: [MII PR Labor Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab)
+
+**identifier**: Observation Instance Identifier/59826-8_1234567890
 
 **partOf**: [Procedure Carbon monoxide diffusing capacity measurement (procedure)](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 
@@ -24,7 +26,9 @@ Profile: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
-**issued**: 2024-07-19 13:03:20+0200
+**effective**: 2018-11-20 08:00:00+0100
+
+**issued**: 2018-11-20 14:30:00+0100
 
 **value**: 15 g{Hemoglobin}/dL (Details: UCUM codeg{Hemoglobin}/dL = 'g{Hemoglobin}/dL')
 
@@ -48,8 +52,24 @@ Profile: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-hb",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"]
   },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "OBI"
+      }]
+    },
+    "system" : "https://example.org/fhir/sid/test-lab-results",
+    "value" : "59826-8_1234567890",
+    "assigner" : {
+      "identifier" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+        "value" : "DIZ-ID"
+      }
+    }
+  }],
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
   }],
@@ -70,9 +90,11 @@ Profile: [MII PR Lungenfunktion Hb](StructureDefinition-mii-pr-lungenfunktion-hb
   "subject" : {
     "reference" : "Patient/mii-exa-lungenfunktion-patient"
   },
-  "issued" : "2024-07-19T13:03:20+02:00",
+  "effectiveDateTime" : "2018-11-20T08:00:00+01:00",
+  "issued" : "2018-11-20T14:30:00+01:00",
   "valueQuantity" : {
     "value" : 15,
+    "unit" : "g{Hemoglobin}/dL",
     "system" : "http://unitsofmeasure.org",
     "code" : "g{Hemoglobin}/dL"
   },

@@ -1,4 +1,4 @@
-# MII LM Lungenfunktion - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII LM Lungenfunktion - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion | *Version*:2027.0.0-ballot.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_LM_Lungenfunktion |
 
  
@@ -75,6 +75,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "publishable"
   },
   {
@@ -129,14 +133,30 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
       }]
     }
   },
@@ -146,16 +166,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       "name" : "National Steering Committee",
       "telecom" : [{
         "system" : "url",
-        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
-        "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Lungenfunktion",
   "_name" : {
     "extension" : [{

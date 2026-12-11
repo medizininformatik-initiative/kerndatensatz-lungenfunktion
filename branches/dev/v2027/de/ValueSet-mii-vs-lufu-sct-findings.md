@@ -1,4 +1,4 @@
-# MII VS Lufu SCT Findings - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# MII VS Lufu SCT Findings - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-findings | *Version*:2027.0.0-ballot.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-findings | *Version*:2027.0.0 |
 | Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Lufu_SCT_Findings |
 | **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
@@ -49,7 +49,7 @@ Import the ValueSet for lungfunction findings
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-findings",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Lufu_SCT_Findings",
   "title" : "MII VS Lufu SCT Findings",
   "status" : "active",

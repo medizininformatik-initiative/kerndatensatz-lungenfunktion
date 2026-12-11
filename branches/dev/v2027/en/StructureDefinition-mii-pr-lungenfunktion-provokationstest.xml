@@ -40,6 +40,9 @@
     </valueCodeableConcept>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
+    <valueCode value="shareable"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="publishable"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy">
@@ -78,11 +81,16 @@
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-reviewer">
     <valueContactDetail>
-      <name value="National Steering Committee"/>
+      <name value="Interoperability Working Group"/>
       <telecom>
         <system value="url"/>
         <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
       </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-reviewer">
+    <valueContactDetail>
+      <name value="National Steering Committee"/>
       <telecom>
         <system value="url"/>
         <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
@@ -91,11 +99,16 @@
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-endorser">
     <valueContactDetail>
-      <name value="National Steering Committee"/>
+      <name value="Interoperability Working Group"/>
       <telecom>
         <system value="url"/>
         <value value="https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"/>
       </telecom>
+    </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-endorser">
+    <valueContactDetail>
+      <name value="National Steering Committee"/>
       <telecom>
         <system value="url"/>
         <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
@@ -111,7 +124,7 @@
     </valuePeriod>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"/>
-  <version value="2027.0.0-ballot.1"/>
+  <version value="2027.0.0"/>
   <name value="MII_PR_Lungenfunktion_Provokationstest"/>
   <title value="MII PR Lungenfunktion Provokationstest"/>
   <status value="active"/>
@@ -155,7 +168,7 @@
   <derivation value="constraint"/>
   <snapshot>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version">
-      <valueString value="2027.0.0-ballot.1"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <element id="DiagnosticReport">
       <path value="DiagnosticReport"/>

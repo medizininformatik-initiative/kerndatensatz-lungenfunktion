@@ -1,4 +1,4 @@
-# Home - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
+# Home - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Home**
@@ -7,8 +7,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_IG_Lungenfunktion |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion | *Version*:2027.0.0 |
+| Active as of 2026-12-19 | *Computable Name*:MII_IG_Lungenfunktion |
 
 ### Introduction
 
