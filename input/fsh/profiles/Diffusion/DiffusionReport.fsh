@@ -43,4 +43,4 @@ Description: "Diese Ressource beschreibt einen Befunde der Diffusions-Messung"
 * result[FRC] only Reference(MII_PR_Lungenfunktion_FRC)
 * result[VA] only Reference(MII_PR_Lungenfunktion_VA)
 * result[VC] only Reference(MII_PR_Lungenfunktion_VC)
-* result[Hb] only Reference(MII_PR_Lungenfunktion_Hb)
+* result[Hb] only Reference($MII-Laboruntersuchung)

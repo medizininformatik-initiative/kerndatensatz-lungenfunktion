@@ -76,6 +76,7 @@ Alias: $MII-Reference = https://www.medizininformatik-initiative.de/fhir/core/St
 Alias: $MII-Procedure = https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure
 Alias: $MII-Administration = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration
 Alias: $MII-Medikation = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication
+Alias: $MII-Laboruntersuchung = https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab
 
 // ── CRMI (hl7.fhir.uv.crmi, a pinned dependency) ─────────────────────────────
 // The full basis block. The profiles are claimed via the RuleSets in

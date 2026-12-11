@@ -9,13 +9,13 @@ name: MII_IG_Lungenfunktion
 title: MII IG Kerndatensatz-Modul Lungenfunktion
 description: "FHIR profiles for representing pulmonary function diagnostics - spirometry, body plethysmography, diffusion capacity and associated environmental parameters - as part of the MII core dataset." # TODO:REVIEW derived (EN-Beschreibung abgeleitet aus package.json-description 'Medizininformatik Initiative - Modul Lungenfunktion')
 status: active # draft | active | retired | unknown
-version: 2027.0.0-ballot.1
+version: 2027.0.0
 packageId: de.medizininformatikinitiative.kerndatensatz.lungenfunktion
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2024+" # Quelle gewinnt (sushi-config); Divergenz: Guide-Impressum sagt '© 2019+ TMF e. V.' — ①-Queue
 releaseLabel: ci-build # Quelle gewinnt (kein formales Release)
 license: CC-BY-4.0 # Evidenz Tier R (KEIN Default): Quell-Guide-Impressum (Index.page.md) deklariert '© 2019+ TMF e. V. ... CC BY 4.0'; kein license-Feld in sushi-config/package.json/publiziertem Paket, keine LICENSE-Datei -> Bestätigung Gate A / ①
-date: "2026-09-15"
+date: "2026-12-19"
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 publisher:
   name: Medizininformatik Initiative # Quelle gewinnt (Template v0.11.x: NUM-DIZ per TF-KDS 2026-08-14 — Übernahme = ①-Queue-Entscheidung)
@@ -30,7 +30,7 @@ meta:
 experimental: false
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-09-15" 
+    valueDate: "2026-12-19" 
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -46,7 +46,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.lungenfunktion
       - url: version
-        valueString: "2027.0.0-ballot.1"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
@@ -116,17 +116,12 @@ dependencies:
   # dieselbe Datei fehlerfrei, der Fehler faellt also erst im Publisher auf.
   # 2026.0.x -> einzige Release der Linie:
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
-  # 2026.0.x -> hoechste (vorher exakt 2026.0.0: Wirkungsaenderung, ①-Queue):
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  # 2026.0.x -> hoechste:
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
-  # 1.5.x -> hoechste (1.6.0 liegt ausserhalb):
+  de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0-ballot
   de.basisprofil.r4: 1.6.0
-  # Template-Maschinerie (CRMI-Profile in meta.profile) + Injektionsschutz:
   hl7.fhir.uv.crmi: 2.0.0
-  # direkter Pin gegen silent-latest-Injektion (Template-Rationale):
   hl7.terminology.r4: 7.3.0
-  # direkter Pin, Quelle pinnt nicht (Template-Empfehlung):
   hl7.fhir.uv.extensions.r4: 5.3.0
 
 # Seitenbaum nach Template-Struktur (docs/page-structure.md); OPTIONAL-Seiten

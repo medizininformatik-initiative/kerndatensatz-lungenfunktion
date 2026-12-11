@@ -19,7 +19,7 @@ Description: "Dieses Profil beschreibt die Messung der korrigierten Transferkapz
 * code.coding[loinc] = $loinc#69578-3 "Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin"
 //* code.coding[sct] = $sct#TODO
 * method from MII_VS_Lufu_SCT_Technique (required)
-* derivedFrom only Reference(MII_PR_Lungenfunktion_DLCO or MII_PR_Lungenfunktion_VA or MII_PR_Lungenfunktion_Hb)
+* derivedFrom only Reference(MII_PR_Lungenfunktion_KCO or $MII-Laboruntersuchung)
 //* component[predicted].code.coding[sct] = $sct#TODO
 //* component[predicted].code.coding[loinc] = $loinc#TODO
 //* component[percentPredicted].code.coding[sct] = $sct#TODO
