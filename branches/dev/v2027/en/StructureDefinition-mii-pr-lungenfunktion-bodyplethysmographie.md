@@ -259,7 +259,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "slicing" : {
         "discriminator" : [{
           "type" : "profile",
-          "path" : "$this.resolve"
+          "path" : "$this.resolve()"
         }],
         "rules" : "open"
       }

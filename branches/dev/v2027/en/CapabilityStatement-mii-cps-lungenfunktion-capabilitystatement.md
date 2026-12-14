@@ -1101,7 +1101,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
           "valueCode" : "SHALL"
         }],
         "name" : "medication",
-        "definition" : "http://hl7.org/fhir/SearchParameter/MedicationAdministration-medications-medication",
+        "definition" : "http://hl7.org/fhir/SearchParameter/medications-medication",
         "type" : "reference"
       },
       {
@@ -1183,7 +1183,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
           "valueCode" : "SHALL"
         }],
         "name" : "code",
-        "definition" : "http://hl7.org/fhir/SearchParameter/Medication-clinical-code",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-code",
         "type" : "token"
       },
       {

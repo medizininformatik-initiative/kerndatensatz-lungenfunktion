@@ -295,7 +295,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "slicing" : {
         "discriminator" : [{
           "type" : "profile",
-          "path" : "$this.resolve"
+          "path" : "$this.resolve()"
         }],
         "rules" : "open"
       }
