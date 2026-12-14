@@ -74,16 +74,27 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 **Datum:** 2026-12-19
 
-**Changed:** **Breaking** "/ext/" aus den URLs entfernt
-**Fixed:** Lizenz in Umgebungsvariablen eingefügt 
-**Fixed:** Tippfehler im ValueSet SCT Procedure
-**Fixed:** UCUM Einheiten ausgebessert in BF, sG und Hb
-**Fixed:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
-**Fixed:** Slicing-Regeln angepasst für Validierung
-**Fixed:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation
-**Added:** CRMI in allen Ressourcen hinzugefügt
-**Removed:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt
-**Removed:** Alle TODO-Codes entfernt aus Profilen
+**Changed:** **Breaking** "/ext/" deleted from URLs
+**Changed:** **Breaking** CPS-URL changed for namingconventions
+**Changed:** **Breaking** Hb-Profile from CDS Labor
+**Changed:** **Breaking** Typo in URL of Observation_RV_TLC
+**Changed:** **Breaking** LM-URL changed for namingconventions
+**Fixed:** URL searchparameters
+**Fixed:** IDs in examples
+**Fixed:** examples suited to profiles
+**Fixed:** Add licence in enviromentvariables 
+**Fixed:** Typo in ValueSet SCT Procedure
+**Fixed:** UCUM units in BF, sG and Hb
+**Fixed:** Slicing-system changed to SNOMED CT without versioning
+**Fixed:** Slicing-rules fixed for Validierung
+**Fixed:** Slicing-pattern changed to "isActive" for Methacholine Medication
+**Fixed:** Typo in Provokationprocedure.code
+**Fixed:** added experimental-Tag in profiles
+**Added:** added CRMI to all ressources
+**Added:** VS SCT Findings expanded with respiratory measurements
+**Removed:** ValueSet for DiagnosticReport.code for to less codes
+**Removed:** all TODO-codes from profiles and examples
+
 
 #### Version 2027.0.0-ballot.1
 
