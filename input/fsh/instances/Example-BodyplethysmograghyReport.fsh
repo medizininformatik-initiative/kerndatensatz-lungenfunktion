@@ -22,5 +22,6 @@ Title: "MII Example Lungenfunktion Bodyplethysmographie Befund"
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-sg-total)
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-sr-eff)
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-sr-total)
+* result[+] = Reference(Observation/mii-exa-lungenfunktion-bf)
 * conclusion = "Increased lung compliance"
 * conclusionCode = $sct#21368004 "Increased lung compliance (finding)"
