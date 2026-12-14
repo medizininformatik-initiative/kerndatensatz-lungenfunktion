@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-provokationstest-messung
 Title: "MII PR Lungenfunktion Provokations Messung"
 Description: "Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Provocationstest_Measurement)
 * insert Translation(^title, en-US, MII PR Lungfunction Provocationstest Measurement)
@@ -16,7 +17,7 @@ Description: "Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird
 * insert LicenseCodeableCCBY40
 //Profile
 * partOf MS
-* category.coding[sct] = $sct#323426006 "Measurement of respiratory function (procedure)"
+* category.coding[sct] = $sct#23426006 "Measurement of respiratory function (procedure)"
 * code.coding[sct] = $sct#252520007 "Methacholine challenge (procedure)"
 * subject only Reference(Patient)
 * outcome MS
