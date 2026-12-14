@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-umgebung
 Title: "MII PR Lungenfunktion Umgebung"
 Description: "Diese Location beschreibt die Patientenumgebung."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Location)
 * insert Translation(^title, en-US, MII PR Lungfunction Location)
