@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-transferkoeffizient
 Title: "MII PR Lungenfunktion Transferkoeffizient"
 Description: "Dieses Beobachtung beschreibt ein Transferkoeffizient."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-transferkoeffizient"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Transfercoefficient)
 * insert Translation(^title, en-US, MII PR Lungfunction Transfercoefficient)
@@ -69,7 +70,7 @@ Description: "Dieses Beobachtung beschreibt ein Transferkoeffizient."
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code
+* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and

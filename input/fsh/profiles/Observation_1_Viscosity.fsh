@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-1-viskositaet
 Title: "MII PR Lungenfunktion 1/Viscosity"
 Description: "Dieses Beobachtung beschreibt eine spezifische totale Atemwegsleitfähigkeit."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-1-viskositaet"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_1_Viscosity)
 * insert Translation(^title, en-US, MII PR Lungfunction 1/Viscosity)
@@ -68,7 +69,7 @@ Description: "Dieses Beobachtung beschreibt eine spezifische totale Atemwegsleit
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code
+* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and

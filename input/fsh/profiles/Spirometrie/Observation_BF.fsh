@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-bf
 Title: "MII PR Lungenfunktion BF"
 Description: "Dieses Profil beschreibt die Messung der Atemfrequenz."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_BF)
 * insert Translation(^title, en-US, MII PR Lungfunction BF)
@@ -88,7 +89,7 @@ Description: "Dieses Profil beschreibt die Messung der Atemfrequenz."
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code
+* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS

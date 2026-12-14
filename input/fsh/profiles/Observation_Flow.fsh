@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-fluss
 Title: "MII PR Lungenfunktion Fluss"
 Description: "Dieses Beobachtung beschreibt eine Flussmessung."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fluss"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Flow)
 * insert Translation(^title, en-US, MII PR Lungfunction Flow)
@@ -69,7 +70,7 @@ Description: "Dieses Beobachtung beschreibt eine Flussmessung."
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code
+* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and

@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-widerstand
 Title: "MII PR Lungenfunktion Widerstand"
 Description: "Dieses Beobachtung beschreibt eine Widerstandsmessung."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-widerstand"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Resistence)
 * insert Translation(^title, en-US, MII PR Lungfunction Resistence)
@@ -69,7 +70,7 @@ Description: "Dieses Beobachtung beschreibt eine Widerstandsmessung."
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code
+* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and
