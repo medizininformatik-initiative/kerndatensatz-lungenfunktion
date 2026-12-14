@@ -9,7 +9,7 @@ To enable decentralized data analysis via the German Health Research Data Portal
 
 The following lists the content that MUST be stated in the CapabilityStatement. In addition, conformance to the CapabilityStatement below MUST be declared in the respective CapabilityStatement instance under [`CapabilityStatement.instantiates`](https://www.hl7.org/fhir/capabilitystatement-definitions.html#CapabilityStatement.instantiates).
 
-Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata`
+Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement`
 
 The technical detail view is available on the artifact page [MII_CPS_Lungenfunktion](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md).
 

@@ -11,7 +11,7 @@ Um eine dezentrale Datenauswertung mittels des Deutschen Forschungsdatenportals 
 
 Nachfolgend wird aufgelistet, welche Inhalte verpflichtend im CapabilityStatement angegeben werden MÜSSEN. Darüber hinaus MUSS eine Konformität zu dem nachfolgenden CapabilityStatement in der jeweiligen CapabilityStatement-Instanz unter [`CapabilityStatement.instantiates`](https://www.hl7.org/fhir/capabilitystatement-definitions.html#CapabilityStatement.instantiates) angegeben werden.
 
-Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata`
+Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement`
 
 Die technische Detailansicht steht auf der Artefaktseite [MII_CPS_Lungenfunktion](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md).
 
