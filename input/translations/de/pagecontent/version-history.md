@@ -13,7 +13,7 @@ Das Modul **Lungenfunktion (Pulmonary Function)** folgt dem KDS-Schema der Kalen
 (CalVer) in einer SemVer-kompatiblen numerischen Form:
 
 * Format **`JJJJ.MINOR.PATCH[-label]`** — die aktuelle Version ist
-  `2027.0.0-ballot`;
+  `2027.0.0`;
 * **`JJJJ`** — das Jahr, in dem der Leitfaden gilt und genutzt werden soll; es
   tritt an die Stelle der Major-Version;
 * **`MINOR`** — wird für nicht brechende Ergänzungen und Präzisierungen erhöht;

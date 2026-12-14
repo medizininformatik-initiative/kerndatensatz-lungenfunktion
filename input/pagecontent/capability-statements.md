@@ -23,13 +23,7 @@ the respective CapabilityStatement instance under
 [`CapabilityStatement.instantiates`](https://www.hl7.org/fhir/capabilitystatement-definitions.html#CapabilityStatement.instantiates).
 
 Canonical:
-`https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata`
-
-<!-- Corrected during transfer: at this point the source page named the
-     canonical of the BILDGEBUNG module
-     (…/modul-bildgebung/CapabilityStatement/metadata). That is a copy-paste
-     defect in the source; the canonical of the Pulmonary Function module is
-     used here, as carried by the resource itself. -->
+`https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement`
 
 The technical detail view is available on the artifact page
 [MII_CPS_Lungenfunktion](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.html).

@@ -25,12 +25,7 @@ CapabilityStatement-Instanz unter
 angegeben werden.
 
 Canonical:
-`https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata`
-
-<!-- Korrektur beim Transfer: die Quellseite nannte an dieser Stelle den
-     Canonical des Moduls BILDGEBUNG (…/modul-bildgebung/CapabilityStatement/metadata).
-     Das ist ein Copy-Paste-Fehler der Quelle; hier steht der Canonical des
-     Moduls Lungenfunktion, wie ihn die Ressource selbst führt. -->
+`https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement`
 
 Die technische Detailansicht steht auf der Artefaktseite
 [MII_CPS_Lungenfunktion](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.html).
