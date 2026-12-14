@@ -5,6 +5,7 @@ Id: mii-pr-lungenfunktion-methacholine
 Title: "MII PR Lungenfunktion Methacholine"
 Description: "Dieses Profil beschreibt die Angaben zu Methacholine."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Methacholine)
 * insert Translation(^title, en-US, MII PR Lungfunction Methacholine)
@@ -15,7 +16,7 @@ Description: "Dieses Profil beschreibt die Angaben zu Methacholine."
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* code.coding[Pharmazentralnummer] = $pzn#00171345 "Provokit® 0,33%"
+* code.coding[Pharmazentralnummer] = $pzn#00171345 "Provokit® 0,33% 10x2 Durchstechfl. N1"
 * code.coding[atcClassDe] = $atcDE#V04CX03 "Methacholin"
 * ingredient ^slicing.discriminator.type = #pattern
 * ingredient ^slicing.discriminator.path = "isActive"
