@@ -26,7 +26,7 @@
       "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement"
     ]
   },
-  "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -1369,7 +1369,7 @@
             },
             {
               "name": "medication",
-              "definition": "http://hl7.org/fhir/SearchParameter/MedicationAdministration-medication",
+              "definition": "http://hl7.org/fhir/SearchParameter/MedicationAdministration-medications-medication",
               "type": "reference",
               "extension": [
                 {
@@ -1479,7 +1479,7 @@
             },
             {
               "name": "code",
-              "definition": "http://hl7.org/fhir/SearchParameter/Medication-code",
+              "definition": "http://hl7.org/fhir/SearchParameter/Medication-clinical-code",
               "type": "token",
               "extension": [
                 {

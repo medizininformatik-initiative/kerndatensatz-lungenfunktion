@@ -12,7 +12,7 @@
         {
           "code": "720449003",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Pulmonary function report (record artifact)"
         }
       ]
@@ -24,7 +24,7 @@
       {
         "code": "28275007",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Total body plethysmography (procedure)"
       }
     ]
@@ -60,13 +60,13 @@
       "reference": "Observation/mii-exa-lungenfunktion-frc"
     },
     {
-      "reference": "Observation/mii-exa-lungenfunktion-rvl"
+      "reference": "Observation/mii-exa-lungenfunktion-rv"
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-tlc"
     },
     {
-      "reference": "Observation/mii-exa-lungenfunktion-rvl-tlc"
+      "reference": "Observation/mii-exa-lungenfunktion-rv-tlc"
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-r"
@@ -88,7 +88,7 @@
         {
           "code": "21368004",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Increased lung compliance (finding)"
         }
       ]

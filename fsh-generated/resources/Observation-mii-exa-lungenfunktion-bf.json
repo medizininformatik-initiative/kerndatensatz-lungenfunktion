@@ -25,7 +25,7 @@
       {
         "code": "271625008",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Rate of spontaneous respiration (observable entity)"
       }
     ]
@@ -33,7 +33,8 @@
   "valueQuantity": {
     "system": "http://unitsofmeasure.org",
     "code": "/min",
-    "value": 12
+    "value": 12,
+    "unit": "/min"
   },
   "partOf": [
     {
@@ -61,7 +62,7 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Sitting upright (finding)"
       }
     ]

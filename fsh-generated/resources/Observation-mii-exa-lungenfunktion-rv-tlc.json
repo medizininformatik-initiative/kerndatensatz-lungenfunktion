@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-rv-tlc",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"
     ]
   },
   "category": [
@@ -20,7 +20,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -41,28 +41,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "TODO",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 156,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -70,7 +49,7 @@
           {
             "code": "1078210003",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+            "version": "http://snomed.info/sct/11000274103/version/20261115",
             "display": "Z-score calculation technique (qualifier value)"
           }
         ]
@@ -92,7 +71,7 @@
       {
         "code": "1366666000",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Residual volume/total lung capacity ratio (observable entity)"
       }
     ]
@@ -121,7 +100,7 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Sitting upright (finding)"
       }
     ]

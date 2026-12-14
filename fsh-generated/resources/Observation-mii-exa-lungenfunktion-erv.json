@@ -20,7 +20,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -37,27 +37,6 @@
         "code": "L",
         "system": "http://unitsofmeasure.org"
       }
-    },
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "TODO",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 18,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
     }
   ],
   "partOf": [
@@ -71,7 +50,7 @@
       {
         "code": "55532004",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Expiratory reserve volume (observable entity)"
       }
     ]
@@ -100,7 +79,7 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Sitting upright (finding)"
       }
     ]

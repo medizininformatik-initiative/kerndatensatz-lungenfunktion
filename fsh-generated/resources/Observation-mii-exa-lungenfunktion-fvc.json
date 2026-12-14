@@ -20,7 +20,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -28,7 +28,7 @@
           {
             "code": "310521000",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+            "version": "http://snomed.info/sct/11000274103/version/20261115",
             "display": "Expected forced vital capacity (observable entity)"
           }
         ]
@@ -42,7 +42,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -50,7 +50,7 @@
           {
             "code": "445210000",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+            "version": "http://snomed.info/sct/11000274103/version/20261115",
             "display": "Percentage of predicted forced vital capacity (observable entity)"
           }
         ]
@@ -64,7 +64,7 @@
     {
       "coding": [
         {
-          "code": "component:<slice>.code"
+          "code": "component:<slice>.code.coding"
         }
       ],
       "code": {
@@ -72,7 +72,7 @@
           {
             "code": "1078210003",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+            "version": "http://snomed.info/sct/11000274103/version/20261115",
             "display": "Z-score calculation technique (qualifier value)"
           }
         ]
@@ -94,7 +94,7 @@
       {
         "code": "50834005",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Forced vital capacity (observable entity)"
       }
     ]
@@ -123,7 +123,7 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "display": "Sitting upright (finding)"
       }
     ]

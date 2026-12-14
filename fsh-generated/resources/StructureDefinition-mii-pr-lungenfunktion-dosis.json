@@ -62,6 +62,7 @@
     ]
   },
   "status": "active",
+  "experimental": false,
   "date": "2026-12-19",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -203,7 +204,7 @@
         "patternCoding": {
           "code": "1376040001",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
         }
       },

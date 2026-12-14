@@ -163,6 +163,7 @@
     ]
   },
   "status": "active",
+  "experimental": false,
   "date": "2026-12-19",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -211,9 +212,9 @@
         "path": "Procedure.category.coding",
         "sliceName": "sct",
         "patternCoding": {
-          "code": "323426006",
+          "code": "23426006",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Measurement of respiratory function (procedure)"
         }
       },
@@ -224,7 +225,7 @@
         "patternCoding": {
           "code": "252520007",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Methacholine challenge (procedure)"
         }
       },
