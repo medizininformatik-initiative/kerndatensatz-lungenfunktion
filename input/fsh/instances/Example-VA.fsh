@@ -12,9 +12,9 @@ Title: "MII Example Lungenfunktion VA"
 * interpretation = $v3-ObseravtionInterpretation#N
 * method = $sct#249862003 "Sitting upright (finding)"
 * referenceRange.low = 5.11 'L'
-* component[predicted].code = $sct#TODO
-* component[percentPredicted].code = $sct#TODO
+//* component[predicted].code = $sct#TODO
+//* component[percentPredicted].code = $sct#TODO
 * component[z-score].code = $sct#1078210003 "Z-score calculation technique (qualifier value)"
-* component[predicted].valueQuantity = 6.30 'L'
-* component[percentPredicted].valueQuantity = 77 '%'
+//* component[predicted].valueQuantity = 6.30 'L'
+//* component[percentPredicted].valueQuantity = 77 '%'
 * component[z-score].valueQuantity = -2.0 ''

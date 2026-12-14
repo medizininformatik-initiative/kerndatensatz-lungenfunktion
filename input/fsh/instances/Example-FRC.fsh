@@ -13,8 +13,8 @@ Title: "MII Example Lungenfunktion FRC"
 * method = $sct#249862003 "Sitting upright (finding)"
 * referenceRange.low = 2.43 'L'
 * component[predicted].code = $loinc#19847-3 "Functional residual capacity Predicted"
-* component[percentPredicted].code = $sct#TODO
+//* component[percentPredicted].code = $sct#TODO
 * component[z-score].code = $sct#1078210003 "Z-score calculation technique (qualifier value)"
 * component[predicted].valueQuantity = 3.42 'L'
-* component[percentPredicted].valueQuantity = 102 '%'
+//* component[percentPredicted].valueQuantity = 102 '%'
 * component[z-score].valueQuantity = 0.1 ''

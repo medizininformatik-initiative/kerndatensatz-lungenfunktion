@@ -11,7 +11,7 @@ Title: "MII Example Lungenfunktion R tot"
 * valueQuantity = 1.08 'kPa.s'
 * interpretation = $v3-ObseravtionInterpretation#N
 * method = $sct#249862003 "Sitting upright (finding)"
-* component[predicted].code = $sct#TODO
+//* component[predicted].code = $sct#TODO
 * component[percentPredicted].code = $loinc#91981-1 "Airway resistance measured/predicted by Plethysmograph body box"
-* component[predicted].valueQuantity = 1.18 'kPa.s'
+//* component[predicted].valueQuantity = 1.18 'kPa.s'
 * component[percentPredicted].valueQuantity = 92 '%'

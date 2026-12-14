@@ -11,5 +11,5 @@ Title: "MII Example Lungenfunktion Provokation R tot B"
 * valueQuantity = 0.24 'kPa/(L/s)'
 * interpretation = $v3-ObseravtionInterpretation#N
 * method = $sct#249862003 "Sitting upright (finding)"
-* component[predicted].code = $sct#TODO
-* component[predicted].valueQuantity = 0.30 'kPa/(L/s)'
+//* component[predicted].code = $sct#TODO
+//* component[predicted].valueQuantity = 0.30 'kPa/(L/s)'

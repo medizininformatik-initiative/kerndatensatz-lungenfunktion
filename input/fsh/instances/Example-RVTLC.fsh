@@ -15,8 +15,8 @@ Title: "MII Example Lungenfunktion RV/TLC"
 * derivedFrom[0] = Reference(Observation/mii-exa-lungenfunktion-rv)
 * derivedFrom[+] = Reference(Observation/mii-exa-lungenfunktion-tlc)
 * component[predicted].code = $loinc#43252-6 "Residual volume/Total capacity Predicted"
-* component[percentPredicted].code = $sct#TODO
+//* component[percentPredicted].code = $sct#TODO
 * component[z-score].code = $sct#1078210003 "Z-score calculation technique (qualifier value)"
 * component[predicted].valueQuantity = 32.68 '%'
-* component[percentPredicted].valueQuantity = 156 '%'
+//* component[percentPredicted].valueQuantity = 156 '%'
 * component[z-score].valueQuantity = 3.3 ''

@@ -13,6 +13,6 @@ Title: "MII Example Lungenfunktion ERV"
 * method = $sct#249862003 "Sitting upright (finding)"
 * referenceRange.low = 1.31 'L'
 * component[predicted].code = $loinc#19923-2 "Expiratory reserve Predicted"
-* component[percentPredicted].code = $sct#TODO
+//* component[percentPredicted].code = $sct#TODO
 * component[predicted].valueQuantity = 1.31 'L'
-* component[percentPredicted].valueQuantity = 18 '%'
+//* component[percentPredicted].valueQuantity = 18 '%'

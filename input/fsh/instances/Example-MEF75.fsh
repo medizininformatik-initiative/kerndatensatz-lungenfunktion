@@ -12,9 +12,9 @@ Title: "MII Example Lungenfunktion MEF 75"
 * interpretation = $v3-ObseravtionInterpretation#N
 * method = $sct#249862003 "Sitting upright (finding)"
 * referenceRange.low = 4.83 'L/s'
-* component[predicted].code = $sct#TODO
-* component[percentPredicted].code = $sct#TODO
+//* component[predicted].code = $sct#TODO
+//* component[percentPredicted].code = $sct#TODO
 * component[z-score].code = $sct#1078210003 "Z-score calculation technique (qualifier value)"
-* component[predicted].valueQuantity = 7.64 'L/s'
-* component[percentPredicted].valueQuantity = 49 '%'
+//* component[predicted].valueQuantity = 7.64 'L/s'
+//* component[percentPredicted].valueQuantity = 49 '%'
 * component[z-score].valueQuantity = -2.3 ''
