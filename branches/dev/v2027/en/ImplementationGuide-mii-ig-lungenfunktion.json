@@ -1358,7 +1358,7 @@
         "reference" : "Observation/mii-exa-lungenfunktion-rv-tlc"
       },
       "name" : "MII Example Lungenfunktion RV/TLC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"
     },
     {
       "extension" : [{
@@ -1663,18 +1663,6 @@
       },
       "name" : "MII PR Lungenfunktion FVC",
       "description" : "Dieses Profil beschreibt die Messung der forcierten Vitalkapazität.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-lungenfunktion-hb"
-      },
-      "name" : "MII PR Lungenfunktion Hb",
-      "description" : "Dieses Profil beschreibt die Messung des Hämoglobin.",
       "exampleBoolean" : false
     },
     {

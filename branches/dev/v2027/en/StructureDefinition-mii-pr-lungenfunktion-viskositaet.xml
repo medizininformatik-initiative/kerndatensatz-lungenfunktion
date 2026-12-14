@@ -56,7 +56,7 @@
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck03.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.</span><a href="StructureDefinition-mii-pr-lungenfunktion-viskositaet-definitions.html#Observation.component" title="detailierte Bestandteile der Beobachtung" class="xhtPieceItalic">Slices for component</a><a name="Observation.component"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceItalic">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceItalic xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic"/><span class="xhtPieceItalic xhtPieceDeEmphasized">0</span><span class="xhtPieceItalic xhtPieceDeEmphasized">..</span><span class="xhtPieceItalic xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#BackboneElement" class="xhtPieceItalic xhtPieceDeEmphasized">BackboneElement</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic">Bestandteile</span><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Slice: </span><span class="xhtPieceItalic">Unordered, Open by pattern:code</span><br class="xhtPieceItalic"/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold xhtPieceItalic">Required Pattern: </a><span class="xhtPieceItalic"/><div><pre class="json"><code>{
   &quot;coding&quot; : [
     {
-      &quot;code&quot; : &quot;component:&lt;slice&gt;.code&quot;
+      &quot;code&quot; : &quot;component:&lt;slice&gt;.code.coding&quot;
     }
   ]
 }</code></pre></div><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Slicing Note: </span><span class="xhtPieceItalic">The rules on this element (including its children) apply to all the slices, but are not repeated in them</span><br class="xhtPieceItalic"/><span class="xhtPieceItalic">Other Changes: </span><a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-lungenfunktion-viskositaet-definitions.html#Observation.component" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details" class="xhtPieceItalic">documentation</a></td></tr>
@@ -92,7 +92,7 @@
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck02403.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for component.:z-score.code.</span>Slices for coding<a name="Observation.component.code.coding.3"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0">Content/Rules for all slices</td></tr>
 <tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck024024.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for component.:z-score.code.Slices for coding.</span><a href="StructureDefinition-mii-pr-lungenfunktion-viskositaet-definitions.html#Observation.component:z-score.code.coding:sct" title="Slice sct: Ein Verweis auf einen von SNOMED CT definierten Code">:sct</a><a name="Observation.component:z-score.code.coding:sct"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0">0..1</td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0">SNOMED CT Code<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="ValueSet-mii-vs-lufu-sct-observable.html" title="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable" class="binding">MII VS Lufu SCT Observable</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span class="binding">)</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a><div><pre class="json"><code>{
   &quot;system&quot; : &quot;http://snomed.info/sct&quot;,
-  &quot;version&quot; : &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;,
+  &quot;version&quot; : &quot;http://snomed.info/sct/11000274103/version/20261115&quot;,
   &quot;code&quot; : &quot;1078210003&quot;,
   &quot;display&quot; : &quot;Z-score calculation technique (qualifier value)&quot;
 }</code></pre></div><br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-lungenfunktion-viskositaet-definitions.html#Observation.component:z-score.code.coding:sct" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
@@ -203,6 +203,7 @@
   <name value="MII_PR_Lungenfunktion_Viskositaet"/>
   <title value="MII PR Lungenfunktion Viskosität"/>
   <status value="active"/>
+  <experimental value="false"/>
   <date value="2026-12-19"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
@@ -3239,7 +3240,7 @@
       </type>
       <patternCodeableConcept>
         <coding>
-          <code value="component:&lt;slice&gt;.code"/>
+          <code value="component:&lt;slice&gt;.code.coding"/>
         </coding>
       </patternCodeableConcept>
       <constraint>
@@ -6831,7 +6832,7 @@
       </type>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="1078210003"/>
         <display value="Z-score calculation technique (qualifier value)"/>
       </patternCoding>
@@ -7312,7 +7313,7 @@
       <definition value="detailierte Bestandteile der Beobachtung"/>
       <patternCodeableConcept>
         <coding>
-          <code value="component:&lt;slice&gt;.code"/>
+          <code value="component:&lt;slice&gt;.code.coding"/>
         </coding>
       </patternCodeableConcept>
       <mustSupport value="true"/>
@@ -7513,7 +7514,7 @@
       <max value="1"/>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="1078210003"/>
         <display value="Z-score calculation technique (qualifier value)"/>
       </patternCoding>

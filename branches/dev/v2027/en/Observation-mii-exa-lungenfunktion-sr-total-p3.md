@@ -17,7 +17,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 **partOf**: 
 
 * [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
 
 **status**: Final
 
@@ -34,13 +34,6 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 **interpretation**: Normal
 
 **method**: Sitting upright (finding)
-
-### Components
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Value[x]** |
-| * | TODO | 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s') |
 
 
 
@@ -91,25 +84,11 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  }]
+  }
 }
 
 ```

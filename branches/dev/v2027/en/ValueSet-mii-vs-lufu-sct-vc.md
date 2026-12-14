@@ -25,6 +25,8 @@ Import the ValueSet for lungfunction vital capacity
 
 ### Expansion
 
+No Expansion for this valueset (Unsupported Code System Version)
+
 -------
 
  [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -75,7 +77,7 @@ Import the ValueSet for lungfunction vital capacity
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "268379003",
         "display" : "Vital capacity (observable entity)"

@@ -1,7 +1,7 @@
 [{
   "id" : "mii-cps-lungenfunktion-capabilitystatement",
   "type" : "CapabilityStatement",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement",
   "version" : "2027.0.0",
   "name" : "MII_CPS_Lungenfunktion_CapabilityStatement"
 },
@@ -15,7 +15,7 @@
 {
   "id" : "mii-lm-lungenfunktion",
   "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-lm-lungenfunktion",
   "version" : "2027.0.0",
   "name" : "MII_LM_Lungenfunktion"
 },
@@ -146,13 +146,6 @@
   "name" : "MII_PR_Lungenfunktion_FVC"
 },
 {
-  "id" : "mii-pr-lungenfunktion-hb",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb",
-  "version" : "2027.0.0",
-  "name" : "MII_PR_Lungenfunktion_Hb"
-},
-{
   "id" : "mii-pr-lungenfunktion-ic",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic",
@@ -267,7 +260,7 @@
 {
   "id" : "mii-pr-lungenfunktion-rv-tlc",
   "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc",
   "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_RV_TLC"
 },

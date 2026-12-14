@@ -39,11 +39,12 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
 | - | **Low** |
 | * | 4.83 L/s (Details: UCUM codeL/s = 'L/s') |
 
-> **component****code**: TODO**value**: 7.64 L/s (Details: UCUM codeL/s = 'L/s')
+### Components
 
-> **component****code**: TODO**value**: 49 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -2.3
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Z-score calculation technique (qualifier value) | -2.3 |
 
 
 
@@ -69,7 +70,7 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251921003",
       "display" : "Maximum expiratory flow rate at 75 percent of vital capacity (observable entity)"
     }]
@@ -92,7 +93,7 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -108,35 +109,7 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 7.64,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "L/s"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 49,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

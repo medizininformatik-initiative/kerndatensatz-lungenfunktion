@@ -96,7 +96,7 @@ Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-k
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -146,7 +146,7 @@ Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-k
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

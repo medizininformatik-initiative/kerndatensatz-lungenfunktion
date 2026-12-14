@@ -14,7 +14,7 @@
 
 Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
 
-**code**: Provokit® 0,33%
+**code**: Provokit® 0,33% 10x2 Durchstechfl. N1
 
 > **ingredient****item**: Methacholine chloride (substance)**isActive**: true**strength**: 33 mg (Details: UCUM codemg = 'mg')/10 ml (Details: UCUM codeml = 'ml')
 
@@ -35,14 +35,14 @@ Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenf
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/ifa/pzn",
       "code" : "00171345",
-      "display" : "Provokit® 0,33%"
+      "display" : "Provokit® 0,33% 10x2 Durchstechfl. N1"
     }]
   },
   "ingredient" : [{
     "itemCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "109196007",
         "display" : "Methacholine chloride (substance)"
       }]
@@ -67,7 +67,7 @@ Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenf
     "itemCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "11713004",
         "display" : "Water (substance)"
       }]

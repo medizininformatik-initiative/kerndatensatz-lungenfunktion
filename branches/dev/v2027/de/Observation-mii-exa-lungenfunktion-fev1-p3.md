@@ -17,7 +17,7 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
 **partOf**: 
 
 * [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
 
 **status**: Final
 
@@ -69,7 +69,7 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "59328004",
       "display" : "Forced expired volume in 1 second (observable entity)"
     }]
@@ -92,7 +92,7 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -101,7 +101,7 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "310520004",
         "display" : "Expected forced expired volume in 1 second (observable entity)"
       }]

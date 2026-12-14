@@ -32,10 +32,6 @@ Profile: [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunkt
 
 **method**: Sitting upright (finding)
 
-> **component****code**: TODO**value**: 0.85 /(kPa.s) (Details: UCUM code/(kPa.s) = '/(kPa.s)')
-
-> **component****code**: TODO**value**: 108 % (Details: UCUM code% = '%')
-
 
 
 ## Resource Content
@@ -60,7 +56,7 @@ Profile: [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunkt
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "79412009",
       "display" : "Specific airway conductance (observable entity)"
     }]
@@ -83,39 +79,11 @@ Profile: [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunkt
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.85,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "/(kPa.s)"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 108,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  }]
+  }
 }
 
 ```

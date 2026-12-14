@@ -67,7 +67,7 @@ Profile: [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "29533001",
       "display" : "Inspiratory capacity (observable entity)"
     }]
@@ -90,7 +90,7 @@ Profile: [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]

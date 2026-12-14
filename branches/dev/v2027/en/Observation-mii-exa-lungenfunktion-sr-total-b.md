@@ -32,13 +32,6 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **method**: Sitting upright (finding)
 
-### Components
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Value[x]** |
-| * | TODO | 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s') |
-
 
 
 ## Resource Content
@@ -85,25 +78,11 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  }]
+  }
 }
 
 ```

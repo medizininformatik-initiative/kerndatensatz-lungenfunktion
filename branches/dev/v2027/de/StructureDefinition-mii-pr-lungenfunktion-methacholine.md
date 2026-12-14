@@ -231,6 +231,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
@@ -294,7 +295,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "patternCoding" : {
         "system" : "http://fhir.de/CodeSystem/ifa/pzn",
         "code" : "00171345",
-        "display" : "Provokit® 0,33%"
+        "display" : "Provokit® 0,33% 10x2 Durchstechfl. N1"
       }
     },
     {
@@ -339,7 +340,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "SNOMED",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "109196007",
         "display" : "Methacholine chloride (substance)"
       }
@@ -391,7 +392,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "SNOMED",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "11713004",
         "display" : "Water (substance)"
       }

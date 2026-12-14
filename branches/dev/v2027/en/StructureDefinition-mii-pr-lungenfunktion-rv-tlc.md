@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc | *Version*:2027.0.0 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_RV_TLC |
 
  
@@ -18,7 +18,6 @@ The profile describes a observation for testing of lungfunction.
 
 * Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)
 * Examples for this Profile: [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-rv-tlc.json)
 
@@ -153,7 +152,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "start" : "2027"
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc",
   "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_RV_TLC",
   "_name" : {
@@ -264,7 +263,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1366666000",
         "display" : "Residual volume/total lung capacity ratio (observable entity)"
       }

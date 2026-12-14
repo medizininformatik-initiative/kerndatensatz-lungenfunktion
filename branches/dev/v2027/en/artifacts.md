@@ -47,7 +47,6 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR Lungenfunktion FRC  ](StructureDefinition-mii-pr-lungenfunktion-frc.md) | Dieses Profil beschreibt die Messung der funktionellen Residualkapazität. |
 | [ MII PR Lungenfunktion FVC  ](StructureDefinition-mii-pr-lungenfunktion-fvc.md) | Dieses Profil beschreibt die Messung der forcierten Vitalkapazität. |
 | [ MII PR Lungenfunktion Fluss  ](StructureDefinition-mii-pr-lungenfunktion-fluss.md) | Dieses Beobachtung beschreibt eine Flussmessung. |
-| [ MII PR Lungenfunktion Hb  ](StructureDefinition-mii-pr-lungenfunktion-hb.md) | Dieses Profil beschreibt die Messung des Hämoglobin. |
 | [ MII PR Lungenfunktion IC  ](StructureDefinition-mii-pr-lungenfunktion-ic.md) | Dieses Profil beschreibt die Messung der inspiratorischen Kapazität. |
 | [ MII PR Lungenfunktion KCO  ](StructureDefinition-mii-pr-lungenfunktion-kco.md) | Dieses Profil beschreibt die Messung der Transferkapzität von Kohlenstoffmonoxid. |
 | [ MII PR Lungenfunktion KCOc  ](StructureDefinition-mii-pr-lungenfunktion-kcoc.md) | Dieses Profil beschreibt die Messung der korrigierten Transferkapzität von Kohlenstoffmonoxid. |

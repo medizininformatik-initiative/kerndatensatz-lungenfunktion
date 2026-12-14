@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion | *Version*:2027.0.0 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-lm-lungenfunktion | *Version*:2027.0.0 |
 | Active as of 2026-12-19 | *Computable Name*:MII_LM_Lungenfunktion |
 
  
@@ -170,7 +170,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-lm-lungenfunktion",
   "version" : "2027.0.0",
   "name" : "MII_LM_Lungenfunktion",
   "_name" : {
@@ -201,6 +201,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
@@ -238,19 +239,19 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
   }],
   "kind" : "logical",
   "abstract" : false,
-  "type" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion",
+  "type" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-lm-lungenfunktion",
   "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Element",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
-      "id" : "Lungenfunktion",
-      "path" : "Lungenfunktion",
+      "id" : "mii-lm-lungenfunktion",
+      "path" : "mii-lm-lungenfunktion",
       "short" : "Das Erweiterungsmodul Lungenfunktion enthält Datenelemente zur Dokumentation von Lungenfunktionsuntersuchungen (Spirometrie, Bodyplethysmographie, Diffusionskapazität, Provokationstestung) und zugehörigen Befundberichten.",
       "definition" : "MII LogicalModel Modul Lungenfunktion"
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur",
       "short" : "Lungenfunktionsprozedur",
       "definition" : "Generische Prozedur einer Lungenfunktionmessung. Hier soll das MII KDS-Profil Prozedur verwendet werden.",
       "min" : 0,
@@ -264,8 +265,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Status",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Status",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Status",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Status",
       "short" : "Status",
       "definition" : "Status der Lugenfunktionsmessung",
       "min" : 1,
@@ -279,8 +280,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Kategorie",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategoriesierung der Lungenfunktionmessung nach SNOMET-CT: 23426006 |Measurement of respiratory function (procedure)|",
       "min" : 0,
@@ -294,8 +295,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Code",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Code",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Code",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Code",
       "short" : "Code",
       "definition" : "Code für spezifische Lungenfunktionsmessung",
       "min" : 1,
@@ -309,8 +310,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Person",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Person",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Person",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich die Lungenfunktionsmessung bezieht. Hier soll das MII KDS-Profil Person verwendet werden.",
       "min" : 1,
@@ -325,8 +326,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Befundungszeit",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Befundungszeit",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Befundungszeit",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Befundungszeit",
       "short" : "Befundungszeit",
       "definition" : "Befundungszeitpunkt der Lungenfunktionsmessung.",
       "min" : 1,
@@ -340,8 +341,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Durchfuehrungserfolg",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Durchfuehrungserfolg",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Durchfuehrungserfolg",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Durchfuehrungserfolg",
       "short" : "Durchführungserfolg",
       "definition" : "Durchführungserfolg der Lungenfunktionsmessung: Erfolgreich | nicht Erfolgreich | teilweise Erfolgreich",
       "min" : 0,
@@ -355,8 +356,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsprozedur.Bericht",
-      "path" : "Lungenfunktion.Lungenfunktionsprozedur.Bericht",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Bericht",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsprozedur.Bericht",
       "short" : "Bericht",
       "definition" : "Referenz auf den Bericht",
       "min" : 0,
@@ -371,8 +372,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund",
       "short" : "Lungenfunktionsbefund",
       "definition" : "Generischer Befund einer Lungenfunktionsprozedur",
       "min" : 0,
@@ -386,8 +387,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Status",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Status",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Status",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -401,8 +402,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Kategorie",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisierung des Befunds zur Lungenfunktion nach SNOMED-CT: 720449003 |Pulmonary function report (record artifact)|",
       "min" : 1,
@@ -416,8 +417,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Code",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Code",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Code",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Code",
       "short" : "Code",
       "definition" : "Code für den spezifischen Lungenfunktionsbericht.",
       "min" : 1,
@@ -431,8 +432,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Person",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Person",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Person",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Lungenfunktionsbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -447,8 +448,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Fall",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Fall",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Fall",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Fall",
       "short" : "Fall-Referenz",
       "definition" : "Referenz über Fall auf den Versorgungsstellenkontakt. Hier soll das MII KDS-Modul Fall referenziert werden",
       "min" : 0,
@@ -463,8 +464,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Zeitpunkt",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Zeitpunkt",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Zeitpunkt",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Zeitpunkt",
       "short" : "Klinisch relevanter Zeitpunkt",
       "definition" : "Klinisch relevanter Zeitpunkt, auf den sich der Bericht bezieht.",
       "min" : 0,
@@ -478,8 +479,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Periode",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Periode",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Periode",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Periode",
       "short" : "Klinisch relevante Periode",
       "definition" : "Klinisch relevante Periode, auf die sich der Bericht bezieht.",
       "min" : 0,
@@ -493,8 +494,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.ZeitpunktErstellung",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.ZeitpunktErstellung",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.ZeitpunktErstellung",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.ZeitpunktErstellung",
       "short" : "Zeitpunkt der Erstellung",
       "definition" : "Zeitpunkt der Erstellung des Berichts.",
       "min" : 0,
@@ -508,8 +509,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Beobachtung",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Beobachtung",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Beobachtung",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Beobachtung",
       "short" : "Beobachtung",
       "definition" : "Referenz auf die Lungenfunktionsmesswerte.",
       "min" : 0,
@@ -524,8 +525,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.InterpretationBeobachtung",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.InterpretationBeobachtung",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.InterpretationBeobachtung",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.InterpretationBeobachtung",
       "short" : "Interpretation",
       "definition" : "Freitextinterpretation der Lungenfunktionsmessung.",
       "min" : 0,
@@ -539,8 +540,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.StrukturierteInterpretation",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.StrukturierteInterpretation",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.StrukturierteInterpretation",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.StrukturierteInterpretation",
       "short" : "Strukturierte Interpretation",
       "definition" : "Strukturierte Interpretation der Lungenfunktionsmessung.",
       "min" : 0,
@@ -554,8 +555,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsbefund.Dokumentenanhang",
-      "path" : "Lungenfunktion.Lungenfunktionsbefund.Dokumentenanhang",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Dokumentenanhang",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsbefund.Dokumentenanhang",
       "short" : "Dokumentenanhang",
       "definition" : "Anhang der Dokumente und Bilder.",
       "min" : 0,
@@ -569,8 +570,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte",
       "short" : "Lungenfunktionsmesswerte",
       "definition" : "Generische Messwerte einer Lungenfunktionsprozedur",
       "min" : 0,
@@ -584,8 +585,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Prozedur",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Prozedur",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Prozedur",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Prozedur",
       "short" : "Prozedur",
       "definition" : "Prozedur der Lungenfunktionsmessung",
       "min" : 0,
@@ -600,8 +601,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Status",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Status",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Status",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -615,8 +616,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Kategorie",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisierung des Messwerts zur Lungenfunktion.",
       "min" : 1,
@@ -630,8 +631,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Code",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Code",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Code",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Code",
       "short" : "Code",
       "definition" : "Code für den spezifischen Lungenfunktionsbericht.",
       "min" : 1,
@@ -645,8 +646,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Person",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Person",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Person",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Lungenfunktionsbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -661,8 +662,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Dokumentationszeitpunkt",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Dokumentationszeitpunkt",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Dokumentationszeitpunkt",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Dokumentationszeitpunkt",
       "short" : "Dokumentationszeitpunkt ",
       "definition" : "Zeitpunkt an dem der Messwert dokumentiert wurde.",
       "min" : 0,
@@ -676,8 +677,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Messergebnis",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Messergebnis",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Messergebnis",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Messergebnis",
       "short" : "Messergebnis",
       "definition" : "Messergebnis eines Lungenfunktionsmesswert",
       "min" : 0,
@@ -692,8 +693,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Interpretation",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Interpretation",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Interpretation",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Interpretation",
       "short" : "Interpretation",
       "definition" : "Interpretation der Messergebnisse im Bezug zum Referenzintervall.",
       "min" : 0,
@@ -707,8 +708,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Messverfahren",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Messverfahren",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Messverfahren",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Messverfahren",
       "short" : "Messverfahren",
       "definition" : "Verfahren, wie der Messwert aufgenommen wurden.",
       "min" : 0,
@@ -722,8 +723,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall",
       "short" : "Referenzintervall",
       "definition" : "Intervall zur Auswertung des Messwertes",
       "min" : 0,
@@ -737,8 +738,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.UntererReferenzwert",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.UntererReferenzwert",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.UntererReferenzwert",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.UntererReferenzwert",
       "short" : "Unterer Referenzwert",
       "definition" : "Unter Referenzwert, oder auch LLN",
       "min" : 0,
@@ -753,8 +754,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.ObererReferenzwert",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.ObererReferenzwert",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.ObererReferenzwert",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.ObererReferenzwert",
       "short" : "Oberer Referenzwert",
       "definition" : "Oberer Refernzwert, oder auch ULN",
       "min" : 0,
@@ -769,8 +770,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.Referenzalter",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.Referenzalter",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.Referenzalter",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Referenzintervall.Referenzalter",
       "short" : "Referenzalter",
       "definition" : "Alter, auf welchen sich das Referenzintervall bezieht.",
       "min" : 0,
@@ -785,8 +786,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.WeitereMesswerte",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.WeitereMesswerte",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.WeitereMesswerte",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.WeitereMesswerte",
       "short" : "WeitereMesswert",
       "definition" : "Weitere Messwerte, die mit diesem zusammengehören.",
       "min" : 0,
@@ -801,8 +802,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Bezugsmesswerte",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Bezugsmesswerte",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bezugsmesswerte",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bezugsmesswerte",
       "short" : "Bezugsmesswerte",
       "definition" : "Messwerte, aus welche dieser berechnet wurde.",
       "min" : 0,
@@ -817,8 +818,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte",
       "short" : "Bewertungsmesswerte",
       "definition" : "Messwerte, die zur Bewertung dieses Messwerts dient.",
       "min" : 0,
@@ -832,8 +833,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VorhergesagterMesswert",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VorhergesagterMesswert",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VorhergesagterMesswert",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VorhergesagterMesswert",
       "short" : "Vorhergesagter Messwert",
       "definition" : "Messwert, der personenbezogen vorhergesagt wird.",
       "min" : 0,
@@ -848,8 +849,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VerhaeltnisZurVorhersage",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VerhaeltnisZurVorhersage",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VerhaeltnisZurVorhersage",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.VerhaeltnisZurVorhersage",
       "short" : "Verhältnis zur Vorhersage",
       "definition" : "Verhältnis von Messwert zum vorhergesagtem Messwert.",
       "min" : 0,
@@ -864,8 +865,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.zScore",
-      "path" : "Lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.zScore",
+      "id" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.zScore",
+      "path" : "mii-lm-lungenfunktion.Lungenfunktionsmesswerte.Bewertungsmesswerte.zScore",
       "short" : "z-Score",
       "definition" : "z-Score zur Bewertung des Messwerts",
       "min" : 0,
@@ -880,8 +881,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen",
-      "path" : "Lungenfunktion.Umgebungsvariablen",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen",
       "short" : "Umgebungsvariablen",
       "definition" : "Umgebungsvariablen zur Beschreibung des Patientenumfeld",
       "min" : 0,
@@ -894,8 +895,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Umgebung",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Umgebung",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung",
       "short" : "Umgebung",
       "definition" : "Umgebung in der der Messwert aufgenommen wurde",
       "min" : 0,
@@ -909,8 +910,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Umgebung.Standorttyp",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Umgebung.Standorttyp",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung.Standorttyp",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung.Standorttyp",
       "short" : "Standorttyp",
       "definition" : "Typ der Umgebung des Patienten",
       "min" : 0,
@@ -924,8 +925,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Umgebung.Standortform",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Umgebung.Standortform",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung.Standortform",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung.Standortform",
       "short" : "Standortform",
       "definition" : "Standortform der Umgebung, zur Dokumentation von Innen oder Außen",
       "min" : 0,
@@ -939,8 +940,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit",
       "short" : "Luftfeuchtigkeit",
       "definition" : "relative Luftfeuchtigkeit in der Patientenumgebung",
       "min" : 0,
@@ -954,8 +955,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Status",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Status",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Status",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -969,8 +970,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Kategorie",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisierung des Messwerts zur Lungenfunktion.",
       "min" : 1,
@@ -984,8 +985,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Code",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Code",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Code",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Code",
       "short" : "Code",
       "definition" : "Code für den spezifischen Lungenfunktionsbericht.",
       "min" : 1,
@@ -999,8 +1000,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Person",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Person",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Person",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Lungenfunktionsbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -1015,8 +1016,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Fokus",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Fokus",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Fokus",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Fokus",
       "short" : "Fokus",
       "definition" : "Fokus auf den Ort der Messung",
       "min" : 1,
@@ -1031,8 +1032,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Dokumentationszeitpunkt",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Dokumentationszeitpunkt",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Dokumentationszeitpunkt",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Dokumentationszeitpunkt",
       "short" : "Dokumentationszeitpunkt ",
       "definition" : "Zeitpunkt an dem der Messwert dokumentiert wurde.",
       "min" : 0,
@@ -1046,8 +1047,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Messergebnis",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Messergebnis",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Messergebnis",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Messergebnis",
       "short" : "Messergebnis",
       "definition" : "Messergebnis eines Lungenfunktionsmesswert",
       "min" : 0,
@@ -1062,8 +1063,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Interpretation",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Interpretation",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Interpretation",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Luftfeuchtigkeit.Interpretation",
       "short" : "Interpretation",
       "definition" : "Interpretation der Messergebnisse im Bezug zum Referenzintervall.",
       "min" : 0,
@@ -1077,8 +1078,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur",
       "short" : "Lufttemperatur",
       "definition" : "Lufttemperatur in der Patientenumgebung",
       "min" : 0,
@@ -1092,8 +1093,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Status",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Status",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Status",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -1107,8 +1108,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Kategorie",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisierung des Messwerts zur Lungenfunktion.",
       "min" : 1,
@@ -1122,8 +1123,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Code",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Code",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Code",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Code",
       "short" : "Code",
       "definition" : "Code für den spezifischen Lungenfunktionsbericht.",
       "min" : 1,
@@ -1137,8 +1138,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Person",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Person",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Person",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Lungenfunktionsbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -1153,8 +1154,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Fokus",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Fokus",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Fokus",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Fokus",
       "short" : "Fokus",
       "definition" : "Fokus auf den Ort der Messung",
       "min" : 1,
@@ -1169,8 +1170,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Dokumentationszeitpunkt",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Dokumentationszeitpunkt",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Dokumentationszeitpunkt",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Dokumentationszeitpunkt",
       "short" : "Dokumentationszeitpunkt ",
       "definition" : "Zeitpunkt an dem der Messwert dokumentiert wurde.",
       "min" : 0,
@@ -1184,8 +1185,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Messergebnis",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Messergebnis",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Messergebnis",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Messergebnis",
       "short" : "Messergebnis",
       "definition" : "Messergebnis eines Lungenfunktionsmesswert",
       "min" : 0,
@@ -1200,8 +1201,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Interpretation",
-      "path" : "Lungenfunktion.Umgebungsvariablen.Lufttemperatur.Interpretation",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Interpretation",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.Lufttemperatur.Interpretation",
       "short" : "Interpretation",
       "definition" : "Interpretation der Messergebnisse im Bezug zum Referenzintervall.",
       "min" : 0,
@@ -1215,8 +1216,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration",
       "short" : "CO2 Konzentration",
       "definition" : "CO2 Konzentration in der Patientenumgebung",
       "min" : 0,
@@ -1230,8 +1231,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Status",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Status",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Status",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -1245,8 +1246,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Kategorie",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Kategorie",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Kategorie",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisierung des Messwerts zur Lungenfunktion.",
       "min" : 1,
@@ -1260,8 +1261,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Code",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Code",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Code",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Code",
       "short" : "Code",
       "definition" : "Code für den spezifischen Lungenfunktionsbericht.",
       "min" : 1,
@@ -1275,8 +1276,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Person",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Person",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Person",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Lungenfunktionsbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -1291,8 +1292,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Fokus",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Fokus",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Fokus",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Fokus",
       "short" : "Fokus",
       "definition" : "Fokus auf den Ort der Messung",
       "min" : 1,
@@ -1307,8 +1308,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Dokumentationszeitpunkt",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Dokumentationszeitpunkt",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Dokumentationszeitpunkt",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Dokumentationszeitpunkt",
       "short" : "Dokumentationszeitpunkt ",
       "definition" : "Zeitpunkt an dem der Messwert dokumentiert wurde.",
       "min" : 0,
@@ -1322,8 +1323,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Messergebnis",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Messergebnis",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Messergebnis",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Messergebnis",
       "short" : "Messergebnis",
       "definition" : "Messergebnis eines Lungenfunktionsmesswert",
       "min" : 0,
@@ -1338,8 +1339,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       }]
     },
     {
-      "id" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Interpretation",
-      "path" : "Lungenfunktion.Umgebungsvariablen.CO2Konzentration.Interpretation",
+      "id" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Interpretation",
+      "path" : "mii-lm-lungenfunktion.Umgebungsvariablen.CO2Konzentration.Interpretation",
       "short" : "Interpretation",
       "definition" : "Interpretation der Messergebnisse im Bezug zum Referenzintervall.",
       "min" : 0,

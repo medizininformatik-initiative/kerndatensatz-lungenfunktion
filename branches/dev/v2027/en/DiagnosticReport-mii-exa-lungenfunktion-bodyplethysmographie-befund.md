@@ -52,12 +52,18 @@ Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr
   * **Value**: 3.48 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >2.43 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
-* **Code**: *Observation*
+* **Code**: [Residual volume](Observation-mii-exa-lungenfunktion-rv.md)
+  * **Value**: 3.01 L (Details: UCUM codeL = 'L')
+  * **Reference Range**: >1.43 L (Details: UCUM codeL = 'L')
+  * **Flags**: Final,Normal
 * **Code**: [Total lung capacity (observable entity)](Observation-mii-exa-lungenfunktion-tlc.md)
   * **Value**: 5 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >5.67 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
-* **Code**: *Observation*
+* **Code**: [Residual volume/total lung capacity ratio (observable entity)](Observation-mii-exa-lungenfunktion-rv-tlc.md)
+  * **Value**: 50.95 % (Details: UCUM code% = '%')
+  * **Reference Range**: >23.73 % (Details: UCUM code% = '%')
+  * **Flags**: Final,Normal
 * **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-r.md)
   * **Value**: 0.45 kPa/(L/s) (Details: UCUM codekPa/(L/s) = 'kPa/(L/s)')
   * **Reference Range**: 
@@ -96,7 +102,7 @@ Increased lung compliance
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "720449003",
       "display" : "Pulmonary function report (record artifact)"
     }]
@@ -104,7 +110,7 @@ Increased lung compliance
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "28275007",
       "display" : "Total body plethysmography (procedure)"
     }]
@@ -139,13 +145,13 @@ Increased lung compliance
     "reference" : "Observation/mii-exa-lungenfunktion-frc"
   },
   {
-    "reference" : "Observation/mii-exa-lungenfunktion-rvl"
+    "reference" : "Observation/mii-exa-lungenfunktion-rv"
   },
   {
     "reference" : "Observation/mii-exa-lungenfunktion-tlc"
   },
   {
-    "reference" : "Observation/mii-exa-lungenfunktion-rvl-tlc"
+    "reference" : "Observation/mii-exa-lungenfunktion-rv-tlc"
   },
   {
     "reference" : "Observation/mii-exa-lungenfunktion-r"
@@ -163,7 +169,7 @@ Increased lung compliance
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "21368004",
       "display" : "Increased lung compliance (finding)"
     }]

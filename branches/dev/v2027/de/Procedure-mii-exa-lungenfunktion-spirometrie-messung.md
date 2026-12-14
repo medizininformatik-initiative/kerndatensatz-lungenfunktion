@@ -45,7 +45,7 @@ Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-l
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "23426006",
       "display" : "Measurement of respiratory function (procedure)"
     }]
@@ -53,7 +53,7 @@ Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-l
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "127783003",
       "display" : "Spirometry (procedure)"
     }]
@@ -68,7 +68,7 @@ Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-l
   "outcome" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "385669000",
       "display" : "Successful (qualifier value)"
     }]

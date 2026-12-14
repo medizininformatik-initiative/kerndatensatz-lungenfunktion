@@ -18,7 +18,7 @@ Profil: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunkt
 
 **status**: Completed
 
-**medication**: [Medication Provokit® 0,33%](Medication-mii-exa-lungenfunktion-methacholine.md)
+**medication**: [Medication Provokit® 0,33% 10x2 Durchstechfl. N1](Medication-mii-exa-lungenfunktion-methacholine.md)
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 

@@ -26,7 +26,7 @@
     </coding>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="271625008"/>
       <display value="Rate of spontaneous respiration (observable entity)"/>
     </coding>
@@ -38,6 +38,7 @@
   <issued value="2024-07-19T13:03:20+02:00"/>
   <valueQuantity>
     <value value="12"/>
+    <unit value="/min"/>
     <system value="http://unitsofmeasure.org"/>
     <code value="/min"/>
   </valueQuantity>
@@ -50,7 +51,7 @@
   <method>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="249862003"/>
       <display value="Sitting upright (finding)"/>
     </coding>

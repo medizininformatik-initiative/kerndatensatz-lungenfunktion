@@ -204,6 +204,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
@@ -550,7 +551,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "max" : "1",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "250780004",
         "display" : "Carbon dioxide concentration (observable entity)"
       }

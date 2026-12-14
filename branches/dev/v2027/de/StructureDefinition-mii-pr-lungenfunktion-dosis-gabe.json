@@ -135,6 +135,7 @@
   "name" : "MII_PR_Lungenfunktion_Dosis_Gabe",
   "title" : "MII PR Lungenfunktion Dosisgabe",
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{

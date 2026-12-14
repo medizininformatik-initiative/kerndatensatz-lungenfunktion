@@ -62,7 +62,7 @@ Profil: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf.
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "271625008",
       "display" : "Rate of spontaneous respiration (observable entity)"
     }]
@@ -74,6 +74,7 @@ Profil: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf.
   "issued" : "2024-07-19T13:03:20+02:00",
   "valueQuantity" : {
     "value" : 12,
+    "unit" : "/min",
     "system" : "http://unitsofmeasure.org",
     "code" : "/min"
   },
@@ -86,7 +87,7 @@ Profil: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf.
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]

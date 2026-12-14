@@ -32,9 +32,12 @@ Profil: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfu
 
 **method**: Sitting upright (finding)
 
-> **component****code**: TODO**value**: 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
+### Components
 
-> **component****code**: Airway resistance measured/predicted by Plethysmograph body box**value**: 130 % (Details: UCUM code% = '%')
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Airway resistance measured/predicted by Plethysmograph body box | 130 % (Details: UCUM code% = '%') |
 
 
 
@@ -82,26 +85,12 @@ Profil: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfu
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
   },
   "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  },
-  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",

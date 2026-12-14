@@ -10,7 +10,7 @@
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck1034.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.code.Slices for coding.</span><a href="StructureDefinition-mii-pr-lungenfunktion-methacholine-definitions.html#Medication.code.coding:Pharmazentralnummer" title="Slice Pharmazentralnummer">:Pharmazentralnummer</a><a name="Medication.code.coding:Pharmazentralnummer"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">PZN Code</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a><div><pre class="json"><code>{
   &quot;system&quot; : &quot;http://fhir.de/CodeSystem/ifa/pzn&quot;,
   &quot;code&quot; : &quot;00171345&quot;,
-  &quot;display&quot; : &quot;Provokit® 0,33%&quot;
+  &quot;display&quot; : &quot;Provokit® 0,33% 10x2 Durchstechfl. N1&quot;
 }</code></pre></div></td></tr>
 <tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck1024.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.code.Slices for coding.</span><a href="StructureDefinition-mii-pr-lungenfunktion-methacholine-definitions.html#Medication.code.coding:atcClassDe" title="Slice atcClassDe">:atcClassDe</a><a name="Medication.code.coding:atcClassDe"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">ATC Klassifikation deutsche Version</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a><div><pre class="json"><code>{
   &quot;system&quot; : &quot;http://fhir.de/CodeSystem/bfarm/atc&quot;,
@@ -24,7 +24,7 @@
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck035243.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.Slices for ingredient.:Wirkstoff.Slices for item[x].:itemCodeableConcept.</span>Slices for coding<a name="Medication.ingredient.item_x_.coding"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0">Content/Rules for all slices</td></tr>
 <tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck0352424.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.Slices for ingredient.:Wirkstoff.Slices for item[x].:itemCodeableConcept.Slices for coding.</span><a href="StructureDefinition-mii-pr-lungenfunktion-methacholine-definitions.html#Medication.ingredient:Wirkstoff.item[x]:itemCodeableConcept.coding:SNOMED" title="Slice SNOMED">:SNOMED</a><a name="Medication.ingredient:Wirkstoff.item_x_:itemCodeableConcept.coding:SNOMED"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">SNOMED CT Code</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a><div><pre class="json"><code>{
   &quot;system&quot; : &quot;http://snomed.info/sct&quot;,
-  &quot;version&quot; : &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;,
+  &quot;version&quot; : &quot;http://snomed.info/sct/11000274103/version/20261115&quot;,
   &quot;code&quot; : &quot;109196007&quot;,
   &quot;display&quot; : &quot;Methacholine chloride (substance)&quot;
 }</code></pre></div></td></tr>
@@ -48,7 +48,7 @@
 <tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck025243.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: white; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.Slices for ingredient.:Loesung.Slices for item[x].:itemCodeableConcept.</span>Slices for coding<a name="Medication.ingredient.item_x_.coding.2"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0">Content/Rules for all slices</td></tr>
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck0252424.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Medication.Slices for ingredient.:Loesung.Slices for item[x].:itemCodeableConcept.Slices for coding.</span><a href="StructureDefinition-mii-pr-lungenfunktion-methacholine-definitions.html#Medication.ingredient:Loesung.item[x]:itemCodeableConcept.coding:SNOMED" title="Slice SNOMED">:SNOMED</a><a name="Medication.ingredient:Loesung.item_x_:itemCodeableConcept.coding:SNOMED"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">SNOMED CT Code</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a><div><pre class="json"><code>{
   &quot;system&quot; : &quot;http://snomed.info/sct&quot;,
-  &quot;version&quot; : &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;,
+  &quot;version&quot; : &quot;http://snomed.info/sct/11000274103/version/20261115&quot;,
   &quot;code&quot; : &quot;11713004&quot;,
   &quot;display&quot; : &quot;Water (substance)&quot;
 }</code></pre></div></td></tr>
@@ -168,6 +168,7 @@
   <name value="MII_PR_Lungenfunktion_Methacholine"/>
   <title value="MII PR Lungenfunktion Methacholine"/>
   <status value="active"/>
+  <experimental value="false"/>
   <date value="2026-12-19"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
@@ -1009,7 +1010,7 @@
       <patternCoding>
         <system value="http://fhir.de/CodeSystem/ifa/pzn"/>
         <code value="00171345"/>
-        <display value="Provokit® 0,33%"/>
+        <display value="Provokit® 0,33% 10x2 Durchstechfl. N1"/>
       </patternCoding>
       <constraint>
         <key value="ele-1"/>
@@ -5990,7 +5991,7 @@
       </type>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="109196007"/>
         <display value="Methacholine chloride (substance)"/>
       </patternCoding>
@@ -7982,7 +7983,7 @@
       </type>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="11713004"/>
         <display value="Water (substance)"/>
       </patternCoding>
@@ -8793,7 +8794,7 @@
       <patternCoding>
         <system value="http://fhir.de/CodeSystem/ifa/pzn"/>
         <code value="00171345"/>
-        <display value="Provokit® 0,33%"/>
+        <display value="Provokit® 0,33% 10x2 Durchstechfl. N1"/>
       </patternCoding>
     </element>
     <element id="Medication.code.coding:atcClassDe">
@@ -8833,7 +8834,7 @@
       <sliceName value="SNOMED"/>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="109196007"/>
         <display value="Methacholine chloride (substance)"/>
       </patternCoding>
@@ -8879,7 +8880,7 @@
       <sliceName value="SNOMED"/>
       <patternCoding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="11713004"/>
         <display value="Water (substance)"/>
       </patternCoding>

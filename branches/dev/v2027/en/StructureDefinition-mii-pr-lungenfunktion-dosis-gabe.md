@@ -195,6 +195,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{

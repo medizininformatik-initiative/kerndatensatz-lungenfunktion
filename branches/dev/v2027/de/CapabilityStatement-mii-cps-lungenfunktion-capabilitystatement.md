@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata | *Version*:2027.0.0 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement | *Version*:2027.0.0 |
 | Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_CPS_Lungenfunktion_CapabilityStatement |
 
  
@@ -158,7 +158,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
       }]
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/metadata",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement",
   "version" : "2027.0.0",
   "name" : "MII_CPS_Lungenfunktion_CapabilityStatement",
   "title" : "MII CPS Lungenfunktion CapabilityStatement",
@@ -1101,7 +1101,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
           "valueCode" : "SHALL"
         }],
         "name" : "medication",
-        "definition" : "http://hl7.org/fhir/SearchParameter/MedicationAdministration-medication",
+        "definition" : "http://hl7.org/fhir/SearchParameter/MedicationAdministration-medications-medication",
         "type" : "reference"
       },
       {
@@ -1183,7 +1183,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
           "valueCode" : "SHALL"
         }],
         "name" : "code",
-        "definition" : "http://hl7.org/fhir/SearchParameter/Medication-code",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Medication-clinical-code",
         "type" : "token"
       },
       {

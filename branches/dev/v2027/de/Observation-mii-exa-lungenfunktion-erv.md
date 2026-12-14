@@ -39,9 +39,12 @@ Profil: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lunge
 | - | **Low** |
 | * | 1.31 L (Details: UCUM codeL = 'L') |
 
-> **component****code**: Expiratory reserve Predicted**value**: 1.31 L (Details: UCUM codeL = 'L')
+### Components
 
-> **component****code**: TODO**value**: 18 % (Details: UCUM code% = '%')
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Expiratory reserve Predicted | 1.31 L (Details: UCUM codeL = 'L') |
 
 
 
@@ -67,7 +70,7 @@ Profil: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lunge
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "55532004",
       "display" : "Expiratory reserve volume (observable entity)"
     }]
@@ -90,7 +93,7 @@ Profil: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lunge
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -114,20 +117,6 @@ Profil: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lunge
       "value" : 1.31,
       "system" : "http://unitsofmeasure.org",
       "code" : "L"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
     }
   }]
 }
