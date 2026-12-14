@@ -219,7 +219,7 @@
           "discriminator": [
             {
               "type": "profile",
-              "path": "$this.resolve"
+              "path": "$this.resolve()"
             }
           ],
           "rules": "open"

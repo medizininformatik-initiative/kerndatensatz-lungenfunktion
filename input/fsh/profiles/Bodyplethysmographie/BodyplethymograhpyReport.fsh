@@ -17,7 +17,7 @@ Description: "Diese Ressource beschreibt einen Befunde der Bodyplethysmographie"
 //Profile
 * code.coding[sct] = $sct#28275007 "Total body plethysmography (procedure)"
 * result ^slicing.discriminator.type = #profile
-* result ^slicing.discriminator.path = "$this.resolve"
+* result ^slicing.discriminator.path = "$this.resolve()"
 * result ^slicing.rules = #open
 * result contains
     BF 0..1 MS and
