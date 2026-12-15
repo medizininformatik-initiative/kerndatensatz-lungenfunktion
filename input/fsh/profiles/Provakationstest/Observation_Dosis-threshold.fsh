@@ -1,14 +1,14 @@
 //Head
-Profile: MII_PR_Lungenfunktion_Dosis
+Profile: MII_PR_Lungenfunktion_Dosis_Schwellwert
 Parent: Observation
-Id: mii-pr-lungenfunktion-dosis
-Title: "MII PR Lungenfunktion Dosis"
-Description: "Dieses Profil beschreibt die Messung der Dosis."
-* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+Id: mii-pr-lungenfunktion-dosis-schwellwert
+Title: "MII PR Lungenfunktion Dosis Schwellwert"
+Description: "Dieses Profil beschreibt die Messung der Schwellwertdosis."
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
 * ^experimental = false
 //Translation Meta
-* insert Translation(^name, en-US, MII_PR_Lungfunction_Dose)
-* insert Translation(^title, en-US, MII PR Lungfunction Dose)
+* insert Translation(^name, en-US, MII_PR_Lungfunction_Dose_Threshold)
+* insert Translation(^title, en-US, MII PR Lungfunction Dose Treshold)
 * insert Translation(^description, en-US, The profile describes a observation for the threshold of the dose.)
 //Meta
 * insert PR_CS_VS_Version
@@ -38,9 +38,7 @@ Description: "Dieses Profil beschreibt die Messung der Dosis."
 * code.coding ^slicing.discriminator.path = "$this"
 * code.coding ^slicing.rules = #open
 * code.coding contains
-    sct 0..1 and
-    loinc 0..1
-* code.coding[loinc] = $loinc#65866-6 "Methacholine [Mass] of Dose"
+    sct 0..1
 * code.coding[sct] = $sct#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS

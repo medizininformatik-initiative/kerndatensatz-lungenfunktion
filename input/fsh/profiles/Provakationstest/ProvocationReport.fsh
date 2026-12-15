@@ -28,8 +28,8 @@ Description: "Diese Ressource beschreibt einen Befunde des Provokationstest"
     sR_tot 1..* MS and
     FRC 1..* MS
 * result[FEV] only Reference(MII_PR_Lungenfunktion_FEV)
-* result[Dosis_Schwellwert] only Reference(MII_PR_Lungenfunktion_Dosis)
-* result[Dosis_kumuliert] only Reference(MII_PR_Lungenfunktion_Dosis)
+* result[Dosis_Schwellwert] only Reference(MII_PR_Lungenfunktion_Dosis_Schwellwert)
+* result[Dosis_kumuliert] only Reference(MII_PR_Lungenfunktion_Dosis_Kumuliert)
 * result[PEF] only Reference(MII_PR_Lungenfunktion_PEF)
 * result[R_tot] only Reference(MII_PR_Lungenfunktion_R)
 * result[sR_tot] only Reference(MII_PR_Lungenfunktion_R_Spezifisch)

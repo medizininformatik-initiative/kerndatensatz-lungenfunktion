@@ -1,5 +1,5 @@
 Instance: mii-exa-lungenfunktion-dosis-schwellwert
-InstanceOf: MII_PR_Lungenfunktion_Dosis
+InstanceOf: MII_PR_Lungenfunktion_Dosis_Schwellwert
 Usage: #example
 Title: "MII Example Lungenfunktion ERV"
 * partOf[0] = Reference(Procedure/mii-exa-lungenfunktion-provokationstest-messung)
