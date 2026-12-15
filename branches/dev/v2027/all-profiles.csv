@@ -8011,7 +8011,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",7,*,"Y","","","Reference {http://hl7.org/fhir/StructureDefinition/Observation|4.0.1}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"","profile:$this.resolve().code}","",,"open","DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
+Organizer","",7,*,"Y","","","Reference {http://hl7.org/fhir/StructureDefinition/Observation|4.0.1}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"","profile:$this.resolve()}","",,"open","DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "mii-pr-lungenfunktion-provokationstest","DiagnosticReport.result:Dosis_Schwellwert","DiagnosticReport.result","Dosis_Schwellwert","Data
 Atomic Value
 Result
