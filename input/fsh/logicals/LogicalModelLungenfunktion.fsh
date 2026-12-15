@@ -146,7 +146,7 @@ Source: MII_LM_Lungenfunktion
     * VorhergesagterMesswert -> "Observation.component[predicted]"
     * VerhaeltnisZurVorhersage -> "Observation.component[%predicted]"
     * zScore -> "Observation.component[z-score]"
-* Umgebungsvariablen -> ""
+* Umgebungsvariablen
   * Umgebung -> "Location"
     * Standorttyp -> "Location.type"
     * Standortform -> "Location.physicalType"
