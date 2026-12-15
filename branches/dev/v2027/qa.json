@@ -7,15 +7,15 @@
   "status" : "active",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.lungenfunktion",
   "ig-ver" : "2027.0.0",
-  "date" : "Tue, 15 Dec, 2026 12:34:13 +0000",
-  "dateISO8601" : "2026-12-15T12:34:13+00:00",
-  "errs" : 11036,
-  "warnings" : 580,
-  "hints" : 8971,
+  "date" : "Tue, 15 Dec, 2026 12:53:03 +0000",
+  "dateISO8601" : "2026-12-15T12:53:03+00:00",
+  "errs" : 429,
+  "warnings" : 623,
+  "hints" : 8975,
   "broken-links" : 14,
-  "suppressed-hints" : 10498,
+  "suppressed-hints" : 0,
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 4640298368
+  "maxMemory" : 5435804536
 }
