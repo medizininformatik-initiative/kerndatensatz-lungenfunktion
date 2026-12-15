@@ -15,7 +15,6 @@ Description: "Dieses Profil beschreibt die Messung der korrigierten Diffusionska
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Diffusion_Messung)
 * code.coding[loinc] from MII_VS_Lufu_LNC_DLCOc (required)
 //* code.coding[sct] = $sct#TODO "TODO"
 * method from MII_VS_Lufu_SCT_Technique (required)

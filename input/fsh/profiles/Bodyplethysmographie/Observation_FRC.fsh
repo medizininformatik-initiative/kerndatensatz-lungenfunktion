@@ -15,7 +15,6 @@ Description: "Dieses Profil beschreibt die Messung der funktionellen Residualkap
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Bodyplethysmographie_Messung or MII_PR_Lungenfunktion_Provokationstest_Messung)
 * code.coding[loinc] from MII_VS_Lufu_LNC_FRC (required)
 * code.coding[sct] = $sct#65825000 "Functional residual capacity (observable entity)"
 //* component[predicted].code.coding[sct] = $sct#TODO

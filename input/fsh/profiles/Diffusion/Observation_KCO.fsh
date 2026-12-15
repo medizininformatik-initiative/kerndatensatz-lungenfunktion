@@ -15,7 +15,6 @@ Description: "Dieses Profil beschreibt die Messung der Transferkapzität von Koh
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Diffusion_Messung)
 * code.coding[loinc] from MII_VS_Lufu_LNC_KCO (required)
 * code.coding[sct] = $sct#251952002 "Transfer coefficient (respiratory measure) (observable entity)"
 * method from MII_VS_Lufu_SCT_Technique (required)

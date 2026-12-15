@@ -23,7 +23,6 @@ Description: "Dieses Profil beschreibt die Messung der Schwellwertdosis."
 * partOf MS
 * partOf ^short = "Teil von"
 * partOf ^definition = "Teil einer Befundungprozedur"
-* partOf only Reference(MII_PR_Lungenfunktion_Dosis_Gabe)
 * status MS
 * status ^short = "Status"
 * status ^definition = "angemeldet | vorläufig | endgültig | geändert | korrigiert | abgebrochen | fehlerhafte Eingabe | unbekannt"

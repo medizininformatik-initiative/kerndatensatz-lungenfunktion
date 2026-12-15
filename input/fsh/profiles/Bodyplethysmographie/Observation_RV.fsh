@@ -15,7 +15,6 @@ Description: "Dieses Profil beschreibt die Messung des Residualvolumen."
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Bodyplethysmographie_Messung or MII_PR_Lungenfunktion_Provokationstest_Messung)
 * code.coding[loinc] from MII_VS_Lufu_LNC_RV
 * code.coding[sct] = $sct#42457008 "Residual respiratory volume (observable entity)"
 //* component[predicted].code.coding[sct] = $sct#TODO

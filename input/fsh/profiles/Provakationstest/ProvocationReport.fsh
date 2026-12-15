@@ -20,13 +20,13 @@ Description: "Diese Ressource beschreibt einen Befunde des Provokationstest"
 * result ^slicing.discriminator.path = "$this.resolve()"
 * result ^slicing.rules = #open
 * result contains
-    Dosis_Schwellwert 1..1 MS and
-    Dosis_kumuliert 1..1 MS and
-    FEV 1..* MS and
-    PEF 1..* MS and
-    R_tot 1..* MS and
-    sR_tot 1..* MS and
-    FRC 1..* MS
+    Dosis_Schwellwert 0..1 MS and
+    Dosis_kumuliert 0..1 MS and
+    FEV 0..* MS and
+    PEF 0..* MS and
+    R_tot 0..* MS and
+    sR_tot 0..* MS and
+    FRC 0..* MS
 * result[FEV] only Reference(MII_PR_Lungenfunktion_FEV)
 * result[Dosis_Schwellwert] only Reference(MII_PR_Lungenfunktion_Dosis_Schwellwert)
 * result[Dosis_kumuliert] only Reference(MII_PR_Lungenfunktion_Dosis_Kumuliert)
