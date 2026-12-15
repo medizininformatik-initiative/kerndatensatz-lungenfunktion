@@ -1247,7 +1247,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "slicing" : {
         "discriminator" : [{
           "type" : "pattern",
-          "path" : "code"
+          "path" : "valueQuantity"
         }],
         "rules" : "open"
       },
@@ -1362,6 +1362,43 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "mustSupport" : true
     },
     {
+      "id" : "Observation.component:predicted.value[x]",
+      "path" : "Observation.component.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:predicted.value[x]:valueQuantity",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueQuantity",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "Observation.component:predicted.value[x]:valueQuantity.unit",
+      "path" : "Observation.component.value[x].unit",
+      "patternString" : "mmol/(min.kPa)"
+    },
+    {
+      "id" : "Observation.component:predicted.value[x]:valueQuantity.system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:predicted.value[x]:valueQuantity.code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "mmol/(min.kPa)"
+    },
+    {
       "id" : "Observation.component:percentPredicted",
       "path" : "Observation.component",
       "sliceName" : "percentPredicted",
@@ -1420,6 +1457,43 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "mustSupport" : true
     },
     {
+      "id" : "Observation.component:percentPredicted.value[x]",
+      "path" : "Observation.component.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueQuantity",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.unit",
+      "path" : "Observation.component.value[x].unit",
+      "patternString" : "%"
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "%"
+    },
+    {
       "id" : "Observation.component:z-score",
       "path" : "Observation.component",
       "sliceName" : "z-score",
@@ -1476,6 +1550,38 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:z-score.value[x]",
+      "path" : "Observation.component.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:z-score.value[x]:valueQuantity",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueQuantity",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "Observation.component:z-score.value[x]:valueQuantity.system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:z-score.value[x]:valueQuantity.code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "1"
     }]
   }
 }
