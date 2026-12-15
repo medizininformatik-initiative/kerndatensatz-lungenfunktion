@@ -70,7 +70,7 @@ Description: "Dieses Beobachtung beschreibt eine Messung der Diffusionskapazitä
 * component ^slicing.discriminator.type = #pattern
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code.coding
+* component ^patternCodeableConcept = #component:<slice>.code
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and
