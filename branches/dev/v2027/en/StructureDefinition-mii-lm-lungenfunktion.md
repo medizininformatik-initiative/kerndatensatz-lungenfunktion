@@ -877,9 +877,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-lungenfunk
       "max" : "1",
       "type" : [{
         "code" : "BackboneElement"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR"
       }]
     },
     {

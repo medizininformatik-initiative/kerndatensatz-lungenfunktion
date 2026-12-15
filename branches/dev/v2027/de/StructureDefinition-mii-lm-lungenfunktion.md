@@ -898,9 +898,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-lunge
       "max" : "1",
       "type" : [{
         "code" : "BackboneElement"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR"
       }]
     },
     {

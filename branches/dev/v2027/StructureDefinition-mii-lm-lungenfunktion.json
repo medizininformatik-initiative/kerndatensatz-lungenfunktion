@@ -1817,9 +1817,6 @@
         "expression" : "hasValue() or (children().count() > id.count())",
         "xpath" : "@value|f:*|h:div",
         "source" : "http://hl7.org/fhir/StructureDefinition/Element"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR"
       }]
     },
     {
@@ -3711,9 +3708,6 @@
       "max" : "1",
       "type" : [{
         "code" : "BackboneElement"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR"
       }]
     },
     {

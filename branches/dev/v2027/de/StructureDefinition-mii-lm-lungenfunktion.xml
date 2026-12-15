@@ -1767,9 +1767,6 @@
         <xpath value="@value|f:*|h:div"/>
         <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
       </constraint>
-      <mapping>
-        <identity value="FHIR"/>
-      </mapping>
     </element>
     <element id="mii-lm-lungenfunktion.Umgebungsvariablen.id">
       <path value="mii-lm-lungenfunktion.Umgebungsvariablen.id"/>
@@ -3568,9 +3565,6 @@
       <type>
         <code value="BackboneElement"/>
       </type>
-      <mapping>
-        <identity value="FHIR"/>
-      </mapping>
     </element>
     <element id="mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung">
       <path value="mii-lm-lungenfunktion.Umgebungsvariablen.Umgebung"/>
