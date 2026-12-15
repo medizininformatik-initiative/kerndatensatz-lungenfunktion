@@ -115,7 +115,7 @@ dependencies:
   # "Illegal character in path" beim Paket-Download. SUSHI verarbeitet
   # dieselbe Datei fehlerfrei, der Fehler faellt also erst im Publisher auf.
   # 2026.0.x -> einzige Release der Linie:
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.laborbefund: 2027.0.0-ballot
