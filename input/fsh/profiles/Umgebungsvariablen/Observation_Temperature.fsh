@@ -39,7 +39,7 @@ Description: "Dieses Beobachtung beschreibt eine Lufttemperaturmessung."
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1
-* code.coding[sct] = $sct#250825003 "Ambient temperature (observable entity)"
+* code.coding[sct] = $sct-no-ver#250825003 "Ambient temperature (observable entity)"
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS

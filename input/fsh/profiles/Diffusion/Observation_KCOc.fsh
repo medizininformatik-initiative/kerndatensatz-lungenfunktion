@@ -16,10 +16,10 @@ Description: "Dieses Profil beschreibt die Messung der korrigierten Transferkapz
 * insert LicenseCodeableCCBY40
 //Profile
 * code.coding[loinc] = $loinc#69578-3 "Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin"
-//* code.coding[sct] = $sct#TODO
+//* code.coding[sct] = $sct-no-ver#TODO
 * method from MII_VS_Lufu_SCT_Technique (required)
 * derivedFrom only Reference(MII_PR_Lungenfunktion_KCO or $MII-Laboruntersuchung)
-//* component[predicted].code.coding[sct] = $sct#TODO
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[predicted].code.coding[loinc] = $loinc#TODO
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[percentPredicted].code.coding[loinc] = $loinc#TODO

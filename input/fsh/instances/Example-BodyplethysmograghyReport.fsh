@@ -3,7 +3,7 @@ InstanceOf: MII_PR_Lungenfunktion_Bodyplethysmographie
 Usage: #example
 Title: "MII Example Lungenfunktion Bodyplethysmographie Befund"
 * status = #final
-* code = $sct#28275007 "Total body plethysmography (procedure)"
+* code = $sct-no-ver#28275007 "Total body plethysmography (procedure)"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * encounter = Reference(Encounter/mii-exa-lungenfunktion-kontakt)
 * effectiveDateTime = "2024-07-19T12:03:30+02:00"
@@ -24,4 +24,4 @@ Title: "MII Example Lungenfunktion Bodyplethysmographie Befund"
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-sr-total)
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-bf)
 * conclusion = "Increased lung compliance"
-* conclusionCode = $sct#21368004 "Increased lung compliance (finding)"
+* conclusionCode = $sct-no-ver#21368004 "Increased lung compliance (finding)"

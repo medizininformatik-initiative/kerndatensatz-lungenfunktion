@@ -21,8 +21,8 @@ Description: "Beschreibt die Tätigkeiten, wie eine Spirometrie durchgeführt wi
 * meta.profile MS
 //Profile
 * partOf MS
-* category.coding[sct] = $sct#23426006 "Measurement of respiratory function (procedure)"
-* code.coding[sct] = $sct#127783003 "Spirometry (procedure)"
+* category.coding[sct] = $sct-no-ver#23426006 "Measurement of respiratory function (procedure)"
+* code.coding[sct] = $sct-no-ver#127783003 "Spirometry (procedure)"
 * subject only Reference(Patient)
 * outcome MS
 * outcome from http://hl7.org/fhir/ValueSet/procedure-outcome (preferred)

@@ -15,7 +15,7 @@ Description: "Diese Ressource beschreibt einen Befunde der Bodyplethysmographie"
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* code.coding[sct] = $sct#28275007 "Total body plethysmography (procedure)"
+* code.coding[sct] = $sct-no-ver#28275007 "Total body plethysmography (procedure)"
 * result ^slicing.discriminator.type = #profile
 * result ^slicing.discriminator.path = "$this.resolve()"
 * result ^slicing.rules = #open

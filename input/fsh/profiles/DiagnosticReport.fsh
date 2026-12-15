@@ -42,7 +42,7 @@ Description: "Diese Ressource beschreibt einen Befunde eines Lungenfunktionstest
     sct 1..1 MS
 * category.coding[loinc] = $loinc#58477-1 "Pulmonary function study"
 * category.coding[diagnostic-service-sections] = $v2-0074#PF
-* category.coding[sct] = $sct#720449003 "Pulmonary function report (record artifact)"
+* category.coding[sct] = $sct-no-ver#720449003 "Pulmonary function report (record artifact)"
 * code MS
 * code.coding ^slicing.discriminator.type = #value
 * code.coding ^slicing.discriminator.path = "$this"

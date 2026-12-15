@@ -38,7 +38,7 @@ Description: "Dieses Profil beschreibt die Messung der Schwellwertdosis."
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1
-* code.coding[sct] = $sct#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
+* code.coding[sct] = $sct-no-ver#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS

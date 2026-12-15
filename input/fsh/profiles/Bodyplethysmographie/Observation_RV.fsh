@@ -16,8 +16,8 @@ Description: "Dieses Profil beschreibt die Messung des Residualvolumen."
 * insert LicenseCodeableCCBY40
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_RV
-* code.coding[sct] = $sct#42457008 "Residual respiratory volume (observable entity)"
-//* component[predicted].code.coding[sct] = $sct#TODO
+* code.coding[sct] = $sct-no-ver#42457008 "Residual respiratory volume (observable entity)"
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 * component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_RV
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 * component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_RV

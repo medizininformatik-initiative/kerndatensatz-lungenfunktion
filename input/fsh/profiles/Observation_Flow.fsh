@@ -111,5 +111,5 @@ Description: "Dieses Beobachtung beschreibt eine Flussmessung."
 * component[z-score].code.coding contains
     sct 0..1 MS
 * component[z-score].code.coding[sct] from MII_VS_Lufu_SCT_Observable (preferred)
-* component[z-score].code.coding[sct] = $sct#1078210003 "Z-score calculation technique (qualifier value)"
+* component[z-score].code.coding[sct] = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
 * insert AddObservationTranslation

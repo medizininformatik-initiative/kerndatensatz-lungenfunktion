@@ -16,8 +16,8 @@ Description: "Dieses Profil beschreibt die Messung der spezifischen, totalen Ate
 * insert LicenseCodeableCCBY40
 //Profile
 //* code.coding[loinc] = $loinc#TODO
-* code.coding[sct] = $sct#79412009 "Specific airway conductance (observable entity)"
-//* component[predicted].code.coding[sct] = $sct#TODO
+* code.coding[sct] = $sct-no-ver#79412009 "Specific airway conductance (observable entity)"
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[predicted].code.coding[loinc] = $loinc#TODO
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[percentPredicted].code.coding[loinc] = $loinc#TODO

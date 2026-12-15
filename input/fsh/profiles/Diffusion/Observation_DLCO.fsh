@@ -16,9 +16,9 @@ Description: "Dieses Profil beschreibt die Messung der Diffusionskapazität von 
 * insert LicenseCodeableCCBY40
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_DLCO (required)
-* code.coding[sct] = $sct#1366665001 "Single breath carbon monoxide diffusing capacity (observable entity)"
+* code.coding[sct] = $sct-no-ver#1366665001 "Single breath carbon monoxide diffusing capacity (observable entity)"
 * method from MII_VS_Lufu_SCT_Technique (required)
-//* component[predicted].code.coding[sct] = $sct#TODO
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 * component[predicted].code.coding[loinc] = $loinc#19910-9 "Diffusion capacity.carbon monoxide Predicted"
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 * component[percentPredicted].code.coding[loinc] = $loinc#98130-8 "Diffusion capacity.carbon monoxide/Predicted"

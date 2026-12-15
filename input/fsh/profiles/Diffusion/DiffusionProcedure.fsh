@@ -17,8 +17,8 @@ Description: "Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird
 * insert LicenseCodeableCCBY40
 //Profile
 * partOf MS
-* category.coding[sct] = $sct#23426006 "Measurement of respiratory function (procedure)"
-* code.coding[sct] = $sct#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
+* category.coding[sct] = $sct-no-ver#23426006 "Measurement of respiratory function (procedure)"
+* code.coding[sct] = $sct-no-ver#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
 * subject only Reference(Patient)
 * outcome MS
 * outcome from http://hl7.org/fhir/ValueSet/procedure-outcome (preferred)

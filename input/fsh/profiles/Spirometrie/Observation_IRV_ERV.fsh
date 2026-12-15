@@ -17,7 +17,7 @@ Description: "Dieses Profil beschreibt die Messung des Reservevolumen."
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_IRV_ERV (required)
 * code.coding[sct] from MII_VS_Lufu_SCT_IRV_ERV (required)
-//* component[predicted].code.coding[sct] = $sct#TODO
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 * component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_IRV_ERV
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[percentPredicted].code.coding[loinc] = $loinc#TODO

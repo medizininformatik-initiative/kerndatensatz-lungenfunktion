@@ -16,6 +16,6 @@ Title: "MII Example Lungenfunktion Hb"
 * issued = "2018-11-20T14:30:00+01:00"
 * valueQuantity = 15 'g{Hemoglobin}/dL' "g{Hemoglobin}/dL"
 * interpretation = $v3-ObseravtionInterpretation#N
-* method = $sct#249862003 "Sitting upright (finding)"
+* method = $sct-no-ver#249862003 "Sitting upright (finding)"
 * referenceRange.low = 13.5 'g{Hemoglobin}/dL'
 * referenceRange.high = 17.2 'g{Hemoglobin}/dL'

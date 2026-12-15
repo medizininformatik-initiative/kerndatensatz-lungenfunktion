@@ -15,7 +15,7 @@ Description: "Diese Ressource beschreibt einen Befunde des Provokationstest"
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* code.coding[sct] = $sct#252520007 "Methacholine challenge (procedure)"
+* code.coding[sct] = $sct-no-ver#252520007 "Methacholine challenge (procedure)"
 * result ^slicing.discriminator.type = #profile
 * result ^slicing.discriminator.path = "$this.resolve()"
 * result ^slicing.rules = #open

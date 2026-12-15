@@ -214,7 +214,6 @@
         "patternCoding": {
           "code": "23426006",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Measurement of respiratory function (procedure)"
         }
       },
@@ -225,7 +224,6 @@
         "patternCoding": {
           "code": "28275007",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/11000274103/version/20261115",
           "display": "Total body plethysmography (procedure)"
         }
       },

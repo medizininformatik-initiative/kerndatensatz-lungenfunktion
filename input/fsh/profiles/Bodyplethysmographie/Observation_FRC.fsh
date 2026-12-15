@@ -16,8 +16,8 @@ Description: "Dieses Profil beschreibt die Messung der funktionellen Residualkap
 * insert LicenseCodeableCCBY40
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_FRC (required)
-* code.coding[sct] = $sct#65825000 "Functional residual capacity (observable entity)"
-//* component[predicted].code.coding[sct] = $sct#TODO
+* code.coding[sct] = $sct-no-ver#65825000 "Functional residual capacity (observable entity)"
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 * component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_FRC (required)
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[percentPredicted].code.coding[loinc] = $loinc#TODO

@@ -39,7 +39,7 @@ Description: "Dieses Beobachtung beschreibt eine relative Luftfeuchtigkeit."
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1
-* code.coding[sct] = $sct#3525006 "Humidity (physical force)"
+* code.coding[sct] = $sct-no-ver#3525006 "Humidity (physical force)"
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS

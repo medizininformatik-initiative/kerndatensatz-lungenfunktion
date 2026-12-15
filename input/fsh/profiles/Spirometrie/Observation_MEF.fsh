@@ -17,8 +17,8 @@ Description: "Dieses Profil beschreibt die Messung des maximalen exspiratorische
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_MEF (required)
 * code.coding[sct] from MII_VS_Lufu_SCT_MEF (required)
-//* component[predicted].code.coding[sct] = $sct#TODO
+//* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[predicted].code.coding[loinc] = $loinc#TODO
-//* component[percentPredicted].code.coding[sct] = $sct#TODO
+//* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[percentPredicted].code.coding[loinc] = $loinc#TODO
 

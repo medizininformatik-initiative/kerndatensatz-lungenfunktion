@@ -10,6 +10,6 @@ Title: "MII Example Lungenfunktion Provokation FRC B"
 * issued = "2024-07-19T13:03:20+02:00"
 * valueQuantity = 3.58 'L'
 * interpretation = $v3-ObseravtionInterpretation#N
-* method = $sct#249862003 "Sitting upright (finding)"
+* method = $sct-no-ver#249862003 "Sitting upright (finding)"
 * component[predicted].code = $loinc#19847-3 "Functional residual capacity Predicted"
 * component[predicted].valueQuantity = 3.72 'L'
