@@ -39,7 +39,7 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
 
 > **component****code**: Diffusion capacity.carbon monoxide/Predicted**value**: 87 % (Details: UCUM code% = '%')
 
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9 1 (Details: UCUM code1 = '1')
 
 
 
@@ -136,7 +136,8 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
     },
     "valueQuantity" : {
       "value" : -0.9,
-      "system" : "http://unitsofmeasure.org"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
     }
   }]
 }

@@ -1287,7 +1287,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "slicing" : {
         "discriminator" : [{
           "type" : "pattern",
-          "path" : "valueQuantity"
+          "path" : "value.ofType(Quantity)"
         }],
         "rules" : "open"
       },
@@ -1421,22 +1421,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }]
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.unit",
-      "path" : "Observation.component.value[x].unit",
-      "patternString" : "mmol/(min.kPa)"
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.system",
-      "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org"
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.code",
-      "path" : "Observation.component.value[x].code",
-      "patternCode" : "mmol/(min.kPa)"
+      }],
+      "patternQuantity" : {
+        "system" : "http://unitsofmeasure.org",
+        "code" : "mmol/(min.kPa)"
+      }
     },
     {
       "id" : "Observation.component:percentPredicted",
@@ -1516,22 +1505,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }]
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.unit",
-      "path" : "Observation.component.value[x].unit",
-      "patternString" : "%"
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.system",
-      "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org"
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.code",
-      "path" : "Observation.component.value[x].code",
-      "patternCode" : "%"
+      }],
+      "patternQuantity" : {
+        "system" : "http://unitsofmeasure.org",
+        "code" : "%"
+      }
     },
     {
       "id" : "Observation.component:z-score",
@@ -1611,17 +1589,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }]
-    },
-    {
-      "id" : "Observation.component:z-score.value[x]:valueQuantity.system",
-      "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org"
-    },
-    {
-      "id" : "Observation.component:z-score.value[x]:valueQuantity.code",
-      "path" : "Observation.component.value[x].code",
-      "patternCode" : "1"
+      }],
+      "patternQuantity" : {
+        "system" : "http://unitsofmeasure.org",
+        "code" : "1"
+      }
     }]
   }
 }
