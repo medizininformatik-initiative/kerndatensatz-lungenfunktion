@@ -6,6 +6,7 @@ Title: "MII Example Lungenfunktion BF"
 * status = #final
 * category[VSCat] = $observation-category#vital-signs
 * code = $sct#271625008 "Rate of spontaneous respiration (observable entity)"
+* code.coding[snomed].version = "http://snomed.info/sct/11000274103/version/20261115"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * effectiveDateTime = "2024-07-18T13:03:20+02:00"
 * issued = "2024-07-19T13:03:20+02:00"
