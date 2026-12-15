@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion CO2 Konzentration - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion CO2 Konzentration**
-
 ## Ressourcenprofil: MII PR Lungenfunktion CO2 Konzentration 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_CO2_Konzentration |
-
- 
-Dieses Beobachtung beschreibt eine die gemessene CO2 Konzentration. 
 
 Diese Observation beschreibt die gemessene CO2-Konzentration in der Patientenumgebung.
 

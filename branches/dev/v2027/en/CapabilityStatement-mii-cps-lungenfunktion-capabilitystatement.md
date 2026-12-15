@@ -1,18 +1,6 @@
 # MII CPS Lungenfunktion CapabilityStatement - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Lungenfunktion CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Lungenfunktion CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_CPS_Lungenfunktion_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Lungenfunktion der Medizininformatik Initiative zu implementieren. 
 
  [Raw OpenAPI-Swagger Definition file](../mii-cps-lungenfunktion-capabilitystatement.openapi.json) | [Download](../mii-cps-lungenfunktion-capabilitystatement.openapi.json) 
 

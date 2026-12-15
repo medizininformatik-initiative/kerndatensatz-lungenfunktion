@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion MEF 25 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion MEF 25**
-
 ## Beispiel Observation: MII Example Lungenfunktion MEF 25
 
 -------

@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Dosis - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Dosis**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Dosis 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Dosis |
-
- 
-Dieses Profil beschreibt die Messung der Dosis. 
 
 Diese Observation beschreibt die verabreichte Dosis des Provokations-Medikament. Es kann hiermit sowohl die kumulierte Dosis als auch die Schwellwertdosis abgebildet werden.
 

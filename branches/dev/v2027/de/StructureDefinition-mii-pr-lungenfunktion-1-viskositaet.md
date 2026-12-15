@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion 1/Viscosity - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion 1/Viscosity**
-
 ## Ressourcenprofil: MII PR Lungenfunktion 1/Viscosity 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-1-viskositaet | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_1_Viskositaet |
-
- 
-Dieses Beobachtung beschreibt eine spezifische totale Atemwegsleitfähigkeit. 
 
 **Usages:**
 

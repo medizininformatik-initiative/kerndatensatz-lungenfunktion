@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Dosis - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion Dosis**
-
 ## Resource Profile: MII PR Lungenfunktion Dosis 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_Dosis |
-
- 
-The profile describes a observation for the threshold of the dose. 
 
 This Observation represents the administered dose of the provocation agent. It can carry both the cumulative dose and the threshold dose.
 
@@ -26,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

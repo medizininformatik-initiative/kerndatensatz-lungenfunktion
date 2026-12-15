@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion DLCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion DLCOc**
-
 ## Ressourcenprofil: MII PR Lungenfunktion DLCOc 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_DLCOc |
-
- 
-Dieses Profil beschreibt die Messung der korrigierten Diffusionskapazität für Kohlenstoffmonoxid. 
 
 Diese Observation beschreibt die gemessene, korrigierte Diffusionskapzität der Lunge für Kohlenmonoxid. Die Korrektur wird unter Messung des Hämoglobinmesswerts vorgenommen.
 

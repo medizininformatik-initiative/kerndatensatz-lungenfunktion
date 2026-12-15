@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Provokationstest Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Provokationstest Messung**
-
 ## Beispiel Procedure: MII Example Lungenfunktion Provokationstest Messung
 
 -------

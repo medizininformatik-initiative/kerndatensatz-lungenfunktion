@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Dosisgabe 1 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Dosisgabe 1**
-
 ## Example MedicationAdministration: MII Example Lungenfunktion Dosisgabe 1
 
 -------

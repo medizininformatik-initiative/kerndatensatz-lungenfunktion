@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Dosisgabe - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Dosisgabe**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Dosisgabe 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Dosis_Gabe |
-
- 
-Dieses Profil beschreibt die Gabe der Dosis. 
 
 Diese MedicationAdministration beschreibt die Verabreichung des Provokations-Medikament.
 

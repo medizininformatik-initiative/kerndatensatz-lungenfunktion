@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Spirometrie - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion Spirometrie**
-
 ## Resource Profile: MII PR Lungenfunktion Spirometrie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_Spirometrie |
-
- 
-The profile describes a diagnostic report for a spirometry. 
 
 This DiagnosticReport represents the spirometry report. The measured values are referenced as Observations.
 
@@ -26,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

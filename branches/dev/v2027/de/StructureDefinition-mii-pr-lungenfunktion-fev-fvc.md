@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion FEV/FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion FEV/FVC**
-
 ## Ressourcenprofil: MII PR Lungenfunktion FEV/FVC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_FEV_FVC |
-
- 
-Dieses Profil beschreibt die Messung des Tiffeneau-Index. 
 
 Diese Observation beschreibt das gemessene Verhältnis von forciertem exspiratorischen Volumen zur forcierten Vitalkapazität. Jegliche Varianten dieses Messwerts können über die passende Codes aus dem Valueset mit dieser Ressource abgebildet werden.
 

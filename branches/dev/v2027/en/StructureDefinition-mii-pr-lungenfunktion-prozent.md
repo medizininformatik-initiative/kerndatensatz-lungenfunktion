@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Prozent - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion Prozent**
-
 ## Resource Profile: MII PR Lungenfunktion Prozent 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-prozent | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_Prozent |
-
- 
-The profile describes a observation for testing of lungfunction. 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

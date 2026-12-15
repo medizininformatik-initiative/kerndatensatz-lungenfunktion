@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion BF - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion BF**
-
 ## Ressourcenprofil: MII PR Lungenfunktion BF 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_BF |
-
- 
-Dieses Profil beschreibt die Messung der Atemfrequenz. 
 
 Diese Observation beschreibt die gemessene Atemfrequenz.
 
@@ -38,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
 #### Terminology Bindings (Differential)
 
@@ -46,7 +34,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -56,7 +44,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
 #### Terminology Bindings (Differential)
 
@@ -66,7 +54,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
  
 

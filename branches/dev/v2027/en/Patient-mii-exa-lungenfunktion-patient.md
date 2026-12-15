@@ -1,9 +1,5 @@
 # MII EXA Lungenfunktion Patientin - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Lungenfunktion Patientin**
-
 ## Example Patient: MII EXA Lungenfunktion Patientin
 
 -------

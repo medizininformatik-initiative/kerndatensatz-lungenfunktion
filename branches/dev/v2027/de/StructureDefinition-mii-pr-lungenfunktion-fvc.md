@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion FVC**
-
 ## Ressourcenprofil: MII PR Lungenfunktion FVC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_FVC |
-
- 
-Dieses Profil beschreibt die Messung der forcierten Vitalkapazität. 
 
 Diese Observation beschreibt die gemessene forcierte Vitalkapazität.
 

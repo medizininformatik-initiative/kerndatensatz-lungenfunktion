@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Viskosität - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Viskosität**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Viskosität 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-viskositaet | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Viskositaet |
-
- 
-Dieses Beobachtung beschreibt eine Viskositätsmessung. 
 
 **Usages:**
 

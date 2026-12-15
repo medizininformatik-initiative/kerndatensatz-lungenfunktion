@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion DLCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion DLCOc**
-
 ## Beispiel Observation: MII Example Lungenfunktion DLCOc
 
 -------

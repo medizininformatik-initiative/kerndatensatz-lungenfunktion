@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Spirometire Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Spirometire Messung**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Spirometire Messung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Spirometrie_Messung |
-
- 
-Beschreibt die Tätigkeiten, wie eine Spirometrie durchgeführt wird. 
 
 Das Messverfahren der Spirometrie wird mittels dieser Procedure abgebildet.
 

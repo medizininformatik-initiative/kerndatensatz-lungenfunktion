@@ -1,9 +1,5 @@
 # mii-param-lungenfunktion-manifest - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-param-lungenfunktion-manifest**
-
 ## Parameters: mii-param-lungenfunktion-manifest
 
 

@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Provokations Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Provokations Messung**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Provokations Messung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Provokationstest_Messung |
-
- 
-Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird 
 
 Das Messverfahren der Provokationstestung wird mittels dieser Procedure abgebildet.
 

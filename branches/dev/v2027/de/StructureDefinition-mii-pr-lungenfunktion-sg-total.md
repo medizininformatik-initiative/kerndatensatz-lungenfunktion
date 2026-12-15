@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion sG Total - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion sG Total**
-
 ## Ressourcenprofil: MII PR Lungenfunktion sG Total 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_sG_Total |
-
- 
-Dieses Profil beschreibt die Messung der spezifischen, totalen Atemwegsleitfähigkeit. 
 
 Diese Observation beschreibt die gemessene spezifische, totale Leitfähigkeit der Atemwege.
 

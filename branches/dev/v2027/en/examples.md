@@ -1,8 +1,5 @@
 # Examples - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 The module ships 63 example instances representing four complete examinations. Each consists of a report (DiagnosticReport), the associated measurement (Procedure) and the referenced measured values (Observation):

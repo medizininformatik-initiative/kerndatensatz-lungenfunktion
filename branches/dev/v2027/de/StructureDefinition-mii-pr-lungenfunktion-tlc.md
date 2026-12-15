@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion TLC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion TLC**
-
 ## Ressourcenprofil: MII PR Lungenfunktion TLC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_TLC |
-
- 
-Dieses Profil beschreibt die Messung der totalen Lungenkapazität. 
 
 Diese Observation beschreibt die gemessene totale Lungenkapazität.
 

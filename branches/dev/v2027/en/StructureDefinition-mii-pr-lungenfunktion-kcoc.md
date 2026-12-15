@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion KCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion KCOc**
-
 ## Resource Profile: MII PR Lungenfunktion KCOc 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_KCOc |
-
- 
-The profile describes a observation for the corrected transfer capacity of carbon monoxid. 
 
 This Observation represents the corrected calculated transfer coefficient for carbon monoxide. It is calculated as the corrected diffusing capacity divided by the alveolar volume. The correction is applied using the measured haemoglobin value.
 
@@ -26,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

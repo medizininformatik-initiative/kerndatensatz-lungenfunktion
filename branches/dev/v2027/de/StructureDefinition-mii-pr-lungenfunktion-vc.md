@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion VC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion VC**
-
 ## Ressourcenprofil: MII PR Lungenfunktion VC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_VC |
-
- 
-Dieses Profil beschreibt die Messung der maximalen Vitalkapazität bei Ausatmung. 
 
 Diese Observation beschreibt die gemessene Vitalkapzität.
 

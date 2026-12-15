@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Bodyplethysmographie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Bodyplethysmographie Messung**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Bodyplethysmographie Messung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Bodyplethysmographie_Messung |
-
- 
-Beschreibt die Tätigkeiten, wie eine Bodyplethysmographie durchgeführt wird. 
 
 Das Messverfahren der Bodyplethysmographie wird mittels dieser Procedure abgebildet.
 

@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Diffusion - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Diffusion**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Diffusion 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Diffusion |
-
- 
-Diese Ressource beschreibt einen Befunde der Diffusions-Messung 
 
 Der Befund der Diffusionsmessung wird in diesem DiagnosticReport abgebildet. Die Messwerte sind als Observation referenziert.
 

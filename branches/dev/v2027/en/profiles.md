@@ -1,8 +1,5 @@
 # Profiles - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
 Wherever possible, the Core Dataset specifications build on international standards and terminologies — in particular the [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html). Adaptation to the general conditions of the German healthcare system is achieved by using the [German base profiles](https://simplifier.net/basisprofil-de-r4) of HL7 Germany.

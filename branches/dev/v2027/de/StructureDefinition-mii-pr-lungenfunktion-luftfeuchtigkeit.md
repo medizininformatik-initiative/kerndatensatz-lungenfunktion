@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Luftfeuchtigkeit - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Luftfeuchtigkeit**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Luftfeuchtigkeit 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Luftfeuchtigkeit |
-
- 
-Dieses Beobachtung beschreibt eine relative Luftfeuchtigkeit. 
 
 Diese Observation beschreibt die gemessene Luftfeuchtigkeit in der Patientenumgebung.
 

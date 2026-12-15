@@ -1,8 +1,5 @@
 # Security and Privacy - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Security and Privacy**
-
 ## Security and Privacy
 
 This section addresses security and privacy experts. General requirements are in the FHIR core specification — [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) and the [security checklist](https://build.fhir.org/security.html). This page does not repeat them; it links the overarching data protection framework and states what is **specific to this module**.
@@ -17,9 +14,9 @@ How data leaving a Data Integration Center is de-identified in practice is speci
 
 ### 3. Module-specific aspects
 
-This is the module's own contribution: the security and privacy properties that follow from the **kind of data this module carries**.
+This is the module’s own contribution: the security and privacy properties that follow from the **kind of data this module carries**.
 
-> **Written during migration - review before release.** The source guide ships no security and privacy section. The aspect below was derived from the module's own content (the ethnicity extension to Patient described in [Guidance for Implementers](implementer-guidance.md)) and is a proposal, not migrated text.
+> **Written during migration - review before release.** The source guide ships no security and privacy section. The aspect below was derived from the module’s own content (the ethnicity extension to Patient described in [Guidance for Implementers](implementer-guidance.md)) and is a proposal, not migrated text.
 
 Beyond the overarching framework above — the overarching data protection concept, the Broad Consent it rests on, and DIMP — the measured values carried by this module (volumes, flows, resistances and their predicted values) raise no security or privacy aspects beyond those of health data in general.
 

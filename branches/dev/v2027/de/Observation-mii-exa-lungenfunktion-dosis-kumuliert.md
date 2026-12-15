@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Dosis kumuliert - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Dosis kumuliert**
-
 ## Beispiel Observation: MII Example Lungenfunktion Dosis kumuliert
 
 -------

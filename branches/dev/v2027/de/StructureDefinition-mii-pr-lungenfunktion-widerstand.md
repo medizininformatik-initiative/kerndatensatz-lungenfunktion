@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Widerstand - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Widerstand**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Widerstand 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-widerstand | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Widerstand |
-
- 
-Dieses Beobachtung beschreibt eine Widerstandsmessung. 
 
 **Usages:**
 

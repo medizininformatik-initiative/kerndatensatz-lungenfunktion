@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion RV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion RV**
-
 ## Ressourcenprofil: MII PR Lungenfunktion RV 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_RV |
-
- 
-Dieses Profil beschreibt die Messung des Residualvolumen. 
 
 **Usages:**
 

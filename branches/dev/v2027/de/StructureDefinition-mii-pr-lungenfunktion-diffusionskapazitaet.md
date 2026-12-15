@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Diffusionskapzität - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Diffusionskapzität**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Diffusionskapzität 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusionskapazitaet | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Diffusionskapzitaet |
-
- 
-Dieses Beobachtung beschreibt eine Messung der Diffusionskapazität. 
 
 **Usages:**
 

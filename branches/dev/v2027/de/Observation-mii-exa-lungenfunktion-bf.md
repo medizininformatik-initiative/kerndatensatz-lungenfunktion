@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion BF - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion BF**
-
 ## Beispiel Observation: MII Example Lungenfunktion BF
 
 -------

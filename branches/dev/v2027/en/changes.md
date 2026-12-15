@@ -1,8 +1,5 @@
 # Changelog - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Changelog**
-
 ## Changelog
 
 This page records the changes between the released versions of the **Lungenfunktion (Pulmonary Function)** module, newest version first. It follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the KDS calendar versioning scheme described on the [Versioning](version-history.md) page.
@@ -42,7 +39,7 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 **Datum:** 2026-12-19
 
-**Changed:** **Breaking** "/ext/" deleted from URLs **Changed:** **Breaking** CPS-URL changed for namingconventions **Changed:** **Breaking** Hb-Profile from CDS Labor **Changed:** **Breaking** Typo in URL of Observation_RV_TLC **Changed:** **Breaking** LM-URL changed for namingconventions **Fixed:** URL searchparameters **Fixed:** IDs in examples **Fixed:** examples suited to profiles **Fixed:** Add licence in enviromentvariables **Fixed:** Typo in ValueSet SCT Procedure **Fixed:** UCUM units in BF, sG and Hb **Fixed:** Slicing-system changed to SNOMED CT without versioning **Fixed:** Slicing-rules fixed for Validierung **Fixed:** Slicing-pattern changed to "isActive" for Methacholine Medication **Fixed:** Typo in Provokationprocedure.code **Fixed:** added experimental-Tag in profiles **Added:** added CRMI to all ressources **Added:** VS SCT Findings expanded with respiratory measurements **Removed:** ValueSet for DiagnosticReport.code for to less codes **Removed:** all TODO-codes from profiles and examples
+**Changed:** **Breaking** “/ext/” deleted from URLs **Changed:** **Breaking** CPS-URL changed for namingconventions **Changed:** **Breaking** Hb-Profile from CDS Labor **Changed:** **Breaking** Typo in URL of Observation_RV_TLC **Changed:** **Breaking** LM-URL changed for namingconventions **Fixed:** URL searchparameters **Fixed:** IDs in examples **Fixed:** examples suited to profiles **Fixed:** Add licence in enviromentvariables **Fixed:** Typo in ValueSet SCT Procedure **Fixed:** UCUM units in BF, sG and Hb **Fixed:** Slicing-system changed to SNOMED CT without versioning **Fixed:** Slicing-rules fixed for Validierung **Fixed:** Slicing-pattern changed to “isActive” for Methacholine Medication **Fixed:** Typo in Provokationprocedure.code **Fixed:** added experimental-Tag in profiles **Added:** added CRMI to all ressources **Added:** VS SCT Findings expanded with respiratory measurements **Removed:** ValueSet for DiagnosticReport.code for to less codes **Removed:** all TODO-codes from profiles and examples
 
 ### Version 2027.0.0-ballot.1
 

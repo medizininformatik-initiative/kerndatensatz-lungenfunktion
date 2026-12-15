@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion FEV1/FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion FEV1/FVC**
-
 ## Example Observation: MII Example Lungenfunktion FEV1/FVC
 
 -------

@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion Fluss - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Fluss**
-
 ## Ressourcenprofil: MII PR Lungenfunktion Fluss 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fluss | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Fluss |
-
- 
-Dieses Beobachtung beschreibt eine Flussmessung. 
 
 **Usages:**
 

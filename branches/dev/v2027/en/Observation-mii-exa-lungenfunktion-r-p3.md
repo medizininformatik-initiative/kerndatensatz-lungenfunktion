@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Provokation R tot P3 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation R tot P3**
-
 ## Example Observation: MII Example Lungenfunktion Provokation R tot P3
 
 -------

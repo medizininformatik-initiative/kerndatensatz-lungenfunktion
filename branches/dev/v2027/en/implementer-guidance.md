@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 This page is aimed at Data Integration Centers and implementers. It describes how the Pulmonary Function module fits into the Core Dataset as a whole, which content it deliberately reuses from other modules, and which standards it is based on.

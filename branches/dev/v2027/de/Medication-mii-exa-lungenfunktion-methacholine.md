@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Methacholin - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Methacholin**
-
 ## Beispiel Medication: MII Example Lungenfunktion Methacholin
 
 -------

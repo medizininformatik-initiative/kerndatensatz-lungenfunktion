@@ -1,8 +1,5 @@
 # Änderungshistorie - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -44,7 +41,7 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 
 **Datum:** 2026-12-19
 
-**Geändert:** **Breaking** "/ext/" aus den URLs entfernt **Geändert:** **Breaking** CPS-URL an Namenskonventionen angepasst **Geändert:** **Breaking** Hb-Profil aus KDS Labor bezogen **Geändert:** **Breaking** Tippfehler in URL Observation_RV_TLC **Geändert:** **Breaking** LM-URL an Namensconventionen angepasst **Behoben:** URL Suchparameter korrigiert **Behoben:** IDs in Beispielen korrigiert **Behoben:** Beispiele an Änderungen der Profile angepasst **Behoben:** Lizenz in Umgebungsvariablen eingefügt **Behoben:** Tippfehler im ValueSet SCT Procedure **Behoben:** UCUM Einheiten ausgebessert in BF, sG und Hb **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe **Behoben:** Slicing-Regeln angepasst für Validierung **Behoben:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation **Behoben:** Tippfehler in Provokationmessung.code **Behoben:** experimental-Tag in Profile eingefügt **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt **Hinzugefügt:** VS SCT Findings um Atemswegsmessungen ergänzt **Entfernt:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt **Entfernt:** Alle TODO-Codes entfernt aus Profilen und Beispielen
+**Geändert:** **Breaking** “/ext/” aus den URLs entfernt **Geändert:** **Breaking** CPS-URL an Namenskonventionen angepasst **Geändert:** **Breaking** Hb-Profil aus KDS Labor bezogen **Geändert:** **Breaking** Tippfehler in URL Observation_RV_TLC **Geändert:** **Breaking** LM-URL an Namensconventionen angepasst **Behoben:** URL Suchparameter korrigiert **Behoben:** IDs in Beispielen korrigiert **Behoben:** Beispiele an Änderungen der Profile angepasst **Behoben:** Lizenz in Umgebungsvariablen eingefügt **Behoben:** Tippfehler im ValueSet SCT Procedure **Behoben:** UCUM Einheiten ausgebessert in BF, sG und Hb **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe **Behoben:** Slicing-Regeln angepasst für Validierung **Behoben:** Slicing-Muster angepasst auf “isActive” für Methacholin Medikation **Behoben:** Tippfehler in Provokationmessung.code **Behoben:** experimental-Tag in Profile eingefügt **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt **Hinzugefügt:** VS SCT Findings um Atemswegsmessungen ergänzt **Entfernt:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt **Entfernt:** Alle TODO-Codes entfernt aus Profilen und Beispielen
 
 ### Version 2027.0.0-ballot.1
 

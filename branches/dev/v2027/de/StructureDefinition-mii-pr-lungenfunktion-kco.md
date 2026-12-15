@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion KCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion KCO**
-
 ## Ressourcenprofil: MII PR Lungenfunktion KCO 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_KCO |
-
- 
-Dieses Profil beschreibt die Messung der Transferkapzität von Kohlenstoffmonoxid. 
 
 Diese Observation beschreibt den berechneten Transferkoeffizient für Kohlenmonoxid. Berechnet wird er aus der Diffusionskapazität geteilt durch das alveoläre Volumen.
 

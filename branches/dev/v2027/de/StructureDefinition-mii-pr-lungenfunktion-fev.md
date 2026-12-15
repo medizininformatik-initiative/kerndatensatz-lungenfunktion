@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion FEV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion FEV**
-
 ## Ressourcenprofil: MII PR Lungenfunktion FEV 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_FEV |
-
- 
-Dieses Profil beschreibt die Messung des forcierten, exspiratorischen Volumen. 
 
 Diese Observation beschreibt das gemessene forcierte expiratorische Volumen.
 

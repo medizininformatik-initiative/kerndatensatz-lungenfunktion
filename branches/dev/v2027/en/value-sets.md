@@ -1,8 +1,5 @@
 # Value Sets - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Value Sets**
-
 ## Value Sets
 
 This page describes the ValueSets of the **Lungenfunktion (Pulmonary Function)** module (naming convention `MII_VS_<Module>_<Name>`). The module defines 32 ValueSets: 20 based on LOINC codes (`mii-vs-lufu-lnc-…`) for the measured quantities and the examination type, and 12 based on SNOMED CT codes (`mii-vs-lufu-sct-…`) for procedures, technique, location and findings. The complete list is available in the [artifact overview](artifacts.md).
@@ -27,5 +24,5 @@ The ICD (International Statistical Classification of Diseases and Related Health
 
 The units of the measured values are coded via [UCUM](http://unitsofmeasure.org) (among others L, L/s, %, kPa/(L/s), mmol/(min·kPa)).
 
-**SNOMED CT version pinning — to be clarified (Gate A).** The module itself pins the SNOMED CT edition **20240701** in `input/fsh/Aliase.fsh`, whereas the module template's expansion manifest (`input/resources/Parameters-expansion-manifest.json`) pins **20250701**. The migration carried both values over unchanged; which one applies is a domain decision.
+**SNOMED CT version pinning — to be clarified (Gate A).** The module itself pins the SNOMED CT edition **20240701** in `input/fsh/Aliase.fsh`, whereas the module template’s expansion manifest (`input/resources/Parameters-expansion-manifest.json`) pins **20250701**. The migration carried both values over unchanged; which one applies is a domain decision.
 

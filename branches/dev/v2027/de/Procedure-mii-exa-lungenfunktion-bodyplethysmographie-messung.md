@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Bodyplethysmographie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Bodyplethysmographie Messung**
-
 ## Beispiel Procedure: MII Example Lungenfunktion Bodyplethysmographie Messung
 
 -------

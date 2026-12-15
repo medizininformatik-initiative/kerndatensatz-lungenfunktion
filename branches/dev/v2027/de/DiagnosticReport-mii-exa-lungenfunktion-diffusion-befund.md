@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion Diffusion Befund - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Diffusion Befund**
-
 ## Beispiel DiagnosticReport: MII Example Lungenfunktion Diffusion Befund
 
 -------

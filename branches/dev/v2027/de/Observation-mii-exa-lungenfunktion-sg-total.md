@@ -1,9 +1,5 @@
 # MII Example Lungenfunktion sG total - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion sG total**
-
 ## Beispiel Observation: MII Example Lungenfunktion sG total
 
 -------

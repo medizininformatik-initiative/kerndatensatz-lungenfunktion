@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion MEF - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion MEF**
-
 ## Resource Profile: MII PR Lungenfunktion MEF 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Lungenfunktion_MEF |
-
- 
-The profile describes a observation for the maximum exspiratory flow of forced exspiratory vital capacity. 
 
 This Observation represents the measured maximal expiratory flow. FEF values can also be represented with this resource. Note the correspondence MEF 25% = FEF 75%, MEF 75% = FEF 25% and MEF 50% = FEF 50%.
 
@@ -26,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

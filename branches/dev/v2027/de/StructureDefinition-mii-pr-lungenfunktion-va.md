@@ -1,18 +1,6 @@
 # MII PR Lungenfunktion VA - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion VA**
-
 ## Ressourcenprofil: MII PR Lungenfunktion VA 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_VA |
-
- 
-Dieses Profil beschreibt die Messung des alveolärer Volumen. 
 
 Diese Observation beschreibt den gemessene alveoläre Volumen.
 
