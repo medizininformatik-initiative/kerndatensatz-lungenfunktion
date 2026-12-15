@@ -560,7 +560,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "snomed",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "271625008",
         "display" : "Rate of spontaneous respiration (observable entity)"
       }
