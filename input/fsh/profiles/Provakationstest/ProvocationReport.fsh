@@ -17,7 +17,7 @@ Description: "Diese Ressource beschreibt einen Befunde des Provokationstest"
 //Profile
 * code.coding[sct] = $sct#252520007 "Methacholine challenge (procedure)"
 * result ^slicing.discriminator.type = #profile
-* result ^slicing.discriminator.path = "$this.resolve().code"
+* result ^slicing.discriminator.path = "$this.resolve()"
 * result ^slicing.rules = #open
 * result contains
     Dosis_Schwellwert 1..1 MS and
