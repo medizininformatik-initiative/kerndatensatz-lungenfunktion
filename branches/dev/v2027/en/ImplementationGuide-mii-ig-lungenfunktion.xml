@@ -684,7 +684,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dosis-kumuliert"/>
       </reference>
       <name value="MII Example Lungenfunktion Dosis kumuliert"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -724,7 +724,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dosis-schwellwert"/>
       </reference>
       <name value="MII Example Lungenfunktion ERV"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1363,10 +1363,21 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"/>
       </reference>
-      <name value="MII PR Lungenfunktion Dosis"/>
-      <description value="Dieses Profil beschreibt die Messung der Dosis."/>
+      <name value="MII PR Lungenfunktion Dosis kumuliert"/>
+      <description value="Dieses Profil beschreibt die Messung der kumulierten Dosis."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"/>
+      </reference>
+      <name value="MII PR Lungenfunktion Dosis Schwellwert"/>
+      <description value="Dieses Profil beschreibt die Messung der Schwellwertdosis."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

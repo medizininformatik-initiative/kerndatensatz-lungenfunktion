@@ -80,7 +80,7 @@ Profil: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lung
 * **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p5.md)
   * **Wert**: 2.4 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)
+* **Code**: [Methacholine [Mass] of Dose](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)
   * **Wert**: 0.22 mg (Details: UCUM codemg = 'mg')
   * **Flags**: Final,Normal
 * **Code**: [Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md)

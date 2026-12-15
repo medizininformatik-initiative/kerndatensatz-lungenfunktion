@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
+Profile: [MII PR Lungenfunktion Dosis Schwellwert](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.md)
 
 **partOf**: 
 
@@ -38,7 +38,7 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-dosis-schwellwert",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"

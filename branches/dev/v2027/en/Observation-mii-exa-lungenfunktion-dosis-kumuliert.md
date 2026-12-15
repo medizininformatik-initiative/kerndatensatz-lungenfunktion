@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
+Profile: [MII PR Lungenfunktion Dosis kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.md)
 
 **partOf**: 
 
@@ -21,7 +21,7 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
 
 **category**: Procedure
 
-**code**: Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)
+**code**: Methacholine [Mass] of Dose
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -40,7 +40,7 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-dosis-kumuliert",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -63,10 +63,9 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
   }],
   "code" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
-      "code" : "1376040001",
-      "display" : "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
+      "system" : "http://loinc.org",
+      "code" : "65866-6",
+      "display" : "Methacholine [Mass] of Dose"
     }]
   },
   "subject" : {

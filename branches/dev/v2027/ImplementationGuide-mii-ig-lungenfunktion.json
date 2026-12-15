@@ -863,7 +863,7 @@
         "reference" : "Observation/mii-exa-lungenfunktion-dosis-kumuliert"
       },
       "name" : "MII Example Lungenfunktion Dosis kumuliert",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
     },
     {
       "extension" : [{
@@ -907,7 +907,7 @@
         "reference" : "Observation/mii-exa-lungenfunktion-dosis-schwellwert"
       },
       "name" : "MII Example Lungenfunktion ERV",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
     },
     {
       "extension" : [{
@@ -1609,10 +1609,22 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis"
+        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
       },
-      "name" : "MII PR Lungenfunktion Dosis",
-      "description" : "Dieses Profil beschreibt die Messung der Dosis.",
+      "name" : "MII PR Lungenfunktion Dosis kumuliert",
+      "description" : "Dieses Profil beschreibt die Messung der kumulierten Dosis.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
+      },
+      "name" : "MII PR Lungenfunktion Dosis Schwellwert",
+      "description" : "Dieses Profil beschreibt die Messung der Schwellwertdosis.",
       "exampleBoolean" : false
     },
     {
