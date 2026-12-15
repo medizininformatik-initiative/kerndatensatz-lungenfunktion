@@ -166,10 +166,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "path" : "Observation.partOf",
       "short" : "Teil von",
       "definition" : "Teil einer Befundungprozedur",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"]
-      }],
       "mustSupport" : true
     },
     {

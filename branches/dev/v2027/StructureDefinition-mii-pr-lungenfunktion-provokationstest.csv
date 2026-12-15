@@ -116,7 +116,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",7,*,"Y","","","Reference {http://hl7.org/fhir/StructureDefinition/Observation|4.0.1}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"","profile:$this.resolve()}","",,"open","DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {http://hl7.org/fhir/StructureDefinition/Observation|4.0.1}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"","profile:$this.resolve()}","",,"open","DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:Dosis_Schwellwert","DiagnosticReport.result","Dosis_Schwellwert","Data
 Atomic Value
 Result
@@ -125,7 +125,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,1,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,1,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:Dosis_kumuliert","DiagnosticReport.result","Dosis_kumuliert","Data
 Atomic Value
 Result
@@ -134,7 +134,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,1,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,1,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:FEV","DiagnosticReport.result","FEV","Data
 Atomic Value
 Result
@@ -143,7 +143,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:PEF","DiagnosticReport.result","PEF","Data
 Atomic Value
 Result
@@ -152,7 +152,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:R_tot","DiagnosticReport.result","R_tot","Data
 Atomic Value
 Result
@@ -161,7 +161,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:sR_tot","DiagnosticReport.result","sR_tot","Data
 Atomic Value
 Result
@@ -170,7 +170,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.result:FRC","DiagnosticReport.result","FRC","Data
 Atomic Value
 Result
@@ -179,7 +179,7 @@ Data
 Test
 Analyte
 Battery
-Organizer","",1,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
+Organizer","",0,*,"Y","","","Reference {https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc}","Ergebnis","Ergebnis einer Beobachtung","Observations can contain observations.","Need to support individual results, or  groups of results, where the result grouping is arbitrary, but meaningful.","","","","","","","",,,,,"",,,,"DiagnosticReport.result",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","OBXs"
 "DiagnosticReport.imagingStudy","DiagnosticReport.imagingStudy","","","",0,*,"","","","Reference {http://hl7.org/fhir/StructureDefinition/ImagingStudy|4.0.1}","Reference to full details of imaging associated with the diagnostic report","One or more links to full details of any imaging performed during the diagnostic investigation. Typically, this is imaging performed by DICOM enabled modalities, but this is not required. A fully enabled PACS viewer can use this information to provide views of the source images.","ImagingStudy and the image element are somewhat overlapping - typically, the list of image references in the image element will also be found in one of the imaging study resources. However, each caters to different types of displays for different types of purposes. Neither, either, or both may be provided.","","","","","","","","",,,,,"",,,,"DiagnosticReport.imagingStudy",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "DiagnosticReport.media","DiagnosticReport.media","","DICOM
 Slides

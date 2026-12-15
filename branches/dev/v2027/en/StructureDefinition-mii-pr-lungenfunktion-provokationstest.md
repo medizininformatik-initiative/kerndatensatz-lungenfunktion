@@ -250,14 +250,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
           "path" : "$this.resolve()"
         }],
         "rules" : "open"
-      },
-      "min" : 7
+      }
     },
     {
       "id" : "DiagnosticReport.result:Dosis_Schwellwert",
       "path" : "DiagnosticReport.result",
       "sliceName" : "Dosis_Schwellwert",
-      "min" : 1,
+      "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "Reference",
@@ -269,7 +268,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:Dosis_kumuliert",
       "path" : "DiagnosticReport.result",
       "sliceName" : "Dosis_kumuliert",
-      "min" : 1,
+      "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "Reference",
@@ -281,7 +280,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:FEV",
       "path" : "DiagnosticReport.result",
       "sliceName" : "FEV",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Reference",
@@ -293,7 +292,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:PEF",
       "path" : "DiagnosticReport.result",
       "sliceName" : "PEF",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Reference",
@@ -305,7 +304,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:R_tot",
       "path" : "DiagnosticReport.result",
       "sliceName" : "R_tot",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Reference",
@@ -317,7 +316,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:sR_tot",
       "path" : "DiagnosticReport.result",
       "sliceName" : "sR_tot",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Reference",
@@ -329,7 +328,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "DiagnosticReport.result:FRC",
       "path" : "DiagnosticReport.result",
       "sliceName" : "FRC",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Reference",

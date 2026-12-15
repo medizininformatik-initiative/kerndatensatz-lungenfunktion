@@ -6,7 +6,6 @@ Das Messverfahren der Spirometrie wird mittels dieser Procedure abgebildet.
 
 **Usages:**
 
-* Refer to this Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic.md)... Show 4 more, [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md) and [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
 * Examples for this Profil: [Procedure/mii-exa-lungenfunktion-spirometrie-messung](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 * CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
