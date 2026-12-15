@@ -16,6 +16,56 @@
       ]
     }
   ],
+  "component": [
+    {
+      "valueQuantity": {
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/(min.kPa)",
+        "value": 9.5
+      },
+      "code": {
+        "coding": [
+          {
+            "code": "19910-9",
+            "system": "http://loinc.org",
+            "display": "Diffusion capacity.carbon monoxide Predicted"
+          }
+        ]
+      }
+    },
+    {
+      "valueQuantity": {
+        "system": "http://unitsofmeasure.org",
+        "code": "%",
+        "value": 87
+      },
+      "code": {
+        "coding": [
+          {
+            "code": "98130-8",
+            "system": "http://loinc.org",
+            "display": "Diffusion capacity.carbon monoxide/Predicted"
+          }
+        ]
+      }
+    },
+    {
+      "valueQuantity": {
+        "system": "http://unitsofmeasure.org",
+        "code": "1",
+        "value": -0.9
+      },
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      }
+    }
+  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -74,55 +124,6 @@
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-dlco"
-    }
-  ],
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "19910-9",
-            "system": "http://loinc.org",
-            "display": "Diffusion capacity.carbon monoxide Predicted"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 9.5,
-        "code": "mmol/(min.kPa)",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "98130-8",
-            "system": "http://loinc.org",
-            "display": "Diffusion capacity.carbon monoxide/Predicted"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 87,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": -0.9,
-        "system": "http://unitsofmeasure.org"
-      }
     }
   ]
 }

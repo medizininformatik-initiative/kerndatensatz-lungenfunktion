@@ -19,4 +19,4 @@ Title: "MII Example Lungenfunktion DLCOc"
 * component[z-score].code = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
 * component[predicted].valueQuantity = 9.50 'mmol/(min.kPa)'
 * component[percentPredicted].valueQuantity = 87 '%'
-* component[z-score].valueQuantity = -0.9 ''
+* component[z-score].valueQuantity = -0.9 '1'

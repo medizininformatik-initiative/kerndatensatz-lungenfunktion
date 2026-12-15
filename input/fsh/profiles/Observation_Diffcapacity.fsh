@@ -68,18 +68,18 @@ Description: "Dieses Beobachtung beschreibt eine Messung der Diffusionskapazitä
 * derivedFrom MS
 * component MS
 * component ^slicing.discriminator.type = #pattern
-* component ^slicing.discriminator.path = "valueQuantity"
+* component ^slicing.discriminator.path = "value.ofType(Quantity)"
 * component ^slicing.rules = #open
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and
     z-score 0..1 MS
-* component[predicted].valueQuantity.system = $ucum
-* component[predicted].valueQuantity.code = $ucum#mmol/(min.kPa)
-* component[predicted].valueQuantity.unit = "mmol/(min.kPa)"
-* component[percentPredicted].valueQuantity.system = $ucum
-* component[percentPredicted].valueQuantity.code = $ucum#%
-* component[percentPredicted].valueQuantity.unit = "%"
-* component[z-score].valueQuantity.system = $ucum
-* component[z-score].valueQuantity.code = $ucum#1
+* component[predicted].valueQuantity ^patternQuantity.system = $ucum
+* component[predicted].valueQuantity ^patternQuantity.code = $ucum#mmol/(min.kPa)
+//* component[predicted].valueQuantity.unit = "mmol/(min.kPa)"
+* component[percentPredicted].valueQuantity ^patternQuantity.system = $ucum
+* component[percentPredicted].valueQuantity ^patternQuantity.code = $ucum#%
+//* component[percentPredicted].valueQuantity.unit = "%"
+* component[z-score].valueQuantity ^patternQuantity.system = $ucum
+* component[z-score].valueQuantity ^patternQuantity.code = $ucum#1
 * insert AddObservationTranslation
