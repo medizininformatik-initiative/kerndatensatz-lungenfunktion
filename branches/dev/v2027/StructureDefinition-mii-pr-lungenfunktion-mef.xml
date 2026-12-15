@@ -4227,42 +4227,8 @@
     <element id="Observation.component:predicted.code.coding:sct">
       <path value="Observation.component.code.coding"/>
       <sliceName value="sct"/>
-      <short value="SNOMED CT Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT code"/>
-          </extension>
-        </extension>
-      </short>
-      <definition value="Ein Verweis auf einen von SNOMED CT definierten Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="Ein Verweis auf einen von SNOMED CT definierten Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="A reference to a code defined by SNOMED CT"/>
-          </extension>
-        </extension>
-      </definition>
+      <short value="Code defined by a terminology system"/>
+      <definition value="A reference to a code defined by a terminology system."/>
       <comment value="Codes may be defined very casually in enumerations, or code lists, up to very formal definitions such as SNOMED CT - see the HL7 v3 Core Principles for more information.  Ordering of codings is undefined and SHALL NOT be used to infer meaning. Generally, at most only one of the coding values will be labeled as UserSelected = true."/>
       <requirements value="Allows for alternative encodings within a code system, and translations to other code systems."/>
       <min value="0"/>
@@ -4306,42 +4272,8 @@
     <element id="Observation.component:predicted.code.coding:loinc">
       <path value="Observation.component.code.coding"/>
       <sliceName value="loinc"/>
-      <short value="LOINC Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="LOINC Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="LOINC code"/>
-          </extension>
-        </extension>
-      </short>
-      <definition value="Ein Verweis auf einen vom LOINC definierten Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="Ein Verweis auf einen von LOINC definierten Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="A reference to a code defined by LOINC"/>
-          </extension>
-        </extension>
-      </definition>
+      <short value="Code defined by a terminology system"/>
+      <definition value="A reference to a code defined by a terminology system."/>
       <comment value="Codes may be defined very casually in enumerations, or code lists, up to very formal definitions such as SNOMED CT - see the HL7 v3 Core Principles for more information.  Ordering of codings is undefined and SHALL NOT be used to infer meaning. Generally, at most only one of the coding values will be labeled as UserSelected = true."/>
       <requirements value="Allows for alternative encodings within a code system, and translations to other code systems."/>
       <min value="0"/>
@@ -5766,42 +5698,8 @@
     <element id="Observation.component:percentPredicted.code.coding:sct">
       <path value="Observation.component.code.coding"/>
       <sliceName value="sct"/>
-      <short value="SNOMED CT Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT code"/>
-          </extension>
-        </extension>
-      </short>
-      <definition value="Ein Verweis auf einen von SNOMED CT definierten Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="Ein Verweis auf einen von SNOMED CT definierten Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="A reference to a code defined by SNOMED CT"/>
-          </extension>
-        </extension>
-      </definition>
+      <short value="Code defined by a terminology system"/>
+      <definition value="A reference to a code defined by a terminology system."/>
       <comment value="Codes may be defined very casually in enumerations, or code lists, up to very formal definitions such as SNOMED CT - see the HL7 v3 Core Principles for more information.  Ordering of codings is undefined and SHALL NOT be used to infer meaning. Generally, at most only one of the coding values will be labeled as UserSelected = true."/>
       <requirements value="Allows for alternative encodings within a code system, and translations to other code systems."/>
       <min value="0"/>
@@ -5845,42 +5743,8 @@
     <element id="Observation.component:percentPredicted.code.coding:loinc">
       <path value="Observation.component.code.coding"/>
       <sliceName value="loinc"/>
-      <short value="LOINC Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="LOINC Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="LOINC code"/>
-          </extension>
-        </extension>
-      </short>
-      <definition value="Ein Verweis auf einen vom LOINC definierten Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="Ein Verweis auf einen von LOINC definierten Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="A reference to a code defined by LOINC"/>
-          </extension>
-        </extension>
-      </definition>
+      <short value="Code defined by a terminology system"/>
+      <definition value="A reference to a code defined by a terminology system."/>
       <comment value="Codes may be defined very casually in enumerations, or code lists, up to very formal definitions such as SNOMED CT - see the HL7 v3 Core Principles for more information.  Ordering of codings is undefined and SHALL NOT be used to infer meaning. Generally, at most only one of the coding values will be labeled as UserSelected = true."/>
       <requirements value="Allows for alternative encodings within a code system, and translations to other code systems."/>
       <min value="0"/>
@@ -7305,42 +7169,8 @@
     <element id="Observation.component:z-score.code.coding:sct">
       <path value="Observation.component.code.coding"/>
       <sliceName value="sct"/>
-      <short value="SNOMED CT Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="SNOMED CT code"/>
-          </extension>
-        </extension>
-      </short>
-      <definition value="Ein Verweis auf einen von SNOMED CT definierten Code">
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="de-DE"/>
-          </extension>
-          <extension url="content">
-            <valueString value="Ein Verweis auf einen von SNOMED CT definierten Code"/>
-          </extension>
-        </extension>
-        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
-          <extension url="lang">
-            <valueCode value="en-US"/>
-          </extension>
-          <extension url="content">
-            <valueString value="A reference to a code defined by SNOMED CT"/>
-          </extension>
-        </extension>
-      </definition>
+      <short value="Code defined by a terminology system"/>
+      <definition value="A reference to a code defined by a terminology system."/>
       <comment value="Codes may be defined very casually in enumerations, or code lists, up to very formal definitions such as SNOMED CT - see the HL7 v3 Core Principles for more information.  Ordering of codings is undefined and SHALL NOT be used to infer meaning. Generally, at most only one of the coding values will be labeled as UserSelected = true."/>
       <requirements value="Allows for alternative encodings within a code system, and translations to other code systems."/>
       <min value="0"/>

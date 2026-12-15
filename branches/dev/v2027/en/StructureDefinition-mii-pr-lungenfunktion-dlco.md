@@ -273,13 +273,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "predicted"
     },
     {
-      "id" : "Observation.component:predicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "patternCoding" : {
-        "system" : "http://loinc.org",
-        "code" : "19910-9",
-        "display" : "Diffusion capacity.carbon monoxide Predicted"
+      "id" : "Observation.component:predicted.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://loinc.org",
+          "code" : "19910-9",
+          "display" : "Diffusion capacity.carbon monoxide Predicted"
+        }]
       }
     },
     {
@@ -288,13 +289,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "percentPredicted"
     },
     {
-      "id" : "Observation.component:percentPredicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "patternCoding" : {
-        "system" : "http://loinc.org",
-        "code" : "98130-8",
-        "display" : "Diffusion capacity.carbon monoxide/Predicted"
+      "id" : "Observation.component:percentPredicted.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://loinc.org",
+          "code" : "98130-8",
+          "display" : "Diffusion capacity.carbon monoxide/Predicted"
+        }]
       }
     }]
   }
