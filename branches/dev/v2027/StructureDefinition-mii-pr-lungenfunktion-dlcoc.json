@@ -3834,7 +3834,7 @@
       }],
       "patternCodeableConcept" : {
         "coding" : [{
-          "code" : "component:<slice>.code.coding"
+          "code" : "component:<slice>.code"
         }]
       },
       "constraint" : [{

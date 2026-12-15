@@ -2874,7 +2874,7 @@
       </type>
       <patternCodeableConcept>
         <coding>
-          <code value="component:&lt;slice&gt;.code.coding"/>
+          <code value="component:&lt;slice&gt;.code"/>
         </coding>
       </patternCodeableConcept>
       <constraint>

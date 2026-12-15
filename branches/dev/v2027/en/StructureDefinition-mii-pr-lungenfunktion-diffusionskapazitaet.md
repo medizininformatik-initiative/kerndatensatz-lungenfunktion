@@ -1303,7 +1303,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       },
       "patternCodeableConcept" : {
         "coding" : [{
-          "code" : "component:<slice>.code.coding"
+          "code" : "component:<slice>.code"
         }]
       },
       "mustSupport" : true

@@ -277,9 +277,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "Observation.component:predicted.code.coding:loinc",
       "path" : "Observation.component.code.coding",
       "sliceName" : "loinc",
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-dlco"
+      "patternCoding" : {
+        "system" : "http://loinc.org",
+        "code" : "19910-9",
+        "display" : "Diffusion capacity.carbon monoxide Predicted"
       }
     },
     {
@@ -291,9 +292,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "Observation.component:percentPredicted.code.coding:loinc",
       "path" : "Observation.component.code.coding",
       "sliceName" : "loinc",
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-dlco"
+      "patternCoding" : {
+        "system" : "http://loinc.org",
+        "code" : "98130-8",
+        "display" : "Diffusion capacity.carbon monoxide/Predicted"
       }
     }]
   }

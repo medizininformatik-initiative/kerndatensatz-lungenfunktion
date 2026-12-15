@@ -1343,7 +1343,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       },
       "patternCodeableConcept" : {
         "coding" : [{
-          "code" : "component:<slice>.code.coding"
+          "code" : "component:<slice>.code"
         }]
       },
       "mustSupport" : true
