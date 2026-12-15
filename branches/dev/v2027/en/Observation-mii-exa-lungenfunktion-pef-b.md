@@ -59,7 +59,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "18491006",
       "display" : "Peak expiratory flow rate (observable entity)"
     }]
@@ -82,7 +81,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -91,7 +89,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "313192007",
         "display" : "Expected peak expiratory flow rate (observable entity)"
       }]

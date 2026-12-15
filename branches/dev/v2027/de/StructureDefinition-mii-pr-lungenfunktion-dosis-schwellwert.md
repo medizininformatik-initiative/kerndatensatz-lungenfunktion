@@ -269,7 +269,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "max" : "1",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1376040001",
         "display" : "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
       }

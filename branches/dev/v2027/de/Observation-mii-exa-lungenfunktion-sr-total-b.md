@@ -74,7 +74,6 @@ Profil: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfu
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]

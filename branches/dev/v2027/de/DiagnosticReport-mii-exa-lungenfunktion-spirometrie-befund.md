@@ -78,7 +78,6 @@ Increased lung compliance
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "720449003",
       "display" : "Pulmonary function report (record artifact)"
     }]
@@ -86,7 +85,6 @@ Increased lung compliance
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "258058009",
       "display" : "Open spirometry (procedure)"
     }]
@@ -130,7 +128,6 @@ Increased lung compliance
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "21368004",
       "display" : "Increased lung compliance (finding)"
     }]

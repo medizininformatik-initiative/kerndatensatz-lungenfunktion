@@ -282,7 +282,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "23426006",
         "display" : "Measurement of respiratory function (procedure)"
       }
@@ -293,7 +292,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "252520007",
         "display" : "Methacholine challenge (procedure)"
       }

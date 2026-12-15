@@ -65,7 +65,6 @@ Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-f
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "59328004",
       "display" : "Forced expired volume in 1 second (observable entity)"
     }]
@@ -88,7 +87,6 @@ Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-f
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -104,7 +102,6 @@ Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-f
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "310520004",
         "display" : "Expected forced expired volume in 1 second (observable entity)"
       }]
@@ -119,7 +116,6 @@ Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-f
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "313223002",
         "display" : "Percent predicted forced expired volume in one second (observable entity)"
       }]
@@ -134,7 +130,6 @@ Profile: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-f
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

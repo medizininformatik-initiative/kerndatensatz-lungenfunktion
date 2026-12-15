@@ -66,7 +66,6 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251921003",
       "display" : "Maximum expiratory flow rate at 75 percent of vital capacity (observable entity)"
     }]
@@ -89,7 +88,6 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -105,7 +103,6 @@ Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-me
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

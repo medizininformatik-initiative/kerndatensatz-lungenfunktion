@@ -65,7 +65,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "50834005",
       "display" : "Forced vital capacity (observable entity)"
     }]
@@ -88,7 +87,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -104,7 +102,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "310521000",
         "display" : "Expected forced vital capacity (observable entity)"
       }]
@@ -119,7 +116,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "445210000",
         "display" : "Percentage of predicted forced vital capacity (observable entity)"
       }]
@@ -134,7 +130,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

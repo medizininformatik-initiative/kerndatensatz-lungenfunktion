@@ -68,7 +68,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251944000",
       "display" : "Forced expired volume in one second/forced vital capacity ratio (observable entity)"
     }]
@@ -91,7 +90,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -113,7 +111,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "310360002",
         "display" : "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
       }]
@@ -128,7 +125,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

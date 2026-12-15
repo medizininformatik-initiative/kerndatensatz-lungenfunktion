@@ -45,7 +45,6 @@ Profil: [MII PR Lungenfunktion Luftfeuchtigkeit](StructureDefinition-mii-pr-lung
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "3525006",
       "display" : "Humidity (physical force)"
     }]

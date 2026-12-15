@@ -45,7 +45,6 @@ Profile: [MII PR Lungenfunktion Lufttemperatur](StructureDefinition-mii-pr-lunge
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250825003",
       "display" : "Ambient temperature (observable entity)"
     }]

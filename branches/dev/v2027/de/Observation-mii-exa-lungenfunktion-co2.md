@@ -45,7 +45,6 @@ Profil: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lun
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250780004",
       "display" : "Carbon dioxide concentration (observable entity)"
     }]

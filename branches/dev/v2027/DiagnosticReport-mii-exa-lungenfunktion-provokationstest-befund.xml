@@ -12,7 +12,6 @@
   <category>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="720449003"/>
       <display value="Pulmonary function report (record artifact)"/>
     </coding>
@@ -20,7 +19,6 @@
   <code>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="252520007"/>
       <display value="Methacholine challenge (procedure)"/>
     </coding>
@@ -103,7 +101,6 @@
   <conclusionCode>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="21368004"/>
       <display value="Increased lung compliance (finding)"/>
     </coding>

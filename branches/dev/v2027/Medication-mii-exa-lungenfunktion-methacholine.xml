@@ -19,7 +19,6 @@
     <itemCodeableConcept>
       <coding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="109196007"/>
         <display value="Methacholine chloride (substance)"/>
       </coding>
@@ -44,7 +43,6 @@
     <itemCodeableConcept>
       <coding>
         <system value="http://snomed.info/sct"/>
-        <version value="http://snomed.info/sct/11000274103/version/20261115"/>
         <code value="11713004"/>
         <display value="Water (substance)"/>
       </coding>
