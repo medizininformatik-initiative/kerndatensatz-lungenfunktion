@@ -15,7 +15,7 @@ Description: "Dieses Profil beschreibt die Messung des maximalen exspiratorische
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Spirometrie_Messung)
+* partOf only Reference(MII_PR_Lungenfunktion_Spirometrie_Messung or MII_PR_Lungenfunktion_Provokationstest_Messung or MII_PR_Lungenfunktion_Bodyplethysmographie_Messung or MII_PR_Lungenfunktion_Diffusion_Messung)
 * code.coding[loinc] from MII_VS_Lufu_LNC_MEF (required)
 * code.coding[sct] from MII_VS_Lufu_SCT_MEF (required)
 //* component[predicted].code.coding[sct] = $sct#TODO

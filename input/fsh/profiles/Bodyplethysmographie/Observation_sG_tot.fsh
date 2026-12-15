@@ -15,7 +15,7 @@ Description: "Dieses Profil beschreibt die Messung der spezifischen, totalen Ate
 * insert Publisher
 * insert LicenseCodeableCCBY40
 //Profile
-* partOf only Reference(MII_PR_Lungenfunktion_Bodyplethysmographie_Messung)
+* partOf only Reference(MII_PR_Lungenfunktion_Bodyplethysmographie_Messung or MII_PR_Lungenfunktion_Provokationstest_Messung)
 //* code.coding[loinc] = $loinc#TODO
 * code.coding[sct] = $sct#79412009 "Specific airway conductance (observable entity)"
 //* component[predicted].code.coding[sct] = $sct#TODO
