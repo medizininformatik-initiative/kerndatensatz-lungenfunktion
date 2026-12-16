@@ -36,13 +36,15 @@ Description: "Dieses Beobachtung beschreibt einen prozentualen Anteil."
 * category.coding = $observation-category#procedure
 * code MS
 * code.coding ^slicing.discriminator.type = #pattern
-* code.coding ^slicing.discriminator.path = "code"
+* code.coding ^slicing.discriminator.path = "system"
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1 and
     loinc 0..1
 * code.coding[loinc] from MII_VS_Lufu_LNC_Observable (required)
+* code.coding[loinc].system = $loinc
 * code.coding[sct] from MII_VS_Lufu_SCT_Observable (required)
+* code.coding[sct].system = $sct-no-ver
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS
