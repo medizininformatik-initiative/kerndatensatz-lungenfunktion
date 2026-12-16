@@ -1385,7 +1385,7 @@
       <isModifier value="false"/>
       <isSummary value="true"/>
       <binding>
-        <strength value="preferred"/>
+        <strength value="required"/>
         <valueSet value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable"/>
       </binding>
       <mapping>

@@ -591,7 +591,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "min" : 0,
       "max" : "1",
       "binding" : {
-        "strength" : "preferred",
+        "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable"
       }
     },
@@ -652,7 +652,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "min" : 0,
       "max" : "1",
       "binding" : {
-        "strength" : "preferred",
+        "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-observable"
       }
     },
