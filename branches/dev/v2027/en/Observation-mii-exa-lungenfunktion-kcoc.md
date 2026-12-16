@@ -16,7 +16,7 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
 
 **category**: Procedure
 
-**code**: Diffusion capacity/Alveolar volume
+**code**: Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -37,7 +37,7 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
 
 **derivedFrom**: 
 
-* [Observation Diffusion capacity.carbon monoxide](Observation-mii-exa-lungenfunktion-dlcoc.md)
+* [Observation Diffusion capacity.carbon monoxide adjusted for hemoglobin](Observation-mii-exa-lungenfunktion-dlcoc.md)
 * [Observation Alveolar volume (observable entity)](Observation-mii-exa-lungenfunktion-va.md)
 
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
@@ -70,8 +70,8 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "19916-6",
-      "display" : "Diffusion capacity/Alveolar volume"
+      "code" : "69578-3",
+      "display" : "Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin"
     }]
   },
   "subject" : {

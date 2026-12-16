@@ -26,7 +26,7 @@ Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunkt
   * **Flags**: Final,Normal
   * **Relevant Time**: 
   * **Reported**: 
-* **Code**: [Diffusion capacity.carbon monoxide](Observation-mii-exa-lungenfunktion-dlcoc.md)
+* **Code**: [Diffusion capacity.carbon monoxide adjusted for hemoglobin](Observation-mii-exa-lungenfunktion-dlcoc.md)
   * **Wert**: 8.27 mmol/(min.kPa) (Details: UCUM codemmol/(min.kPa) = 'mmol/(min.kPa)')
   * **Reference Range**: >7.29 mmol/(min.kPa) (Details: UCUM codemmol/(min.kPa) = 'mmol/(min.kPa)')
   * **Flags**: Final,Normal
@@ -38,7 +38,7 @@ Profil: [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunkt
   * **Flags**: Final,Normal
   * **Relevant Time**: 
   * **Reported**: 
-* **Code**: [Diffusion capacity/Alveolar volume](Observation-mii-exa-lungenfunktion-kcoc.md)
+* **Code**: [Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin](Observation-mii-exa-lungenfunktion-kcoc.md)
   * **Wert**: 1.7 mmol/(min.kPa.L) (Details: UCUM codemmol/(min.kPa.L) = 'mmol/(min.kPa.L)')
   * **Reference Range**: >1.18 mmol/(min.kPa.L) (Details: UCUM codemmol/(min.kPa.L) = 'mmol/(min.kPa.L)')
   * **Flags**: Final,Normal

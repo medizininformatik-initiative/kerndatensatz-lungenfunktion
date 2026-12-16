@@ -68,16 +68,16 @@ Profil: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lung
 * **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-r-p5.md)
   * **Wert**: 0.49 kPa/(L/s) (Details: UCUM codekPa/(L/s) = 'kPa/(L/s)')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-b.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-b.md)
   * **Wert**: 0.98 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p3.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p3.md)
   * **Wert**: 1.15 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p4.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p4.md)
   * **Wert**: 0.99 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p5.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p5.md)
   * **Wert**: 2.4 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
 * **Code**: [Methacholine [Mass] of Dose](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)

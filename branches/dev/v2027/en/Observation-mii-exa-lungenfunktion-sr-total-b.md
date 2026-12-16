@@ -16,7 +16,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific airway resistance by Plethysmograph body box
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -52,8 +52,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "91980-3",
+      "display" : "Specific airway resistance by Plethysmograph body box"
     }]
   },
   "subject" : {

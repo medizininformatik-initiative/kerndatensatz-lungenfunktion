@@ -16,7 +16,7 @@ Profil: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion-
 
 **category**: Procedure
 
-**code**: Diffusion capacity.carbon monoxide
+**code**: Diffusion capacity.carbon monoxide adjusted for hemoglobin
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -70,8 +70,8 @@ Profil: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion-
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "19911-7",
-      "display" : "Diffusion capacity.carbon monoxide"
+      "code" : "19913-3",
+      "display" : "Diffusion capacity.carbon monoxide adjusted for hemoglobin"
     }]
   },
   "subject" : {

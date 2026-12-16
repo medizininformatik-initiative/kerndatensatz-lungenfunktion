@@ -80,12 +80,12 @@ Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-
   * **Reference Range**: 
   * **Flags**: Final,Normal
   * **Relevant Time**: 
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-eff.md)
+* **Code**: [Specific effective resistance.airway mean Calculated](Observation-mii-exa-lungenfunktion-sr-eff.md)
   * **Wert**: 1.08 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Reference Range**: 
   * **Flags**: Final,Normal
   * **Relevant Time**: 
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total.md)
   * **Wert**: 0.45 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Reference Range**: 
   * **Flags**: Final,Normal

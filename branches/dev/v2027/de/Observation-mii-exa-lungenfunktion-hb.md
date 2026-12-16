@@ -16,7 +16,7 @@ Profil: [MII PR Labor Laboruntersuchung](https://simplifier.net/resolve?scope=de
 
 **status**: Final
 
-**category**: Procedure
+**category**: laboratory
 
 **code**: Hemoglobin [Mass/volume] in Blood
 
@@ -73,7 +73,8 @@ Profil: [MII PR Labor Laboruntersuchung](https://simplifier.net/resolve?scope=de
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-      "code" : "procedure"
+      "code" : "laboratory",
+      "display" : "laboratory"
     }]
   }],
   "code" : {

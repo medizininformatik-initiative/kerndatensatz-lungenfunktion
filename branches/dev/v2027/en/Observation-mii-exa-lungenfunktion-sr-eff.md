@@ -16,7 +16,7 @@ Profile: [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfun
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific effective resistance.airway mean Calculated
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -33,7 +33,7 @@ Profile: [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfun
 | | | |
 | :--- | :--- | :--- |
 | - | **Code** | **Value[x]** |
-| * | Airway resistance measured/predicted by Plethysmograph body box | 92 % (Details: UCUM code% = '%') |
+| * | Specific effective resistance.airway/Predicted mean | 92 % (Details: UCUM code% = '%') |
 
 
 
@@ -59,8 +59,8 @@ Profile: [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfun
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "98084-7",
+      "display" : "Specific effective resistance.airway mean Calculated"
     }]
   },
   "subject" : {
@@ -89,8 +89,8 @@ Profile: [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfun
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "91981-1",
-        "display" : "Airway resistance measured/predicted by Plethysmograph body box"
+        "code" : "98087-0",
+        "display" : "Specific effective resistance.airway/Predicted mean"
       }]
     },
     "valueQuantity" : {

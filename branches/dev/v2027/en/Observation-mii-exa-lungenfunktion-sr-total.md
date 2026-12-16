@@ -16,7 +16,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific airway resistance by Plethysmograph body box
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -33,7 +33,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 | | | |
 | :--- | :--- | :--- |
 | - | **Code** | **Value[x]** |
-| * | Airway resistance measured/predicted by Plethysmograph body box | 130 % (Details: UCUM code% = '%') |
+| * | Specific airway resistance measured/predicted by Plethysmograph body box | 130 % (Details: UCUM code% = '%') |
 
 
 
@@ -59,8 +59,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "91980-3",
+      "display" : "Specific airway resistance by Plethysmograph body box"
     }]
   },
   "subject" : {
@@ -89,8 +89,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "91981-1",
-        "display" : "Airway resistance measured/predicted by Plethysmograph body box"
+        "code" : "91982-9",
+        "display" : "Specific airway resistance measured/predicted by Plethysmograph body box"
       }]
     },
     "valueQuantity" : {
