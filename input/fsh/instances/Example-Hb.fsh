@@ -5,7 +5,7 @@ Title: "MII Example Lungenfunktion Hb"
 * partOf = Reference(Procedure/mii-exa-lungenfunktion-diffusion-messung)
 * status = #final
 * identifier[analyseBefundCode].type = $v2-0203#OBI
-* identifier[analyseBefundCode].system = "https://example.org/fhir/sid/test-lab-results"
+* identifier[analyseBefundCode].system = "https://test.org/fhir/sid/test-lab-results"
 * identifier[analyseBefundCode].value = "59826-8_1234567890"
 * identifier[analyseBefundCode].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[analyseBefundCode].assigner.identifier.value = "DIZ-ID"
