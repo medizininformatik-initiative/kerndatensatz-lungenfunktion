@@ -195,47 +195,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "path" : "Observation.code",
       "short" : "Code",
       "definition" : "Ein Code für die zu befundende Beobachtung",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "1376040001",
+          "display" : "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
+        }]
+      },
       "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding",
-      "path" : "Observation.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.code.coding.system",
-      "path" : "Observation.code.coding.system",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding.code",
-      "path" : "Observation.code.coding.code",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding.display",
-      "path" : "Observation.code.coding.display",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding:sct",
-      "path" : "Observation.code.coding",
-      "sliceName" : "sct",
-      "min" : 0,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "http://snomed.info/sct",
-        "code" : "1376040001",
-        "display" : "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-      }
     },
     {
       "id" : "Observation.subject",

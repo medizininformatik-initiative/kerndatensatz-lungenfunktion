@@ -195,47 +195,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "path" : "Observation.code",
       "short" : "Code",
       "definition" : "Ein Code für die zu befundende Beobachtung",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://loinc.org",
+          "code" : "65866-6",
+          "display" : "Methacholine [Mass] of Dose"
+        }]
+      },
       "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding",
-      "path" : "Observation.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.code.coding.system",
-      "path" : "Observation.code.coding.system",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding.code",
-      "path" : "Observation.code.coding.code",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding.display",
-      "path" : "Observation.code.coding.display",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.code.coding:loinc",
-      "path" : "Observation.code.coding",
-      "sliceName" : "loinc",
-      "min" : 0,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "http://loinc.org",
-        "code" : "65866-6",
-        "display" : "Methacholine [Mass] of Dose"
-      }
     },
     {
       "id" : "Observation.subject",
