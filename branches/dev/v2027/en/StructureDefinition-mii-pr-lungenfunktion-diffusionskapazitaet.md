@@ -1247,7 +1247,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "slicing" : {
         "discriminator" : [{
           "type" : "pattern",
-          "path" : "value.ofType(Quantity)"
+          "path" : "value[x]"
         }],
         "rules" : "open"
       },

@@ -1287,7 +1287,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "slicing" : {
         "discriminator" : [{
           "type" : "pattern",
-          "path" : "value.ofType(Quantity)"
+          "path" : "value[x]"
         }],
         "rules" : "open"
       },

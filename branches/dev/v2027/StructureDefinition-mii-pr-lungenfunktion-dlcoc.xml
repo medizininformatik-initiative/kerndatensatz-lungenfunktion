@@ -3430,7 +3430,7 @@
       <slicing>
         <discriminator>
           <type value="pattern"/>
-          <path value="value.ofType(Quantity)"/>
+          <path value="value[x]"/>
         </discriminator>
         <rules value="open"/>
       </slicing>
