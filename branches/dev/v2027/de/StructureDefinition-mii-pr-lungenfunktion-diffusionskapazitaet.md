@@ -1286,8 +1286,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "path" : "Observation.component",
       "slicing" : {
         "discriminator" : [{
-          "type" : "pattern",
-          "path" : "value[x]"
+          "type" : "value",
+          "path" : "value.ofType(Quantity).system"
+        },
+        {
+          "type" : "value",
+          "path" : "value.ofType(Quantity).code"
         }],
         "rules" : "open"
       },
@@ -1404,28 +1408,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     {
       "id" : "Observation.component:predicted.value[x]",
       "path" : "Observation.component.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity",
-      "path" : "Observation.component.value[x]",
-      "sliceName" : "valueQuantity",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }],
-      "patternQuantity" : {
-        "system" : "http://unitsofmeasure.org",
-        "code" : "mmol/(min.kPa)"
-      }
+      }]
+    },
+    {
+      "id" : "Observation.component:predicted.value[x].system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:predicted.value[x].code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "mmol/(min.kPa)"
     },
     {
       "id" : "Observation.component:percentPredicted",
@@ -1488,28 +1483,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     {
       "id" : "Observation.component:percentPredicted.value[x]",
       "path" : "Observation.component.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity",
-      "path" : "Observation.component.value[x]",
-      "sliceName" : "valueQuantity",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }],
-      "patternQuantity" : {
-        "system" : "http://unitsofmeasure.org",
-        "code" : "%"
-      }
+      }]
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x].system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:percentPredicted.value[x].code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "%"
     },
     {
       "id" : "Observation.component:z-score",
@@ -1572,28 +1558,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     {
       "id" : "Observation.component:z-score.value[x]",
       "path" : "Observation.component.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:z-score.value[x]:valueQuantity",
-      "path" : "Observation.component.value[x]",
-      "sliceName" : "valueQuantity",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "Quantity"
-      }],
-      "patternQuantity" : {
-        "system" : "http://unitsofmeasure.org",
-        "code" : "1"
-      }
+      }]
+    },
+    {
+      "id" : "Observation.component:z-score.value[x].system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:z-score.value[x].code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "1"
     }]
   }
 }
