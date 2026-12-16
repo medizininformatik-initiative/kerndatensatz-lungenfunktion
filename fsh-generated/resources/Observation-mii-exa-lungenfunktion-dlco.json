@@ -28,9 +28,9 @@
         ]
       },
       "valueQuantity": {
-        "system": "http://unitsofmeasure.org",
+        "value": 9.5,
         "code": "mmol/(min.kPa)",
-        "value": 9.5
+        "system": "http://unitsofmeasure.org"
       }
     },
     {
@@ -44,17 +44,12 @@
         ]
       },
       "valueQuantity": {
-        "system": "http://unitsofmeasure.org",
+        "value": 87,
         "code": "%",
-        "value": 87
+        "system": "http://unitsofmeasure.org"
       }
     },
     {
-      "valueQuantity": {
-        "system": "http://unitsofmeasure.org",
-        "code": "1",
-        "value": -0.9
-      },
       "code": {
         "coding": [
           {
@@ -63,6 +58,11 @@
             "display": "Z-score calculation technique (qualifier value)"
           }
         ]
+      },
+      "valueQuantity": {
+        "value": -0.9,
+        "code": "1",
+        "system": "http://unitsofmeasure.org"
       }
     }
   ],
