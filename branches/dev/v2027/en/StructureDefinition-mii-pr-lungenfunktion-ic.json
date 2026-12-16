@@ -2973,8 +2973,12 @@
       "path" : "Observation.component",
       "slicing" : {
         "discriminator" : [{
-          "type" : "pattern",
-          "path" : "code"
+          "type" : "value",
+          "path" : "value.ofType(Quantity).system"
+        },
+        {
+          "type" : "value",
+          "path" : "value.ofType(Quantity).code"
         }],
         "rules" : "open"
       },
@@ -2992,11 +2996,6 @@
       "type" : [{
         "code" : "BackboneElement"
       }],
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "code" : "component:<slice>.code.coding"
-        }]
-      },
       "constraint" : [{
         "key" : "ele-1",
         "severity" : "error",

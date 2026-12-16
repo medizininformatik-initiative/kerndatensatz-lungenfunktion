@@ -2870,8 +2870,12 @@
       <path value="Observation.component"/>
       <slicing>
         <discriminator>
-          <type value="pattern"/>
-          <path value="code"/>
+          <type value="value"/>
+          <path value="value.ofType(Quantity).system"/>
+        </discriminator>
+        <discriminator>
+          <type value="value"/>
+          <path value="value.ofType(Quantity).code"/>
         </discriminator>
         <rules value="open"/>
       </slicing>
@@ -2889,11 +2893,6 @@
       <type>
         <code value="BackboneElement"/>
       </type>
-      <patternCodeableConcept>
-        <coding>
-          <code value="component:&lt;slice&gt;.code.coding"/>
-        </coding>
-      </patternCodeableConcept>
       <constraint>
         <key value="ele-1"/>
         <severity value="error"/>

@@ -1285,8 +1285,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "path" : "Observation.component",
       "slicing" : {
         "discriminator" : [{
-          "type" : "pattern",
-          "path" : "code"
+          "type" : "value",
+          "path" : "value.ofType(Quantity).system"
+        },
+        {
+          "type" : "value",
+          "path" : "value.ofType(Quantity).code"
         }],
         "rules" : "open"
       },
@@ -1338,11 +1342,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
             "valueString" : "detailed components of this observation"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "code" : "component:<slice>.code.coding"
         }]
       },
       "mustSupport" : true
