@@ -16,28 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": -2,
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -86,6 +64,23 @@
       "low": {
         "value": 5.11,
         "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": -2,
         "system": "http://unitsofmeasure.org"
       }
     }

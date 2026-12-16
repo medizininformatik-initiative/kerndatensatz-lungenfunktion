@@ -67,10 +67,11 @@ Description: "Dieses Beobachtung beschreibt eine Flussmessung."
 * hasMember only Reference(Observation)
 * derivedFrom MS
 * component MS
-* component ^slicing.discriminator.type = #pattern
-* component ^slicing.discriminator.path = "code"
+* component ^slicing.discriminator[0].type = #value
+* component ^slicing.discriminator[0].path = "value.ofType(Quantity).system"
+* component ^slicing.discriminator[1].type = #value
+* component ^slicing.discriminator[1].path = "value.ofType(Quantity).code"
 * component ^slicing.rules = #open
-* component ^patternCodeableConcept = #component:<slice>.code.coding
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and

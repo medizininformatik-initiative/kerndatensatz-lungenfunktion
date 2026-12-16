@@ -16,29 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "310520004",
-            "system": "http://snomed.info/sct",
-            "display": "Expected forced expired volume in 1 second (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 2.71,
-        "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -84,5 +61,23 @@
         "display": "Sitting upright (finding)"
       }
     ]
-  }
+  },
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "310520004",
+            "system": "http://snomed.info/sct",
+            "display": "Expected forced expired volume in 1 second (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 2.71,
+        "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ]
 }

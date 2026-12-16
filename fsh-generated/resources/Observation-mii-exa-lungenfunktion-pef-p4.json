@@ -16,29 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "313192007",
-            "system": "http://snomed.info/sct",
-            "display": "Expected peak expiratory flow rate (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 7.45,
-        "code": "L/s",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -84,5 +61,23 @@
         "display": "Sitting upright (finding)"
       }
     ]
-  }
+  },
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "313192007",
+            "system": "http://snomed.info/sct",
+            "display": "Expected peak expiratory flow rate (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 7.45,
+        "code": "L/s",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ]
 }

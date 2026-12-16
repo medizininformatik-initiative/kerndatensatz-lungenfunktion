@@ -16,49 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "43252-6",
-            "system": "http://loinc.org",
-            "display": "Residual volume/Total capacity Predicted"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 32.68,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 3.3,
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -117,6 +74,39 @@
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-tlc"
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "43252-6",
+            "system": "http://loinc.org",
+            "display": "Residual volume/Total capacity Predicted"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 32.68,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 3.3,
+        "system": "http://unitsofmeasure.org"
+      }
     }
   ]
 }

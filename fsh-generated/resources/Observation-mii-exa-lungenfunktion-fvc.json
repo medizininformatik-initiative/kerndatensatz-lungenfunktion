@@ -16,70 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "310521000",
-            "system": "http://snomed.info/sct",
-            "display": "Expected forced vital capacity (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 4.79,
-        "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "445210000",
-            "system": "http://snomed.info/sct",
-            "display": "Percentage of predicted forced vital capacity (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 55,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": -3.4,
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -128,6 +64,55 @@
       "low": {
         "value": 3.76,
         "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "310521000",
+            "system": "http://snomed.info/sct",
+            "display": "Expected forced vital capacity (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 4.79,
+        "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "445210000",
+            "system": "http://snomed.info/sct",
+            "display": "Percentage of predicted forced vital capacity (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 55,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": -3.4,
         "system": "http://unitsofmeasure.org"
       }
     }

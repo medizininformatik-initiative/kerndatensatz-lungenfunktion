@@ -16,29 +16,6 @@
       ]
     }
   ],
-  "component": [
-    {
-      "coding": [
-        {
-          "code": "component:<slice>.code.coding"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "91981-1",
-            "system": "http://loinc.org",
-            "display": "Airway resistance measured/predicted by Plethysmograph body box"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 92,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -81,5 +58,23 @@
         "display": "Sitting upright (finding)"
       }
     ]
-  }
+  },
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "91981-1",
+            "system": "http://loinc.org",
+            "display": "Airway resistance measured/predicted by Plethysmograph body box"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 92,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ]
 }

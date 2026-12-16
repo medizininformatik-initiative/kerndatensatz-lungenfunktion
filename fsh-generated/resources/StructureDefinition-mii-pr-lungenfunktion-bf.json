@@ -1310,8 +1310,12 @@
         "slicing": {
           "discriminator": [
             {
-              "type": "pattern",
-              "path": "code"
+              "type": "value",
+              "path": "value.ofType(Quantity).system"
+            },
+            {
+              "type": "value",
+              "path": "value.ofType(Quantity).code"
             }
           ],
           "rules": "open"
@@ -1375,13 +1379,6 @@
                   "valueString": "detailed components of this observation"
                 }
               ]
-            }
-          ]
-        },
-        "patternCodeableConcept": {
-          "coding": [
-            {
-              "code": "component:<slice>.code.coding"
             }
           ]
         },
