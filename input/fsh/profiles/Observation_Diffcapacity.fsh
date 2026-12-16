@@ -68,7 +68,7 @@ Description: "Dieses Beobachtung beschreibt eine Messung der Diffusionskapazitä
 * derivedFrom MS
 * component MS
 * component ^slicing.discriminator.type = #pattern
-* component ^slicing.discriminator.path = "value.ofType(Quantity)"
+* component ^slicing.discriminator.path = "value[x]"
 * component ^slicing.rules = #open
 * component contains
     predicted 0..1 MS and
