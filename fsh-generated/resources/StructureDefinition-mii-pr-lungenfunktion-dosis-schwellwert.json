@@ -155,49 +155,16 @@
         "path": "Observation.code",
         "short": "Code",
         "definition": "Ein Code für die zu befundende Beobachtung",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding",
-        "path": "Observation.code.coding",
-        "slicing": {
-          "discriminator": [
+        "patternCodeableConcept": {
+          "coding": [
             {
-              "type": "pattern",
-              "path": "$this"
+              "code": "1376040001",
+              "system": "http://snomed.info/sct",
+              "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
             }
-          ],
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Observation.code.coding.system",
-        "path": "Observation.code.coding.system",
-        "min": 1,
+          ]
+        },
         "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding.code",
-        "path": "Observation.code.coding.code",
-        "min": 1,
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding.display",
-        "path": "Observation.code.coding.display",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding:sct",
-        "path": "Observation.code.coding",
-        "sliceName": "sct",
-        "min": 0,
-        "max": "1",
-        "patternCoding": {
-          "code": "1376040001",
-          "system": "http://snomed.info/sct",
-          "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-        }
       },
       {
         "id": "Observation.subject",

@@ -155,49 +155,16 @@
         "path": "Observation.code",
         "short": "Code",
         "definition": "Ein Code für die zu befundende Beobachtung",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding",
-        "path": "Observation.code.coding",
-        "slicing": {
-          "discriminator": [
+        "patternCodeableConcept": {
+          "coding": [
             {
-              "type": "pattern",
-              "path": "$this"
+              "code": "65866-6",
+              "system": "http://loinc.org",
+              "display": "Methacholine [Mass] of Dose"
             }
-          ],
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Observation.code.coding.system",
-        "path": "Observation.code.coding.system",
-        "min": 1,
+          ]
+        },
         "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding.code",
-        "path": "Observation.code.coding.code",
-        "min": 1,
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding.display",
-        "path": "Observation.code.coding.display",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.code.coding:loinc",
-        "path": "Observation.code.coding",
-        "sliceName": "loinc",
-        "min": 0,
-        "max": "1",
-        "patternCoding": {
-          "code": "65866-6",
-          "system": "http://loinc.org",
-          "display": "Methacholine [Mass] of Dose"
-        }
       },
       {
         "id": "Observation.subject",

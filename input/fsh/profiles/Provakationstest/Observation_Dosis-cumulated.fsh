@@ -33,15 +33,7 @@ Description: "Dieses Profil beschreibt die Messung der kumulierten Dosis."
 * code MS
 * code ^short = "Code"
 * code ^definition = "Ein Code für die zu befundende Beobachtung"
-* code.coding ^slicing.discriminator.type = #pattern
-* code.coding ^slicing.discriminator.path = "$this"
-* code.coding ^slicing.rules = #open
-* code.coding contains
-    loinc 0..1
-* code.coding[loinc] = $loinc#65866-6 "Methacholine [Mass] of Dose"
-* code.coding.system 1.. MS
-* code.coding.code 1.. MS
-* code.coding.display MS
+* code = $loinc#65866-6 "Methacholine [Mass] of Dose"
 * subject 1..1 MS
 * subject only Reference(Patient)
 * subject ^short = "Person"

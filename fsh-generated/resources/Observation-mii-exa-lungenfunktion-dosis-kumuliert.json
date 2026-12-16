@@ -6,6 +6,15 @@
       "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
     ]
   },
+  "code": {
+    "coding": [
+      {
+        "code": "65866-6",
+        "system": "http://loinc.org",
+        "display": "Methacholine [Mass] of Dose"
+      }
+    ]
+  },
   "category": [
     {
       "coding": [
@@ -31,15 +40,6 @@
     }
   ],
   "status": "final",
-  "code": {
-    "coding": [
-      {
-        "code": "65866-6",
-        "system": "http://loinc.org",
-        "display": "Methacholine [Mass] of Dose"
-      }
-    ]
-  },
   "subject": {
     "reference": "Patient/mii-exa-lungenfunktion-patient"
   },
