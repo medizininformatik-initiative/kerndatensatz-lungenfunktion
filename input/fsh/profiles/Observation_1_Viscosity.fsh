@@ -41,8 +41,8 @@ Description: "Dieses Beobachtung beschreibt eine spezifische totale Atemwegsleit
 * code.coding contains
     sct 0..1 and
     loinc 0..1
-* code.coding[loinc] from MII_VS_Lufu_LNC_Observable (preferred)
-* code.coding[sct] from MII_VS_Lufu_SCT_Observable (preferred)
+* code.coding[loinc] from MII_VS_Lufu_LNC_Observable (required)
+* code.coding[sct] from MII_VS_Lufu_SCT_Observable (required)
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS
