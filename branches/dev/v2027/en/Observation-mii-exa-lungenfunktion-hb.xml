@@ -16,7 +16,7 @@
         <code value="OBI"/>
       </coding>
     </type>
-    <system value="https://example.org/fhir/sid/test-lab-results"/>
+    <system value="https://test.org/fhir/sid/test-lab-results"/>
     <value value="59826-8_1234567890"/>
     <assigner>
       <identifier>

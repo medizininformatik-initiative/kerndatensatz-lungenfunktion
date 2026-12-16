@@ -1,9 +1,9 @@
 MII_IG_Lungenfunktion : Validation Results
 =========================================
 
-err = 12, warn = 583, info = 8114, broken links = 14
-IG Publisher Version: 3.0.7 Out of date - current version is 3.0.11
-Generated Wed Dec 16 14:16:48 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
+err = 12, warn = 584, info = 8114, broken links = 14
+IG Publisher Version: 3.0.7 Out of date - current version is null
+Generated Wed Dec 16 15:57:51 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
  Build Errors : 20 / 67 / 0
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement : 0 / 7 / 95
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund : 0 / 0 / 4
@@ -36,7 +36,7 @@ Generated Wed Dec 16 14:16:48 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-frc-p4 : 0 / 2 / 3
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-frc-p5 : 0 / 2 / 3
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fvc : 0 / 2 / 6
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-hb : 0 / 7 / 5
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-hb : 0 / 8 / 5
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-ic : 0 / 2 / 5
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-kco : 0 / 5 / 6
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-kcoc : 0 / 6 / 6
@@ -668,6 +668,7 @@ WARNING: Observation/mii-exa-lungenfunktion-fvc: Observation: Best Practice Reco
 
 
 == fsh-generated/resources/Observation-mii-exa-lungenfunktion-hb.json ==
+WARNING: Observation/mii-exa-lungenfunktion-hb: Observation.identifier[0].system: No definition could be found for URL value 'https://test.org/fhir/sid/test-lab-results'
 INFORMATION: Observation/mii-exa-lungenfunktion-hb: Observation.code.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips|2.0.1
 INFORMATION: Observation/mii-exa-lungenfunktion-hb: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Observation/mii-exa-lungenfunktion-hb: Observation.value.ofType(Quantity).code: Unknown Code 'g{Hemoglobin}/dL' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
