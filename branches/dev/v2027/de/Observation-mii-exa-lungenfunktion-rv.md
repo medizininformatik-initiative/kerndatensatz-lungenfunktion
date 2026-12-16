@@ -35,11 +35,11 @@ Profil: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.
 | - | **Low** |
 | * | 1.43 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: 2.2
+
 > **component****code**: Residual volume Predicted**value**: 2.11 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Residual volume/Predicted by Plethysmograph body box**value**: 143 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: 2.2
 
 
 
@@ -101,6 +101,19 @@ Profil: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 2.2,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "20145-9",
         "display" : "Residual volume Predicted"
@@ -124,19 +137,6 @@ Profil: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.
       "value" : 143,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 2.2,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

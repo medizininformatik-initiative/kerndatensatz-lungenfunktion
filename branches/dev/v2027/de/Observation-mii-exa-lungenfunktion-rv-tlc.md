@@ -40,9 +40,9 @@ Profil: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Struc
 * [Observation Residual volume](Observation-mii-exa-lungenfunktion-rv.md)
 * [Observation Total lung capacity (observable entity)](Observation-mii-exa-lungenfunktion-tlc.md)
 
-> **component****code**: Residual volume/Total capacity Predicted**value**: 32.68 % (Details: UCUM code% = '%')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 3.3
+
+> **component****code**: Residual volume/Total capacity Predicted**value**: 32.68 % (Details: UCUM code% = '%')
 
 
 
@@ -110,6 +110,19 @@ Profil: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Struc
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 3.3,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "43252-6",
         "display" : "Residual volume/Total capacity Predicted"
@@ -119,19 +132,6 @@ Profil: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Struc
       "value" : 32.68,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 3.3,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

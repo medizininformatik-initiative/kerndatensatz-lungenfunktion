@@ -35,11 +35,11 @@ Profil: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pe
 | - | **Low** |
 | * | 6.79 L/s (Details: UCUM codeL/s = 'L/s') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.1
+
 > **component****code**: Expected peak expiratory flow rate (observable entity)**value**: 8.77 L/s (Details: UCUM codeL/s = 'L/s')
 
 > **component****code**: Percentage of best ever peak expiratory flow rate (observable entity)**value**: 44 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.1
 
 
 
@@ -102,6 +102,19 @@ Profil: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pe
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -4.1,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "313192007",
         "display" : "Expected peak expiratory flow rate (observable entity)"
       }]
@@ -124,19 +137,6 @@ Profil: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-pe
       "value" : 44,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -4.1,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

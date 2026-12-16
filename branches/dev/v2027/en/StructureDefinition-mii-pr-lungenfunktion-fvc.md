@@ -264,21 +264,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "predicted"
     },
     {
-      "id" : "Observation.component:predicted.code.coding:sct",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "sct",
+      "id" : "Observation.component:predicted.code",
+      "path" : "Observation.component.code",
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fvc"
-      }
-    },
-    {
-      "id" : "Observation.component:predicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fvc"
       }
     },
     {
@@ -287,21 +277,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "percentPredicted"
     },
     {
-      "id" : "Observation.component:percentPredicted.code.coding:sct",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "sct",
+      "id" : "Observation.component:percentPredicted.code",
+      "path" : "Observation.component.code",
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fvc"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fvc"
       }
     }]
   }

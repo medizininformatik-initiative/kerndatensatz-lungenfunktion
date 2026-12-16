@@ -1406,84 +1406,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "mustSupport" : true
     },
     {
-      "id" : "Observation.component:predicted.code.coding",
-      "path" : "Observation.component.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:predicted.code.coding:sct",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "sct",
-      "min" : 0,
-      "max" : "1",
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable"
-      }
-    },
-    {
-      "id" : "Observation.component:predicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "min" : 0,
-      "max" : "1",
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-observable"
-      }
-    },
-    {
       "id" : "Observation.component:predicted.value[x]",
       "path" : "Observation.component.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity",
-      "path" : "Observation.component.value[x]",
-      "sliceName" : "valueQuantity",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "Quantity"
       }]
     },
     {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.value",
-      "path" : "Observation.component.value[x].value",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.unit",
+      "id" : "Observation.component:predicted.value[x].unit",
       "path" : "Observation.component.value[x].unit",
-      "patternString" : "kPa/(L/s)",
-      "mustSupport" : true
+      "patternString" : "kPa/(L/s)"
     },
     {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.system",
+      "id" : "Observation.component:predicted.value[x].system",
       "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org",
-      "mustSupport" : true
+      "patternUri" : "http://unitsofmeasure.org"
     },
     {
-      "id" : "Observation.component:predicted.value[x]:valueQuantity.code",
+      "id" : "Observation.component:predicted.value[x].code",
       "path" : "Observation.component.value[x].code",
-      "patternCode" : "kPa/(L/s)",
-      "mustSupport" : true
+      "patternCode" : "kPa/(L/s)"
     },
     {
       "id" : "Observation.component:percentPredicted",
@@ -1544,84 +1486,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "mustSupport" : true
     },
     {
-      "id" : "Observation.component:percentPredicted.code.coding",
-      "path" : "Observation.component.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted.code.coding:sct",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "sct",
-      "min" : 0,
-      "max" : "1",
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted.code.coding:loinc",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "loinc",
-      "min" : 0,
-      "max" : "1",
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-observable"
-      }
-    },
-    {
       "id" : "Observation.component:percentPredicted.value[x]",
       "path" : "Observation.component.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity",
-      "path" : "Observation.component.value[x]",
-      "sliceName" : "valueQuantity",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "Quantity"
       }]
     },
     {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.value",
-      "path" : "Observation.component.value[x].value",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.unit",
+      "id" : "Observation.component:percentPredicted.value[x].unit",
       "path" : "Observation.component.value[x].unit",
-      "patternString" : "%",
-      "mustSupport" : true
+      "patternString" : "%"
     },
     {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.system",
+      "id" : "Observation.component:percentPredicted.value[x].system",
       "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org",
-      "mustSupport" : true
+      "patternUri" : "http://unitsofmeasure.org"
     },
     {
-      "id" : "Observation.component:percentPredicted.value[x]:valueQuantity.code",
+      "id" : "Observation.component:percentPredicted.value[x].code",
       "path" : "Observation.component.value[x].code",
-      "patternCode" : "%",
-      "mustSupport" : true
+      "patternCode" : "%"
     },
     {
       "id" : "Observation.component:z-score",
@@ -1682,32 +1566,32 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "mustSupport" : true
     },
     {
-      "id" : "Observation.component:z-score.code.coding",
-      "path" : "Observation.component.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "$this"
-        }],
-        "rules" : "open"
+      "id" : "Observation.component:z-score.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "1078210003",
+          "display" : "Z-score calculation technique (qualifier value)"
+        }]
       }
     },
     {
-      "id" : "Observation.component:z-score.code.coding:sct",
-      "path" : "Observation.component.code.coding",
-      "sliceName" : "sct",
-      "min" : 0,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      },
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-observable"
-      }
+      "id" : "Observation.component:z-score.value[x]",
+      "path" : "Observation.component.value[x]",
+      "type" : [{
+        "code" : "Quantity"
+      }]
+    },
+    {
+      "id" : "Observation.component:z-score.value[x].system",
+      "path" : "Observation.component.value[x].system",
+      "patternUri" : "http://unitsofmeasure.org"
+    },
+    {
+      "id" : "Observation.component:z-score.value[x].code",
+      "path" : "Observation.component.value[x].code",
+      "patternCode" : "1"
     }]
   }
 }

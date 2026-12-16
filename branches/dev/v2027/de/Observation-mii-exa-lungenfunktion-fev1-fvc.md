@@ -40,9 +40,9 @@ Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktio
 * [Observation Forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-fev1.md)
 * [Observation Forced vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-fvc.md)
 
-> **component****code**: Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)**value**: 105 % (Details: UCUM code% = '%')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 0.7
+
+> **component****code**: Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)**value**: 105 % (Details: UCUM code% = '%')
 
 
 
@@ -111,6 +111,19 @@ Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktio
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.7,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "310360002",
         "display" : "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
       }]
@@ -119,19 +132,6 @@ Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktio
       "value" : 105,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.7,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

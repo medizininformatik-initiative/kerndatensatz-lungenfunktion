@@ -35,11 +35,11 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
 | - | **Low** |
 | * | 3.76 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.4
+
 > **component****code**: Expected forced vital capacity (observable entity)**value**: 4.79 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Percentage of predicted forced vital capacity (observable entity)**value**: 55 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.4
 
 
 
@@ -102,6 +102,19 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -3.4,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "310521000",
         "display" : "Expected forced vital capacity (observable entity)"
       }]
@@ -124,19 +137,6 @@ Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fv
       "value" : 55,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -3.4,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

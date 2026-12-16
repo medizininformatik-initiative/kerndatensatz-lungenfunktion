@@ -35,11 +35,11 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
 | - | **Low** |
 | * | 5.67 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -2.6
+
 > **component****code**: Total lung capacity Predicted**value**: 6.82 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Total lung capacity measured/predicted by Plethysmograph body box**value**: 73 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -2.6
 
 
 
@@ -101,6 +101,19 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -2.6,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "19861-4",
         "display" : "Total lung capacity Predicted"
@@ -124,19 +137,6 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
       "value" : 73,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -2.6,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

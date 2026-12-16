@@ -35,9 +35,9 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
 | - | **Low** |
 | * | 2.43 L (Details: UCUM codeL = 'L') |
 
-> **component****code**: Functional residual capacity Predicted**value**: 3.42 L (Details: UCUM codeL = 'L')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 0.1
+
+> **component****code**: Functional residual capacity Predicted**value**: 3.42 L (Details: UCUM codeL = 'L')
 
 
 
@@ -99,6 +99,19 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.1,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "19847-3",
         "display" : "Functional residual capacity Predicted"
@@ -108,19 +121,6 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
       "value" : 3.42,
       "system" : "http://unitsofmeasure.org",
       "code" : "L"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.1,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

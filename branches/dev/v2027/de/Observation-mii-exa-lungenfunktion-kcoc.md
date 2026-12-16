@@ -40,11 +40,11 @@ Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-k
 * [Observation Diffusion capacity.carbon monoxide](Observation-mii-exa-lungenfunktion-dlcoc.md)
 * [Observation Alveolar volume (observable entity)](Observation-mii-exa-lungenfunktion-va.md)
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
+
 > **component****code**: Diffusion capacity/Alveolar volume Predicted**value**: 1.52 mmol/(min.kPa.L) (Details: UCUM codemmol/(min.kPa.L) = 'mmol/(min.kPa.L)')
 
 > **component****code**: (Diffusion capacity/Alveolar volume)/predicted**value**: 112 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
 
 
 
@@ -112,6 +112,19 @@ Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-k
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.8,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "19915-8",
         "display" : "Diffusion capacity/Alveolar volume Predicted"
@@ -135,19 +148,6 @@ Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-k
       "value" : 112,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.8,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

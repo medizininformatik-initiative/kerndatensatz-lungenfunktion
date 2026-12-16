@@ -35,11 +35,11 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
 | - | **Low** |
 | * | 2.98 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.1
+
 > **component****code**: Expected forced expired volume in 1 second (observable entity)**value**: 3.8 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Percent predicted forced expired volume in one second (observable entity)**value**: 59 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.1
 
 
 
@@ -102,6 +102,19 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -3.1,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "310520004",
         "display" : "Expected forced expired volume in 1 second (observable entity)"
       }]
@@ -124,19 +137,6 @@ Profil: [MII PR Lungenfunktion FEV](StructureDefinition-mii-pr-lungenfunktion-fe
       "value" : 59,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -3.1,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

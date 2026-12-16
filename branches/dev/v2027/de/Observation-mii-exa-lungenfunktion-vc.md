@@ -35,11 +35,11 @@ Profil: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.
 | - | **Low** |
 | * | 3.7 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.7
+
 > **component****code**: Vital capacity [Volume] Respiratory system Predicted**value**: 4.62 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Percentage of predicted vital capacity (observable entity)**value**: 43 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.7
 
 
 
@@ -101,6 +101,19 @@ Profil: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -4.7,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "19865-5",
         "display" : "Vital capacity [Volume] Respiratory system Predicted"
@@ -124,19 +137,6 @@ Profil: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.
       "value" : 43,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -4.7,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }
