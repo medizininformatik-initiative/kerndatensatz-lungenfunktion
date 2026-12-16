@@ -512,7 +512,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "slicing" : {
         "discriminator" : [{
           "type" : "pattern",
-          "path" : "code"
+          "path" : "system"
         }],
         "rules" : "open"
       }
@@ -596,6 +596,24 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       }
     },
     {
+      "id" : "Observation.code.coding:sct.system",
+      "path" : "Observation.code.coding.system",
+      "min" : 1,
+      "patternUri" : "http://snomed.info/sct",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding:sct.code",
+      "path" : "Observation.code.coding.code",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding:sct.display",
+      "path" : "Observation.code.coding.display",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.code.coding:loinc",
       "path" : "Observation.code.coding",
       "sliceName" : "loinc",
@@ -655,6 +673,24 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-observable"
       }
+    },
+    {
+      "id" : "Observation.code.coding:loinc.system",
+      "path" : "Observation.code.coding.system",
+      "min" : 1,
+      "patternUri" : "http://loinc.org",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding:loinc.code",
+      "path" : "Observation.code.coding.code",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding:loinc.display",
+      "path" : "Observation.code.coding.display",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.subject",
