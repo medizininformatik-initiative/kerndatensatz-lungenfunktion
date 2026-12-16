@@ -18,6 +18,6 @@ Description: "Dieses Profil beschreibt die Messung der totalen Lungenkapazität.
 * code.coding[loinc] from MII_VS_Lufu_LNC_TLC (required)
 * code.coding[sct] = $sct-no-ver#57566009 "Total lung capacity (observable entity)"
 //* component[predicted].code.coding[sct] = $sct-no-ver#TODO
-* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_TLC (required)
+* component[predicted].code from MII_VS_Lufu_LNC_TLC (required)
 //* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
-* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_TLC (required)
+* component[percentPredicted].code from MII_VS_Lufu_LNC_TLC (required)

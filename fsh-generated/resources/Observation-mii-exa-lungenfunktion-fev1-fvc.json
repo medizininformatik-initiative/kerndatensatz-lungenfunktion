@@ -16,6 +16,39 @@
       ]
     }
   ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 0.7,
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "310360002",
+            "system": "http://snomed.info/sct",
+            "display": "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 105,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -74,39 +107,6 @@
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-fvc"
-    }
-  ],
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "310360002",
-            "system": "http://snomed.info/sct",
-            "display": "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 105,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 0.7,
-        "system": "http://unitsofmeasure.org"
-      }
     }
   ]
 }

@@ -20,4 +20,4 @@ Description: "Dieses Profil beschreibt die Messung des effektiven, spezifischen 
 //* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 //* component[predicted].code.coding[loinc] = $loinc#TODO
 //* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
-* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_sR_eff (required)
+* component[percentPredicted].code from MII_VS_Lufu_LNC_sR_eff (required)

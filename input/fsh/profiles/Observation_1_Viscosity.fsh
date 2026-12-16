@@ -75,41 +75,16 @@ Description: "Dieses Beobachtung beschreibt eine spezifische totale Atemwegsleit
     predicted 0..1 MS and
     percentPredicted 0..1 MS and
     z-score 0..1 MS
-* component[predicted].code.coding ^slicing.discriminator.type = #value
-* component[predicted].code.coding ^slicing.discriminator.path = "$this"
-* component[predicted].code.coding ^slicing.rules = #open
-* component[predicted].code.coding contains
-    sct 0..1 MS and
-    loinc 0..1 MS
-* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_Observable (preferred)
-* component[predicted].code.coding[sct] from MII_VS_Lufu_SCT_Observable (preferred)
-* component[predicted].valueQuantity.value MS
-* component[predicted].valueQuantity.unit MS
-* component[predicted].valueQuantity.system MS
-* component[predicted].valueQuantity.code MS
+* component[predicted].value[x] only Quantity
 * component[predicted].valueQuantity.unit = "/(kPa.s)"
 * component[predicted].valueQuantity.system = $ucum
 * component[predicted].valueQuantity.code = $ucum#/(kPa.s)
-* component[percentPredicted].code.coding ^slicing.discriminator.type = #value
-* component[percentPredicted].code.coding ^slicing.discriminator.path = "$this"
-* component[percentPredicted].code.coding ^slicing.rules = #open
-* component[percentPredicted].code.coding contains
-    sct 0..1 MS and
-    loinc 0..1 MS
-* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_Observable (preferred)
-* component[percentPredicted].code.coding[sct] from MII_VS_Lufu_SCT_Observable (preferred)
-* component[percentPredicted].valueQuantity.value MS
-* component[percentPredicted].valueQuantity.unit MS
-* component[percentPredicted].valueQuantity.system MS
-* component[percentPredicted].valueQuantity.code MS
+* component[percentPredicted].value[x] only Quantity
 * component[percentPredicted].valueQuantity.unit = "%"
 * component[percentPredicted].valueQuantity.system = $ucum
 * component[percentPredicted].valueQuantity.code = $ucum#%
-* component[z-score].code.coding ^slicing.discriminator.type = #value
-* component[z-score].code.coding ^slicing.discriminator.path = "$this"
-* component[z-score].code.coding ^slicing.rules = #open
-* component[z-score].code.coding contains
-    sct 0..1 MS
-* component[z-score].code.coding[sct] from MII_VS_Lufu_SCT_Observable (preferred)
-* component[z-score].code.coding[sct] = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
+* component[z-score].code = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
+* component[z-score].value[x] only Quantity
+* component[z-score].valueQuantity.system = $ucum
+* component[z-score].valueQuantity.code = #1
 * insert AddObservationTranslation

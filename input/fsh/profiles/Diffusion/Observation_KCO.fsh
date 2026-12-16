@@ -20,6 +20,6 @@ Description: "Dieses Profil beschreibt die Messung der Transferkapzität von Koh
 * method from MII_VS_Lufu_SCT_Technique (required)
 * derivedFrom only Reference(MII_PR_Lungenfunktion_DLCO or MII_PR_Lungenfunktion_VA)
 //* component[predicted].code.coding[sct] = $sct-no-ver#TODO
-* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_KCO (required)
+* component[predicted].code from MII_VS_Lufu_LNC_KCO (required)
 //* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO
-* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_KCO (required)
+* component[percentPredicted].code from MII_VS_Lufu_LNC_KCO (required)

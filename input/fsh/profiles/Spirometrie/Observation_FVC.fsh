@@ -17,7 +17,7 @@ Description: "Dieses Profil beschreibt die Messung der forcierten Vitalkapazitä
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_FVC (required)
 * code.coding[sct] from MII_VS_Lufu_SCT_FVC (required)
-* component[predicted].code.coding[sct] from MII_VS_Lufu_SCT_FVC (required)
-* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_FVC (required)
-* component[percentPredicted].code.coding[sct] from MII_VS_Lufu_SCT_FVC (required)
-* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_FVC (required)
+* component[predicted].code from MII_VS_Lufu_SCT_FVC (required)
+//* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_FVC (required)
+* component[percentPredicted].code from MII_VS_Lufu_SCT_FVC (required)
+//* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_FVC (required)

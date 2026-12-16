@@ -16,6 +16,39 @@
       ]
     }
   ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 0.1,
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "19847-3",
+            "system": "http://loinc.org",
+            "display": "Functional residual capacity Predicted"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 3.42,
+        "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    }
+  ],
   "partOf": [
     {
       "reference": "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -64,39 +97,6 @@
       "low": {
         "value": 2.43,
         "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "19847-3",
-            "system": "http://loinc.org",
-            "display": "Functional residual capacity Predicted"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 3.42,
-        "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 0.1,
         "system": "http://unitsofmeasure.org"
       }
     }
