@@ -25,9 +25,9 @@
   "code": {
     "coding": [
       {
-        "code": "75946-4",
+        "code": "98084-7",
         "system": "http://loinc.org",
-        "display": "Airway resistance"
+        "display": "Specific effective resistance.airway mean Calculated"
       }
     ]
   },
@@ -64,9 +64,9 @@
       "code": {
         "coding": [
           {
-            "code": "91981-1",
+            "code": "98087-0",
             "system": "http://loinc.org",
-            "display": "Airway resistance measured/predicted by Plethysmograph body box"
+            "display": "Specific effective resistance.airway/Predicted mean"
           }
         ]
       },

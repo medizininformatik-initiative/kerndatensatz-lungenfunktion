@@ -6,7 +6,7 @@ Title: "MII Example Lungenfunktion Provokation sR tot P5"
 * partOf[+] = Reference(MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3)
 * status = #final
 * category.coding = $observation-category#procedure
-* code = $loinc#75946-4 "Airway resistance"
+* code = $loinc#91980-3 "Specific airway resistance by Plethysmograph body box"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * issued = "2024-07-19T13:03:20+02:00"
 * valueQuantity = 2.40 'kPa.s'

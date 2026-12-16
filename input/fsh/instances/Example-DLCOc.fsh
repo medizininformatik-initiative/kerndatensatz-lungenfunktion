@@ -5,7 +5,7 @@ Title: "MII Example Lungenfunktion DLCOc"
 * partOf = Reference(Procedure/mii-exa-lungenfunktion-diffusion-messung)
 * status = #final
 * category.coding = $observation-category#procedure
-* code = $loinc#19911-7 "Diffusion capacity.carbon monoxide"
+* code = $loinc#19913-3 "Diffusion capacity.carbon monoxide adjusted for hemoglobin"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * issued = "2024-07-19T13:03:20+02:00"
 * valueQuantity = 8.27 'mmol/(min.kPa)'

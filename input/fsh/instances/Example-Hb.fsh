@@ -9,7 +9,7 @@ Title: "MII Example Lungenfunktion Hb"
 * identifier[analyseBefundCode].value = "59826-8_1234567890"
 * identifier[analyseBefundCode].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
 * identifier[analyseBefundCode].assigner.identifier.value = "DIZ-ID"
-* category[observation-category].coding = $observation-category#procedure
+* category[observation-category].coding = $observation-category#laboratory "laboratory"
 * code = $loinc#718-7 "Hemoglobin [Mass/volume] in Blood"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * effectiveDateTime = "2018-11-20T08:00:00+01:00"
