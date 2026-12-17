@@ -332,6 +332,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fev-fvc"
       }
+    },
+    {
+      "id" : "Observation.component:percentPredicted",
+      "path" : "Observation.component",
+      "sliceName" : "percentPredicted"
+    },
+    {
+      "id" : "Observation.component:percentPredicted.code",
+      "path" : "Observation.component.code",
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fev-fvc"
+      }
     }]
   }
 }
