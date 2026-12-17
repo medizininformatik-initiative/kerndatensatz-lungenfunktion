@@ -47,6 +47,22 @@
         "code": "%",
         "system": "http://unitsofmeasure.org"
       }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "313222007",
+            "system": "http://snomed.info/sct",
+            "display": "Forced expiratory volume in one second/Forced vital capacity percent (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 79.9,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
     }
   ],
   "partOf": [

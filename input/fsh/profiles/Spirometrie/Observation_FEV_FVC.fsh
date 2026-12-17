@@ -22,5 +22,5 @@ Description: "Dieses Profil beschreibt die Messung des Tiffeneau-Index."
 * component ^slicing.discriminator[0].path = "code"
 * component[predicted].code from MII_VS_Lufu_SCT_FEV_FVC (required)
 //* component[predicted].code.coding[loinc] from MII_VS_Lufu_LNC_FEV_FVC (required)
-//* component[percentPredicted].code from MII_VS_Lufu_LNC_FEV_FVC (required)
+* component[percentPredicted].code from MII_VS_Lufu_SCT_FEV_FVC (required)
 //* component[percentPredicted].code.coding[loinc] from MII_VS_Lufu_LNC_FEV_FVC (required)

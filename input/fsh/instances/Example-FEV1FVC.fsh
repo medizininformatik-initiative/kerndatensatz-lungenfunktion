@@ -15,6 +15,8 @@ Title: "MII Example Lungenfunktion FEV1/FVC"
 * derivedFrom[0] = Reference(Observation/mii-exa-lungenfunktion-fev1)
 * derivedFrom[+] = Reference(Observation/mii-exa-lungenfunktion-fvc)
 * component[predicted].code = $sct-no-ver#310360002 "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
+* component[percentPredicted].code = $sct-no-ver#313222007 "Forced expiratory volume in one second/Forced vital capacity percent (observable entity)"
 * component[z-score].code = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
 * component[predicted].valueQuantity = 105 '%'
+* component[percentPredicted].valueQuantity = 79.9 '%'
 * component[z-score].valueQuantity = 0.70 ''
