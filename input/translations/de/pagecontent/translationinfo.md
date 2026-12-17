@@ -1,7 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Quellseite input/pagecontent/translationinfo.md
-     (Englisch ist die Standardsprache der IG). Mechanik: siehe
-     docs/recipes/add-translation.md. -->
 ### Übersetzungsinformationen
 
 Dieser Leitfaden ist **englischsprachig** (Standardsprache); **Deutsch** ist die
@@ -24,8 +20,3 @@ Der **Inhalt der FHIR-Artefakte** — Profil- und ValueSet-Beschreibungen,
 Kurztexte und Kommentare der Elemente — ist deutsch, wie im Quellmodul
 verfasst; Artefakt-Identifikatoren (`name`, `id`, kanonische URLs) sind und
 bleiben gemäß den MII-Namenskonventionen englisch-neutral.
-
-<!-- TODO:REVIEW (Gate C) Die englischen Seiten dieses Leitfadens sind
-     Übersetzungen, die bei der Migration des deutschen Quell-Leitfadens
-     entstanden sind. Sie wurden von den Modulautor:innen noch nicht
-     geprüft. -->

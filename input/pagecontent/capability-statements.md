@@ -1,15 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  CAPABILITY STATEMENTS — English is the IG's default language; the CONTENT is
-  a translation of input/translations/de/pagecontent/capability-statements.md,
-  which carries the migrated original text (guide tree
-  mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  TechnischeImplementierung/CapabilityStatement.page.md). The Simplifier
-  directive rendering the CapabilityStatement is replaced by the fragment the
-  IG Publisher generates (FQL crosswalk, spec 9b).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 To enable decentralized data analysis via the German Health Research Data Portal
 of the Medical Informatics Initiative, the
 [capabilities interaction](https://www.hl7.org/fhir/R4/http.html#capabilities)

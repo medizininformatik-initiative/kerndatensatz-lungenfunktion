@@ -1,17 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Default-language (English) page. Ported from kerndatensatz-basis
-     input/pagecontent/downloads.md (branch main).
-     German mirror: input/translations/de/pagecontent/downloads.md — both files
-     must say the same thing.
-
-     The `../<file>` links below point at the artifacts the IG Publisher writes
-     NEXT TO the rendered pages. The publisher does NOT add them to a narrative
-     page by itself — this page IS the download list, so keep it in step with
-     what the build actually produces (e.g. `excludexml: true` in
-     sushi-config.yaml would remove examples.xml.zip). The links resolve only in
-     the published output, not in a local preview of this Markdown file. -->
-
-
 This page links the downloadable artifacts of the **Lungenfunktion (Pulmonary Function)** module.
 
 #### Package file

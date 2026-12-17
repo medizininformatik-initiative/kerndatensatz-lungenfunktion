@@ -1,15 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung von input/pagecontent/security-and-privacy.md.
-     Aufgebaut in den abgestimmten DREI Stufen: (1) das übergreifende
-     übergreifende Datenschutzkonzept, (2) DIMP im Datenportal, (3) die
-     modul-spezifischen Aspekte. Stufen 1 und 2 sind statischer übergreifender
-     Inhalt — behalten; Stufe 3 füllt das Modul aus.
-     M11-ENTSCHEIDUNG (Migration 2026-08-28): Abschnitt 3 wird GEFÜLLT, nicht
-     mit dem Standardtext belegt — die Ethnie-Extension des Moduls ist ein
-     modulspezifischer Aspekt. Beispiel-Box und TODO-Box wurden entfernt.
-     Beide Sprachfassungen müssen dasselbe aussagen. -->
-
-
 Dieser Abschnitt richtet sich an Sicherheits- und Datenschutz-Fachleute.
 Allgemeine Anforderungen stehen in der FHIR-Kernspezifikation —
 [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) und die
@@ -48,16 +36,6 @@ nicht dieser Leitfaden.
 Dies ist der eigene Beitrag des Moduls: die Sicherheits- und
 Datenschutzeigenschaften, die sich aus der *Art der von diesem Modul geführten
 Daten* ergeben.
-
-
-<!-- DERIVED:suggestion source=none gate=B -->
-> **Während der Migration geschrieben - vor dem Release prüfen.** Der
-> Quell-Leitfaden führt keinen Abschnitt zu Sicherheit und Datenschutz. Der
-> nachfolgende Aspekt wurde aus dem Modulinhalt abgeleitet (die in der
-> [Anleitung für Implementierende](implementer-guidance.html) beschriebene
-> Ethnie-Extension der Patient-Ressource) und ist ein Vorschlag, kein
-> migrierter Text.
-{: .ig-highlight .ig-highlight-blue}
 
 Über den oben verlinkten übergreifenden Rahmen hinaus — das übergreifende
 Datenschutzkonzept, den ihm zugrunde liegenden Broad Consent und DIMP — werfen

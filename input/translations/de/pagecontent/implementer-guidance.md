@@ -1,19 +1,9 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  ANLEITUNG FÜR IMPLEMENTIERENDE — deutsche Übersetzung der Quellseite
-  input/pagecontent/implementer-guidance.md. Inhalt migriert aus dem Guide-Baum
-  mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe):
-  KontextimGesamtprojektBezgezuanderenModulen.page.md (Modulbezüge),
-  Referenzen.page.md (Referenzen) und BeschreibungModul.page.md (Tabelle der
-  nachgenutzten Inhalte). Migriert 2026-08-28.
--->
-
 Diese Seite richtet sich an Datenintegrationszentren und Implementierende. Sie
 beschreibt, wie das Modul Lungenfunktion im Gesamtkerndatensatz verortet ist,
 welche Inhalte es bewusst aus anderen Modulen nachnutzt und auf welchen
 Standards es beruht.
 
-### Kontext im Gesamtprojekt
+#### Kontext im Gesamtprojekt
 
 Lungenfunktionsuntersuchungen gehören zu den am häufigsten durchgeführten
 funktionsdiagnostischen Verfahren und bilden eine wesentliche Grundlage für
@@ -35,7 +25,7 @@ berechnet, die Diffusionskapazität wird über den Hämoglobinwert korrigiert. D
 Bezüge zu den Basismodulen sind daher nicht nur organisatorischer Natur, sondern
 fachlich zwingend.
 
-### Nachgenutzte Inhalte
+#### Nachgenutzte Inhalte
 
 Das Modul definiert bewusst keine eigenen Profile für Inhalte, die bereits
 andernorts spezifiziert sind, sondern nutzt diese nach:
@@ -52,7 +42,7 @@ Diese Angaben sind keine Beiwerke: Körpermaße, Alter, Geschlecht und Ethnie
 gehen unmittelbar in die Berechnung der Sollwerte ein und sind damit
 Voraussetzung für eine belastbare Interpretation der Messwerte.
 
-### Bezüge zu anderen Modulen
+#### Bezüge zu anderen Modulen
 
 #### Modul Person
 
@@ -124,7 +114,7 @@ bereits vorhandener Daten erfolgt jeweils gemäß den Vorgaben des zuständigen
 Moduls und wird hinsichtlich Eignung und Vollständigkeit für den Bereich
 Lungenfunktion geprüft.
 
-### Referenzen
+#### Referenzen
 
 Das Kerndatensatzmodul **Lungenfunktion** orientiert sich an den gängigen
 technischen Standards medizinischer Lungenfunktionsmessung. Es bezieht sich

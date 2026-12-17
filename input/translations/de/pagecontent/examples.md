@@ -1,11 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  BEISPIELE — deutsche Übersetzung der Quellseite input/pagecontent/examples.md.
-  Die Quelle führt keine eigene Beispielseite; der Text ist aus den 63
-  Beispielinstanzen des Moduls abgeleitet (main@c2fe7fe, input/fsh/instances/).
-  Migriert 2026-08-28.
--->
-
 Das Modul liefert 63 Beispielinstanzen, die vier vollständige Untersuchungen
 abbilden. Jede besteht aus einem Befund (DiagnosticReport), der zugehörigen
 Messung (Procedure) und den referenzierten Messwerten (Observation):
@@ -15,7 +7,7 @@ Messung (Procedure) und den referenzierten Messwerten (Observation):
   mit FVC, FEV 1, FEV1/FVC, VC, IC, ERV, PEF, MEF 25/50/75 und Atemfrequenz.
 * **Bodyplethysmographie** —
   [Befund](DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund.html)
-  mit FRC, TLC, RVL, RVL/TLC sowie den Widerstands- und Leitwertgrößen.
+  mit FRC, TLC, RV, RV/TLC sowie den Widerstands- und Leitwertgrößen.
 * **Diffusionsmessung** —
   [Befund](DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund.html)
   mit DLCO, DLCOc, KCO, KCOc, VA und dem Hämoglobinwert.

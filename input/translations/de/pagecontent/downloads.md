@@ -1,17 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/downloads.md
-     — beide Dateien müssen dasselbe aussagen. Quelle: kerndatensatz-basis
-     input/pagecontent/downloads.md (Branch main).
-
-     Die `../<datei>`-Links unten zeigen auf die Artefakte, die der IG-Publisher
-     NEBEN die gerenderten Seiten schreibt. Der Publisher trägt sie NICHT von
-     selbst in eine Fließtext-Seite ein — diese Seite IST die Download-Liste.
-     Halten Sie sie deshalb mit dem in Einklang, was der Build tatsächlich
-     erzeugt (z. B. entfiele examples.xml.zip bei `excludexml: true` in
-     sushi-config.yaml). Die Links funktionieren nur in der veröffentlichten
-     Ausgabe, nicht in einer lokalen Vorschau dieser Markdown-Datei. -->
-
-
 Diese Seite verlinkt die herunterladbaren Artefakte des Moduls
 **Lungenfunktion (Pulmonary Function)**.
 

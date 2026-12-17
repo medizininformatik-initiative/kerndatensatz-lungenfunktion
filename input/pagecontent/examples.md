@@ -1,12 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  EXAMPLES — English is the IG's default language; the CONTENT is a translation
-  of input/translations/de/pagecontent/examples.md. The source ships no
-  dedicated examples page; the text is derived from the module's 63 example
-  instances (main@c2fe7fe, input/fsh/instances/).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 The module ships 63 example instances representing four complete examinations.
 Each consists of a report (DiagnosticReport), the associated measurement
 (Procedure) and the referenced measured values (Observation):
@@ -17,7 +8,7 @@ Each consists of a report (DiagnosticReport), the associated measurement
   frequency.
 * **Body plethysmography** —
   [report](DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund.html)
-  with FRC, TLC, RVL, RVL/TLC and the resistance and conductance quantities.
+  with FRC, TLC, RV, RV/TLC and the resistance and conductance quantities.
 * **Diffusing capacity** —
   [report](DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund.html)
   with DLCO, DLCOc, KCO, KCOc, VA and the haemoglobin value.

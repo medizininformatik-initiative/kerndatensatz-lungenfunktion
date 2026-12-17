@@ -1,12 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  GUIDANCE — English is the IG's default language; the CONTENT is a translation
-  of input/translations/de/pagecontent/guidance.md, which carries the migrated
-  original text (guide tree mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  BeschreibungModul.page.md and BeschreibungvonSzenarienfrdieAnwendungderModule.page.md).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 This section collects the domain guidance for implementing and using the
 **Lungenfunktion (Pulmonary Function)** module.
 
@@ -52,17 +43,17 @@ are complemented by history information, included as referenced anamnestic data.
 The function test section defines explicitly which individual measurements each
 procedure may consist of. The following are covered:
 
-* **Spirometry** — static and dynamic volumes (VC IN, FVC, VC MAX, IC, ERV,
-  FEV 1, FIV 1), flow values (PEF, FEF 25/50/75, MEF 25/50/75), breathing
-  frequency, and the common ratios (FEV 1 % VC IN, FEV 1 % FVC / Tiffeneau
-  index, FEV 1 % VC MAX).
+* **Spirometry** — static and dynamic volumes (VC, FVC, IC, ERV,
+  FEV 1), flow values (PEF MEF 25/50/75), breathing
+  frequency, and the common ratios (FEV 1 % VC, FEV 1 % FVC / Tiffeneau
+  index).
 * **Body plethysmography** — the spirometric parameters plus the resistance and
   conductance quantities (R tot, sR tot, sR eff, sG tot) as well as the volumes
-  that can only be determined plethysmographically (FRCpleth, RV, TLC,
+  that can only be determined plethysmographically (FRC, RV, TLC,
   RV % TLC).
-* **Single-breath diffusing capacity measurement** — DLCO_SB, KCO_SB, VA_SB and
-  the Hb-corrected values (DLCOcSB, KCOcSB), as well as the volumes determined
-  in the same manoeuvre (VIN_SB, TLC_SB, FRC_SB, ERV_SB, RV_SB, RV%TLC_SB). The
+* **Single-breath diffusing capacity measurement** — DLCO, KCO, VA and
+  the Hb-corrected values (DLCOc, KCOc), as well as the volumes determined
+  in the same manoeuvre (VC, TLC, FRC, ERV, RV, RV%TLC). The
   haemoglobin value is carried along because it is required to interpret the
   diffusing capacity.
 * **Bronchial provocation testing** — the course of the test is represented
@@ -91,7 +82,7 @@ bronchodilator.
 
 The examination is documented as a pulmonary function test (DiagnosticReport)
 with an associated pulmonary function measurement (Procedure). The individual
-parameters — FEV 1, FVC, VC MAX, the Tiffeneau index (FEV 1 % FVC), residual
+parameters — FEV 1, FVC, VC, the Tiffeneau index (FEV 1 % FVC), residual
 volume and total lung capacity as well as the airway resistances — are
 represented as measurement results (Observation) with measured value, predicted
 value, percentage of predicted and z-score. Height and weight are referenced

@@ -1,14 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  CAPABILITYSTATEMENTS — deutsche Übersetzung der Quellseite
-  input/pagecontent/capability-statements.md. Inhalt migriert aus dem
-  Guide-Baum mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe):
-  TechnischeImplementierung/CapabilityStatement.page.md.
-  Die Simplifier-Direktive, die das CapabilityStatement rendert, ist durch das
-  vom IG Publisher erzeugte Fragment ersetzt (FQL-Crosswalk, Spec 9b).
-  Migriert 2026-08-28.
--->
-
 Um eine dezentrale Datenauswertung mittels des Deutschen Forschungsdatenportals
 für Gesundheit der Medizininformatik-Initiative zu ermöglichen, MUSS die
 [capabilities-Interaktion](https://www.hl7.org/fhir/R4/http.html#capabilities)
