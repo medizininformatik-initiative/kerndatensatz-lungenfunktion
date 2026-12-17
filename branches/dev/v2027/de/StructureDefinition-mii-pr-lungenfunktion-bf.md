@@ -26,13 +26,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -42,7 +42,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
  **Snapshot-AnsichtView** 
 
@@ -50,7 +50,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0-ballot&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Atemfrequenz](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-atemfrequenz) 
 
  
 
@@ -230,7 +230,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-19",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

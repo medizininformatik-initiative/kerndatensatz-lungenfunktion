@@ -26,13 +26,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -42,7 +42,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -50,7 +50,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  
 
@@ -116,7 +116,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -180,7 +180,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -220,7 +220,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-19",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

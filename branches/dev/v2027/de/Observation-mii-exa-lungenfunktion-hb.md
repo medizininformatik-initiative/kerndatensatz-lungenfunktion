@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Labor Laboruntersuchung](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.laborbefund@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab)
+Profil: [MII PR Labor Laboruntersuchung](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/StructureDefinition-mii-pr-labor-laboruntersuchung.html)
 
 **identifier**: Observation Instance Identifier/59826-8_1234567890
 

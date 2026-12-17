@@ -80,7 +80,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -144,7 +144,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -184,7 +184,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-19",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

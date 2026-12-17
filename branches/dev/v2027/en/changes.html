@@ -415,13 +415,16 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 <hr />
 <h3 id="version-202700">Version 2027.0.0</h3>
 
-<p><strong>Datum:</strong> 2026-12-19</p>
+<p><strong>Datum:</strong> 2026-12-18</p>
 
 <p><strong>Changed:</strong> <strong>Breaking</strong> “/ext/” deleted from URLs
 <strong>Changed:</strong> <strong>Breaking</strong> CPS-URL changed for namingconventions
 <strong>Changed:</strong> <strong>Breaking</strong> Hb-Profile from CDS Labor
 <strong>Changed:</strong> <strong>Breaking</strong> Typo in URL of Observation_RV_TLC
 <strong>Changed:</strong> <strong>Breaking</strong> LM-URL changed for namingconventions
+<strong>Changed:</strong> <strong>Breaking</strong> Doserepresentation divided into two profiles
+<strong>Changed:</strong> <strong>Breaking</strong> Deleted Slicing “percentPredicted” in Percentprofiles
+<strong>Changed:</strong> No restrictions in Observation.partOf
 <strong>Fixed:</strong> URL searchparameters
 <strong>Fixed:</strong> IDs in examples
 <strong>Fixed:</strong> examples suited to profiles
@@ -431,10 +434,15 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 <strong>Fixed:</strong> Slicing-system changed to SNOMED CT without versioning
 <strong>Fixed:</strong> Slicing-rules fixed for Validierung
 <strong>Fixed:</strong> Slicing-pattern changed to “isActive” for Methacholine Medication
-<strong>Fixed:</strong> Typo in Provokationprocedure.code
+<strong>Fixed:</strong> Slicing-pattern in every Observation.component
+<strong>Fixde:</strong> Slicing-pattern in Observation.code
+<strong>Fixed:</strong> Typo in provocationprocedure.code
 <strong>Fixed:</strong> added experimental-Tag in profiles
+<strong>Fixed:</strong> Mapping in LogicalModel
+<strong>Fixed:</strong> Codes in Examples
 <strong>Added:</strong> added CRMI to all ressources
 <strong>Added:</strong> VS SCT Findings expanded with respiratory measurements
+<strong>Added:</strong> BF-Example to bodyplethysmography report
 <strong>Removed:</strong> ValueSet for DiagnosticReport.code for to less codes
 <strong>Removed:</strong> all TODO-codes from profiles and examples</p>
 
@@ -517,7 +525,7 @@ bronchial provocation testing.</li>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:00:00 +0000">
+  <span title="2026-12-17 10:49:00 +0000">
     2026-12-17
   </span>
 

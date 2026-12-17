@@ -62,6 +62,9 @@
     "http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum": [
       "Procedure"
     ],
+    "http://fhir.de/StructureDefinition/WirkstofftypEX": [
+      "Medication.ingredient"
+    ],
     "http://fhir.de/StructureDefinition/seitenlokalisation": [
       "Procedure.code.coding"
     ],
@@ -173,6 +176,7 @@
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.name",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "StructureDefinition.title"
@@ -196,9 +200,6 @@
       "StructureDefinition.snapshot.element.type.profile"
     ],
     "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation": [
-      "Medication.ingredient"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp": [
       "Medication.ingredient"
     ],
     "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht": [
