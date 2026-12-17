@@ -237,6 +237,8 @@
         "path": "Observation.component",
         "slicing": {
           "rules": "open",
+          "ordered": false,
+          "description": "Slicing for predicted, percentPredicted and z-score components.",
           "discriminator": [
             {
               "type": "value",

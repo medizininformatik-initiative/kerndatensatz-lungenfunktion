@@ -1465,7 +1465,9 @@
         "id": "Observation.component",
         "path": "Observation.component",
         "slicing": {
-          "rules": "open"
+          "rules": "open",
+          "ordered": false,
+          "description": "Slicing for predicted, percentPredicted and z-score components."
         },
         "short": "Bestandteile",
         "_short": {
@@ -1602,6 +1604,11 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.component:predicted.code",
+        "path": "Observation.component.code",
+        "mustSupport": true
+      },
+      {
         "id": "Observation.component:predicted.value[x]",
         "path": "Observation.component.value[x]",
         "type": [
@@ -1693,6 +1700,11 @@
         },
         "min": 0,
         "max": "1",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:percentPredicted.code",
+        "path": "Observation.component.code",
         "mustSupport": true
       },
       {

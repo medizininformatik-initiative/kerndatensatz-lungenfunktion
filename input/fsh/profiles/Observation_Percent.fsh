@@ -74,14 +74,18 @@ Description: "Dieses Beobachtung beschreibt einen prozentualen Anteil."
 //* component ^slicing.discriminator[1].type = #value
 //* component ^slicing.discriminator[1].path = "value.ofType(Quantity).code"
 * component ^slicing.rules = #open
+* component ^slicing.ordered = false
+* component ^slicing.description = "Slicing for predicted, percentPredicted and z-score components."
 * component contains
     predicted 0..1 MS and
     percentPredicted 0..1 MS and
     z-score 0..1 MS
+* component[predicted].code 1..1 MS
 * component[predicted].value[x] only Quantity
 * component[predicted].valueQuantity.unit = "%"
 * component[predicted].valueQuantity.system = $ucum
 * component[predicted].valueQuantity.code = $ucum#%
+* component[percentPredicted].code 1..1 MS
 * component[percentPredicted].value[x] only Quantity
 * component[percentPredicted].valueQuantity.unit = "%"
 * component[percentPredicted].valueQuantity.system = $ucum
