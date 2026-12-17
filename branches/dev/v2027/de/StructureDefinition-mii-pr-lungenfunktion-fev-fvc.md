@@ -315,6 +315,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
           "type" : "value",
           "path" : "code"
         }],
+        "description" : "Slicing for predicted, percentPredicted and z-score components.",
+        "ordered" : false,
         "rules" : "open"
       }
     },

@@ -264,6 +264,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
           "type" : "value",
           "path" : "code"
         }],
+        "description" : "Slicing for predicted, percentPredicted and z-score components.",
+        "ordered" : false,
         "rules" : "open"
       }
     },

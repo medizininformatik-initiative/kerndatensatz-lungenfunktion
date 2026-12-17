@@ -1,7 +1,7 @@
 MII_IG_Lungenfunktion : Validation Results
 =========================================
 
-err = 16, warn = 584, info = 8112, broken links = 14
+err = 14, warn = 584, info = 8112, broken links = 14
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
  Build Errors : 20 / 67 / 0
@@ -103,7 +103,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-pef : 0 / 1 / 169
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-provokationstest : 0 / 1 / 101
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung : 0 / 2 / 178
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-prozent : 2 / 5 / 194
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-prozent : 0 / 5 / 194
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r : 0 / 1 / 166
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r-effektiv : 0 / 1 / 166
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r-spezifisch : 0 / 1 / 166
@@ -6425,8 +6425,6 @@ WARNING: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.extension[8].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-ERROR: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[87].slicing: Constraint failed: eld-1: 'If there are no discriminators, there must be a definition (discriminator.exists() or description.exists())' at Observation.component
-ERROR: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.differential.element[36].slicing: Constraint failed: eld-1: 'If there are no discriminators, there must be a definition (discriminator.exists() or description.exists())' at Observation.component
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.differential.element[10].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[24].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[29].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)

@@ -1321,6 +1321,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "id" : "Observation.component",
       "path" : "Observation.component",
       "slicing" : {
+        "description" : "Slicing for predicted, percentPredicted and z-score components.",
+        "ordered" : false,
         "rules" : "open"
       },
       "short" : "Bestandteile",
@@ -1434,6 +1436,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "mustSupport" : true
     },
     {
+      "id" : "Observation.component:predicted.code",
+      "path" : "Observation.component.code",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.component:predicted.value[x]",
       "path" : "Observation.component.value[x]",
       "type" : [{
@@ -1511,6 +1518,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       },
       "min" : 0,
       "max" : "1",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:percentPredicted.code",
+      "path" : "Observation.component.code",
       "mustSupport" : true
     },
     {

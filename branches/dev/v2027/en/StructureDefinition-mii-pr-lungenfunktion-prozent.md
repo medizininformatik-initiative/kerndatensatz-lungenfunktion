@@ -1281,6 +1281,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "Observation.component",
       "path" : "Observation.component",
       "slicing" : {
+        "description" : "Slicing for predicted, percentPredicted and z-score components.",
+        "ordered" : false,
         "rules" : "open"
       },
       "short" : "Bestandteile",
@@ -1394,6 +1396,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "mustSupport" : true
     },
     {
+      "id" : "Observation.component:predicted.code",
+      "path" : "Observation.component.code",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.component:predicted.value[x]",
       "path" : "Observation.component.value[x]",
       "type" : [{
@@ -1471,6 +1478,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       },
       "min" : 0,
       "max" : "1",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:percentPredicted.code",
+      "path" : "Observation.component.code",
       "mustSupport" : true
     },
     {
