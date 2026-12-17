@@ -2,6 +2,8 @@
 
 ## Resource Profile: MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität 
 
+This Observation represents the calculated ratio of residual volume to total lung capacity.
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)

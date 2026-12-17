@@ -2,6 +2,8 @@
 
 ## Resource Profile: MII PR Lungenfunktion Reserve Volumen 
 
+This Observation represents the measured reserve volume.
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md) and [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)

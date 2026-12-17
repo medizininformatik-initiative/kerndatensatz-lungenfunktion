@@ -57,7 +57,7 @@ In diesem Gerüst nicht aktiviert, aber als auskommentierte Blöcke in `sushi-co
 
 Die oben genannten CRMI-Profile werden von der **ImplementationGuide-Ressource** dieses Moduls beansprucht. Die eigenen StructureDefinitions, ValueSets und das CapabilityStatement beanspruchen die CRMI-Profile shareable/publishable **noch nicht**: Das Modul führt eine eigene RuleSet-Bibliothek (`input/fsh/rulesets/`); die Template-Datei `crmi.fsh` auf die Modul-Artefakte anzuwenden würde diese verändern — eine Entscheidung der Modulautor:innen, nicht der Migration.
 
-#### CodeSystem-Supplements
+### CodeSystem-Supplements
 
 Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das CRMI-Profil **ShareableCodeSystem** verlangt `CodeSystem.caseSensitive`, während die FHIR-Validierung warnt, dass ein Supplement `caseSensitive` nicht erneut angeben sollte, weil das dem ergänzten CodeSystem widersprechen könnte. [kerndatensatz-basis](https://github.com/medizininformatik-initiative/kerndatensatz-basis) beansprucht deshalb bei Supplements nur das **Publishable**-CRMI-Profil und lässt das Shareable-Profil weg.
 
@@ -65,7 +65,7 @@ Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das CRMI-Prof
 
 Das menschenlesbare Versionsschema beschreibt die Seite [Versionierung](version-history.md). Dieser Abschnitt beschreibt, wie diese Politik als CRMI-Metadaten ausgedrückt wird.
 
-Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0-ballot`. Das Kalenderjahr dient als CRMI-`<major>`-Komponente; `MINOR` und `PATCH` behalten ihre übliche additive bzw. korrigierende Bedeutung. Stabile Versionen lassen sich damit über den deklarierten Versionsalgorithmus `semver` vergleichen. Labels tragen Vorab- oder Build-Informationen; gemäß CRMI-/FHIR-Konvention wird zwischen Labels keine Reihenfolge abgeleitet.
+Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0`. Das Kalenderjahr dient als CRMI-`<major>`-Komponente; `MINOR` und `PATCH` behalten ihre übliche additive bzw. korrigierende Bedeutung. Stabile Versionen lassen sich damit über den deklarierten Versionsalgorithmus `semver` vergleichen. Labels tragen Vorab- oder Build-Informationen; gemäß CRMI-/FHIR-Konvention wird zwischen Labels keine Reihenfolge abgeleitet.
 
 | | |
 | :--- | :--- |

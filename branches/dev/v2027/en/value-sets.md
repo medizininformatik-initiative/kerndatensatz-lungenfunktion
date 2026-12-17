@@ -24,5 +24,3 @@ The ICD (International Statistical Classification of Diseases and Related Health
 
 The units of the measured values are coded via [UCUM](http://unitsofmeasure.org) (among others L, L/s, %, kPa/(L/s), mmol/(min·kPa)).
 
-**SNOMED CT version pinning — to be clarified (Gate A).** The module itself pins the SNOMED CT edition **20240701** in `input/fsh/Aliase.fsh`, whereas the module template’s expansion manifest (`input/resources/Parameters-expansion-manifest.json`) pins **20250701**. The migration carried both values over unchanged; which one applies is a domain decision.
-

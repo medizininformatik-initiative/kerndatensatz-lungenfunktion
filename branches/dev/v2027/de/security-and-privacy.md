@@ -18,8 +18,6 @@ Wie Daten, die ein Datenintegrationszentrum verlassen, praktisch de-identifizier
 
 Dies ist der eigene Beitrag des Moduls: die Sicherheits- und Datenschutzeigenschaften, die sich aus der **Art der von diesem Modul geführten Daten** ergeben.
 
-> **Während der Migration geschrieben - vor dem Release prüfen.** Der Quell-Leitfaden führt keinen Abschnitt zu Sicherheit und Datenschutz. Der nachfolgende Aspekt wurde aus dem Modulinhalt abgeleitet (die in der [Anleitung für Implementierende](implementer-guidance.md) beschriebene Ethnie-Extension der Patient-Ressource) und ist ein Vorschlag, kein migrierter Text.
-
 Über den oben verlinkten übergreifenden Rahmen hinaus — das übergreifende Datenschutzkonzept, den ihm zugrunde liegenden Broad Consent und DIMP — werfen die von diesem Modul geführten Messwerte (Volumina, Flüsse, Widerstände und deren Sollwerte) keine Sicherheits- oder Datenschutzaspekte auf, die über die von Gesundheitsdaten allgemein hinausgehen.
 
 Ein modulspezifischer Aspekt besteht dennoch. Die Interpretation von Lungenfunktionswerten setzt die Sollwerte voraus, und diese werden aus Alter, Geschlecht, Körpergröße und **Ethnie** berechnet. Für die Ethnie sieht das Modul eine Erweiterung der Patient-Ressource vor (siehe [Anleitung für Implementierende](implementer-guidance.md)), da das Basismodul sie nicht abbildet. Die Ethnie ist eine besondere Kategorie personenbezogener Daten nach Art. 9 DSGVO und wird von einer Pseudonymisierung auf Profilebene nicht abgedeckt: Sie verbleibt im Datensatz und kann in kleinen Kohorten zur Re-Identifizierung beitragen.

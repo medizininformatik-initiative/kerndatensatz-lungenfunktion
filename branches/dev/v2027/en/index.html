@@ -389,15 +389,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  HOME PAGE — English is the IG's DEFAULT language, so this file is the source
-  of record for the build. Its CONTENT, however, is a translation of the German
-  page input/translations/de/pagecontent/index.md, which carries the migrated
-  original text (guide tree mii-ig-lungenfunktion-de-v2026, main@c2fe7fe).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 <h3 id="introduction">Introduction</h3>
 
 <p>This specification describes the FHIR representation of the Core Dataset (CDS)
@@ -474,8 +465,7 @@ analysis and copyright statements.</li>
 
 <p>This module is part of the MII Core Dataset and reuses the modules PERSON,
 FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR
-(procedure), MEDIKATION (medication) and INTENSIVMEDIZIN (intensive care)
-instead of profiling their content independently; the individual relationships
+(procedure) and MEDIKATION (medication) instead of profiling their content independently; the individual relationships
 are described in the <a href="implementer-guidance.html">Guidance for Implementers</a>.
 The other KDS modules and their dependencies are described at
 <a href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>.</p>
@@ -509,6 +499,7 @@ Comments and issues are welcome as <em>Issues</em> on
 
 <ul>
   <li>Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)</li>
+  <li>Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)</li>
   <li>Thimo Andre Hölter, Charité Berlin (CHA)</li>
   <li>Jakub Lidke, Universitätsklinikum Marburg (UKGM)</li>
   <li>Maximilian Meixner, Charité Berlin (CHA)</li>
@@ -532,12 +523,6 @@ specification.</p>
 
 <p>Some of the code systems used are published and maintained by other
 organizations; the copyright of the respective publishers applies.</p>
-
-<!-- TODO:REVIEW (Gate A, DEC-1) The copyright text is carried over verbatim
-     from the source. It names NO SPDX licence; the template default CC-BY-4.0
-     would be a relicensing and was therefore NOT set in sushi-config.yaml.
-     The copyright year also diverges: the source page says "2019+",
-     sushi-config.yaml says "2024+". Both are human decisions. -->
 
 <h3 id="disclaimer">Disclaimer</h3>
 
@@ -576,7 +561,7 @@ the content of this specification.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

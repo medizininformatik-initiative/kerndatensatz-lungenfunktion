@@ -21,7 +21,7 @@ Das Kerndatensatzmodul Lungenfunktion umfasst Informationen zu Messungen und zur
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
@@ -55,6 +55,7 @@ Fragen zu dieser Publikation können im HL7-FHIR-Zulip [chat.fhir.org](https://c
 ### Autor:innen (in alphabetischer Reihenfolge)
 
 * Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+* Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 * Thimo Andre Hölter, Charité Berlin (CHA)
 * Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 * Maximilian Meixner, Charité Berlin (CHA)

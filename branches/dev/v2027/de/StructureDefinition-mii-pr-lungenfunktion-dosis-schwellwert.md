@@ -2,6 +2,8 @@
 
 ## Ressourcenprofil: MII PR Lungenfunktion Dosis Schwellwert 
 
+Diese Observation beschreibt die verabreichte Dosis des Provokations-Medikament. Es kann hiermit die Schwellwertdosis abgebildet werden.
+
 **Usages:**
 
 * Refer to this Profil: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)

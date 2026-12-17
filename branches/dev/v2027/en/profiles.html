@@ -324,7 +324,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#base-profiles" id="markdown-toc-base-profiles">Base profiles</a></li>
+  <li><a href="#meta-profiles" id="markdown-toc-meta-profiles">Meta profiles</a></li>
   <li><a href="#spirometry" id="markdown-toc-spirometry">Spirometry</a></li>
   <li><a href="#body-plethysmography" id="markdown-toc-body-plethysmography">Body plethysmography</a></li>
   <li><a href="#diffusing-capacity" id="markdown-toc-diffusing-capacity">Diffusing capacity</a></li>
@@ -333,16 +333,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!-- PROFILES — English is the IG's default language; the CONTENT is a translation
-  of input/translations/de/pagecontent/profiles.md, which carries the migrated
-  original text (guide tree mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  TechnischeImplementierung/FHIR-Profile/Index.page.md plus the five family
-  index pages, which in the source consisted of their heading only and become
-  sections here). Per-profile descriptions live as intro notes on the artifact
-  pages (input/intro-notes/).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28. -->
-
 <p>Wherever possible, the Core Dataset specifications build on international
 standards and terminologies — in particular the
 <a href="http://hl7.org/fhir/uv/ips/history.html">International Patient Summary</a>.
@@ -357,7 +347,7 @@ StructureDefinitions. The rationale for adapting a profile is explained
 textually on the respective profile page.</p>
 
 <div class="ig-highlight">
-  <p><a name="l475">​</a><strong>Mandatory / must-support elements:</strong> For mandatory or must-support-flagged
+  <p><a name="l471">​</a><strong>Mandatory / must-support elements:</strong> For mandatory or must-support-flagged
 elements, please refer to the corresponding
 <a href="http://hl7.org/fhir/uv/ips/STU1/design.html#must-support">IPS rules</a>, which
 also apply to this implementation guide.</p>
@@ -366,7 +356,7 @@ also apply to this implementation guide.</p>
 <p>The complete, automatically generated list of all artifacts is available in the
 <a href="artifacts.html">artifact overview</a>.</p>
 
-<h3 id="base-profiles">Base profiles</h3>
+<h3 id="meta-profiles">Meta profiles</h3>
 
 <p>These profiles form the common basis: the report is the root of every pulmonary
 function test, the others are type base profiles from which the concrete
@@ -375,7 +365,7 @@ measurement profiles derive.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-befund.html">MII_PR_Lungenfunktion_Befund</a>
 — DiagnosticReport, the root of every pulmonary function test.</li>
-  <li><a name="l503">​</a>Quantity base profiles:
+  <li>Quantity base profiles:
 <a href="StructureDefinition-mii-pr-lungenfunktion-volumen.html">volume</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fluss.html">flow</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-widerstand.html">resistance</a>,
@@ -383,8 +373,7 @@ measurement profiles derive.</p>
 <a href="StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.html">1/viscosity</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.html">diffusing capacity</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.html">transfer coefficient</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-prozent.html">percent</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-gewicht.html">weight</a>.</li>
+<a href="StructureDefinition-mii-pr-lungenfunktion-prozent.html">percent</a>.</li>
 </ul>
 
 <h3 id="spirometry">Spirometry</h3>
@@ -395,13 +384,13 @@ dynamic volumes, flow values, ratios and the breathing frequency.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-spirometrie.html">Report</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.html">Measurement</a></li>
-  <li><a name="l549">​</a>Measured values:
+  <li>Measured values:
 <a href="StructureDefinition-mii-pr-lungenfunktion-fvc.html">FVC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fev.html">FEV</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fev-fvc.html">FEV/FVC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-vc.html">VC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-ic.html">IC</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-irv.html">RV</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-irv-erv.html">IRV + ERV</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-pef.html">PEF</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-mef.html">MEF</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-bf.html">breathing frequency</a>.</li>
@@ -416,11 +405,11 @@ determined plethysmographically.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.html">Report</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.html">Measurement</a></li>
-  <li><a name="l595">​</a>Measured values:
+  <li>Measured values:
 <a href="StructureDefinition-mii-pr-lungenfunktion-frc.html">FRC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-tlc.html">TLC</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-rvl.html">RVL</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html">RVL/TLC</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-rv.html">RV</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-rv-tlc.html">RV/TLC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r.html">R total</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.html">sR total</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r-effektiv.html">sR effective</a>,
@@ -435,13 +424,12 @@ including the haemoglobin value required for the correction.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-diffusion.html">Report</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.html">Measurement</a></li>
-  <li><a name="l638">​</a>Measured values:
+  <li>Measured values:
 <a href="StructureDefinition-mii-pr-lungenfunktion-dlco.html">DLCO</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-dlcoc.html">DLCOc</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-kco.html">KCO</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-kcoc.html">KCOc</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-va.html">VA</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-hb.html">Hb</a>.</li>
+<a href="StructureDefinition-mii-pr-lungenfunktion-va.html">VA</a>.</li>
 </ul>
 
 <h3 id="provocation-test">Provocation test</h3>
@@ -453,9 +441,10 @@ and the FEV 1 value measured after each step.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-provokationstest.html">Report</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.html">Measurement</a></li>
-  <li><a name="l675">​</a>Substance and administration:
+  <li>Substance and administration:
 <a href="StructureDefinition-mii-pr-lungenfunktion-methacholine.html">methacholine</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-dosis.html">dose</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.html">dose cumulated</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.html">dose threshold</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.html">dose administration</a>.</li>
 </ul>
 
@@ -499,7 +488,7 @@ and the FEV 1 value measured after each step.</p>
           IG &copy; 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

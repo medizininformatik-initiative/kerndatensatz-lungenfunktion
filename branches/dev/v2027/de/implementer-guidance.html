@@ -309,31 +309,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#kontext-im-gesamtprojekt" id="markdown-toc-kontext-im-gesamtprojekt">Kontext im Gesamtprojekt</a></li>
   <li><a href="#nachgenutzte-inhalte" id="markdown-toc-nachgenutzte-inhalte">Nachgenutzte Inhalte</a></li>
-  <li><a href="#bezüge-zu-anderen-modulen" id="markdown-toc-bezüge-zu-anderen-modulen">Bezüge zu anderen Modulen</a>    <ul>
-      <li><a href="#modul-person" id="markdown-toc-modul-person">Modul Person</a></li>
-      <li><a href="#modul-fall" id="markdown-toc-modul-fall">Modul Fall</a></li>
-      <li><a href="#modul-labor" id="markdown-toc-modul-labor">Modul Labor</a></li>
-      <li><a href="#module-icu-und-isik" id="markdown-toc-module-icu-und-isik">Module ICU und ISiK</a></li>
-      <li><a href="#modul-diagnose" id="markdown-toc-modul-diagnose">Modul Diagnose</a></li>
-      <li><a href="#modul-prozedur" id="markdown-toc-modul-prozedur">Modul Prozedur</a></li>
-      <li><a href="#modul-medikation" id="markdown-toc-modul-medikation">Modul Medikation</a></li>
-      <li><a href="#abgrenzung-zu-weiteren-modulen" id="markdown-toc-abgrenzung-zu-weiteren-modulen">Abgrenzung zu weiteren Modulen</a></li>
-    </ul>
-  </li>
+  <li><a href="#bezüge-zu-anderen-modulen" id="markdown-toc-bezüge-zu-anderen-modulen">Bezüge zu anderen Modulen</a></li>
+  <li><a href="#modul-person" id="markdown-toc-modul-person">Modul Person</a></li>
+  <li><a href="#modul-fall" id="markdown-toc-modul-fall">Modul Fall</a></li>
+  <li><a href="#modul-labor" id="markdown-toc-modul-labor">Modul Labor</a></li>
+  <li><a href="#module-icu-und-isik" id="markdown-toc-module-icu-und-isik">Module ICU und ISiK</a></li>
+  <li><a href="#modul-diagnose" id="markdown-toc-modul-diagnose">Modul Diagnose</a></li>
+  <li><a href="#modul-prozedur" id="markdown-toc-modul-prozedur">Modul Prozedur</a></li>
+  <li><a href="#modul-medikation" id="markdown-toc-modul-medikation">Modul Medikation</a></li>
+  <li><a href="#abgrenzung-zu-weiteren-modulen" id="markdown-toc-abgrenzung-zu-weiteren-modulen">Abgrenzung zu weiteren Modulen</a></li>
   <li><a href="#referenzen" id="markdown-toc-referenzen">Referenzen</a></li>
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  ANLEITUNG FÜR IMPLEMENTIERENDE — deutsche Übersetzung der Quellseite
-  input/pagecontent/implementer-guidance.md. Inhalt migriert aus dem Guide-Baum
-  mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe):
-  KontextimGesamtprojektBezgezuanderenModulen.page.md (Modulbezüge),
-  Referenzen.page.md (Referenzen) und BeschreibungModul.page.md (Tabelle der
-  nachgenutzten Inhalte). Migriert 2026-08-28.
--->
-
 <p>Diese Seite richtet sich an Datenintegrationszentren und Implementierende. Sie
 beschreibt, wie das Modul Lungenfunktion im Gesamtkerndatensatz verortet ist,
 welche Inhalte es bewusst aus anderen Modulen nachnutzt und auf welchen
@@ -409,7 +397,7 @@ Voraussetzung für eine belastbare Interpretation der Messwerte.</p>
 
 <h3 id="bezüge-zu-anderen-modulen">Bezüge zu anderen Modulen</h3>
 
-<h4 id="modul-person">Modul Person</h4>
+<h3 id="modul-person">Modul Person</h3>
 
 <p>Die Zuordnung von Lungenfunktionstests zu einer Patientin oder einem Patienten
 erfolgt über Referenzen vom Lungenfunktionstest (DiagnosticReport), von der
@@ -420,7 +408,7 @@ Ethnie, die für die Referenzwertermittlung (z. B. nach GLI) benötigt wird, im
 Basismodul jedoch nicht abgebildet ist, sieht das Modul Lungenfunktion eine
 Erweiterung der Ressource Patient vor.</p>
 
-<h4 id="modul-fall">Modul Fall</h4>
+<h3 id="modul-fall">Modul Fall</h3>
 
 <p>Die Zuordnung eines Lungenfunktionstests zu einem Behandlungsfall erfolgt über
 Referenzen vom Lungenfunktionstest (DiagnosticReport) und von der
@@ -429,7 +417,7 @@ Referenz auf den jeweiligen Behandlungsfall mitgeführt werden, um den Kontext
 der Untersuchung — etwa ambulante Verlaufskontrolle, präoperative Diagnostik
 oder stationäre Abklärung — herstellen zu können.</p>
 
-<h4 id="modul-labor">Modul Labor</h4>
+<h3 id="modul-labor">Modul Labor</h3>
 
 <p>Die arterielle bzw. kapilläre Blutgasanalyse wird nicht eigenständig
 profiliert, sondern über die Observation-Profile des Moduls LABOR abgebildet und
@@ -438,14 +426,14 @@ der zur Korrektur der Diffusionskapazität (DLCOcSB, KCOcSB) herangezogen wird.
 Damit wird sichergestellt, dass laborseitig erhobene Werte nur einmal und nach
 den dort geltenden Vorgaben abgebildet werden.</p>
 
-<h4 id="module-icu-und-isik">Module ICU und ISiK</h4>
+<h3 id="module-icu-und-isik">Module ICU und ISiK</h3>
 
 <p>Vitalparameter und Körpermaße — insbesondere Körpergröße und Körpergewicht als
 Eingangsgrößen der Sollwertberechnung — werden über die bestehenden
 Observation-Profile aus ISiK bzw. dem Modul INTENSIVMEDIZIN übernommen und aus
 dem Lungenfunktionstest referenziert.</p>
 
-<h4 id="modul-diagnose">Modul Diagnose</h4>
+<h3 id="modul-diagnose">Modul Diagnose</h3>
 
 <p>Lungenfunktionstests dienen der Sicherung, Klassifikation und Verlaufsbeurteilung
 pneumologischer Diagnosen. Über eine Referenz auf das Modul DIAGNOSE lässt sich
@@ -453,14 +441,14 @@ die Untersuchung mit der zugrunde liegenden Fragestellung bzw. der resultierende
 Diagnose verknüpfen — etwa bei der Schweregradeinteilung einer COPD anhand des
 FEV-1-Werts oder bei der Asthmadiagnostik über die Reversibilitätstestung.</p>
 
-<h4 id="modul-prozedur">Modul Prozedur</h4>
+<h3 id="modul-prozedur">Modul Prozedur</h3>
 
 <p>Die Durchführung der Untersuchung wird innerhalb des Moduls durch die
 Lungenfunktionsmessung (Procedure) abgebildet. Diese ist mit dem Modul PROZEDUR
 kompatibel gehalten, sodass die Untersuchung auch über die dort vorgesehene
 Kodierung (OPS, SNOMED CT) im übergreifenden Prozedurenkontext auffindbar bleibt.</p>
 
-<h4 id="modul-medikation">Modul Medikation</h4>
+<h3 id="modul-medikation">Modul Medikation</h3>
 
 <p>Bei der Broncho-Provokationstestung und der Reversibilitätstestung ist die
 verabreichte Substanz konstitutiver Bestandteil des Tests. Über einen Bezug auf
@@ -470,7 +458,7 @@ abgebildet werden. Ergänzend ist die bestehende Dauermedikation relevant, da
 inhalative Therapien die Messergebnisse beeinflussen und für deren Bewertung
 mitgeführt werden sollten.</p>
 
-<h4 id="abgrenzung-zu-weiteren-modulen">Abgrenzung zu weiteren Modulen</h4>
+<h3 id="abgrenzung-zu-weiteren-modulen">Abgrenzung zu weiteren Modulen</h3>
 
 <p>Subjektiv wahrgenommene Einschränkungen der Atmung (PROMs) sowie
 schlafmedizinische Aspekte sind nicht Gegenstand dieses Moduls, sondern werden in
@@ -540,7 +528,7 @@ gepflegt und hier nicht wiederholt.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

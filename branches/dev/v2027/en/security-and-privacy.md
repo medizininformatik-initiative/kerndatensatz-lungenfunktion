@@ -16,8 +16,6 @@ How data leaving a Data Integration Center is de-identified in practice is speci
 
 This is the module’s own contribution: the security and privacy properties that follow from the **kind of data this module carries**.
 
-> **Written during migration - review before release.** The source guide ships no security and privacy section. The aspect below was derived from the module’s own content (the ethnicity extension to Patient described in [Guidance for Implementers](implementer-guidance.md)) and is a proposal, not migrated text.
-
 Beyond the overarching framework above — the overarching data protection concept, the Broad Consent it rests on, and DIMP — the measured values carried by this module (volumes, flows, resistances and their predicted values) raise no security or privacy aspects beyond those of health data in general.
 
 One module-specific aspect does apply. Interpreting pulmonary function values requires the predicted values, and these are calculated from age, sex, height and **ethnicity**. For ethnicity the module provides an extension of the Patient resource (see [Guidance for Implementers](implementer-guidance.md)), because the base module does not represent it. Ethnicity is a special category of personal data under Art. 9 GDPR and is not covered by pseudonymisation at profile level: it stays in the record and, in small cohorts, can contribute to re-identification.

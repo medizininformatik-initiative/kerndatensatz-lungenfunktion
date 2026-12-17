@@ -4,7 +4,7 @@
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-Diese Seite beschreibt die ValueSets des Moduls **Lungenfunktion** (Namenskonvention `MII_VS_<Modul>_<Name>`). Das Modul definiert 32 ValueSets: 20 über LOINC-Codes (`mii-vs-lufu-lnc-…`) für die Messgrößen und den Untersuchungstyp sowie 12 über SNOMED-CT-Codes (`mii-vs-lufu-sct-…`) für Verfahren, Technik, Ort und Befunde. Die vollständige Liste steht in der [Artefaktübersicht](artifacts.md).
+Diese Seite beschreibt die ValueSets des Moduls **Lungenfunktion** (Namenskonvention `MII_VS_<Modul>_<Name>`). Das Modul definiert 31 ValueSets: 19 über LOINC-Codes (`mii-vs-lufu-lnc-…`) für die Messgrößen und den Untersuchungstyp sowie 12 über SNOMED-CT-Codes (`mii-vs-lufu-sct-…`) für Verfahren, Technik, Ort und Befunde. Die vollständige Liste steht in der [Artefaktübersicht](artifacts.md).
 
 **Expansionen:** ValueSet-Expansionen in diesem Leitfaden werden von einem FHIR-Terminologieserver erzeugt — SU-TermServ, sofern das Client-Zertifikat konfiguriert ist, sonst der öffentliche HL7-Server `tx.fhir.org` (dabei können KDS-spezifische ValueSets unvollständig expandieren).
 
@@ -25,6 +25,4 @@ Die ICD (International Statistical Classification of Diseases and Related Health
 **UCUM**
 
 Die Einheiten der Messwerte sind über [UCUM](http://unitsofmeasure.org) kodiert (u. a. L, L/s, %, kPa/(L/s), mmol/(min·kPa)).
-
-**Versionspinning SNOMED CT — zu klären (Gate A).** Das Modul selbst pinnt in `input/fsh/Aliase.fsh` die SNOMED-CT-Edition **20240701**, das Expansions-Manifest des Modul-Templates (`input/resources/Parameters-expansion-manifest.json`) dagegen **20250701**. Die Migration hat beide Werte unverändert übernommen; welcher gelten soll, ist eine fachliche Entscheidung.
 

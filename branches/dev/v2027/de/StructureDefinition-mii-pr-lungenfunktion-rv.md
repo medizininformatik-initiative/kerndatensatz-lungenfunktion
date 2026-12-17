@@ -2,6 +2,8 @@
 
 ## Ressourcenprofil: MII PR Lungenfunktion RV 
 
+Diese Observation beschreibt das gemessene Residualvolumen.
+
 **Usages:**
 
 * Refer to this Profil: [MII PR Lungenfunktion Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md) and [MII PR Lungenfunktion Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md)

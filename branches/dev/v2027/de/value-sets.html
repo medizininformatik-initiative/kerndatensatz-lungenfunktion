@@ -308,20 +308,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  VALUE SETS / TERMINOLOGIEN — deutsche Übersetzung der Quellseite
-  input/pagecontent/value-sets.md. Inhalt migriert aus dem Guide-Baum
-  mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe):
-  TechnischeImplementierung/Terminologien.page.md. Die dortige Marke "//TODO"
-  wurde nicht übernommen; der Abschnitt "Weitere genutzte Codesysteme" war in
-  der Quelle leer (siehe Hinweis unten). Migriert 2026-08-28.
-  M9-Entscheidung: Seite BEHALTEN (32 ValueSets gemessen).
--->
-
 <p>Diese Seite beschreibt die ValueSets des Moduls <strong>Lungenfunktion</strong>
-(Namenskonvention <code class="language-plaintext highlighter-rouge">MII_VS_&lt;Modul&gt;_&lt;Name&gt;</code>). Das Modul definiert 32 ValueSets:
-20 über LOINC-Codes (<code class="language-plaintext highlighter-rouge">mii-vs-lufu-lnc-…</code>) für die Messgrößen und den
+(Namenskonvention <code class="language-plaintext highlighter-rouge">MII_VS_&lt;Modul&gt;_&lt;Name&gt;</code>). Das Modul definiert 31 ValueSets:
+19 über LOINC-Codes (<code class="language-plaintext highlighter-rouge">mii-vs-lufu-lnc-…</code>) für die Messgrößen und den
 Untersuchungstyp sowie 12 über SNOMED-CT-Codes (<code class="language-plaintext highlighter-rouge">mii-vs-lufu-sct-…</code>) für
 Verfahren, Technik, Ort und Befunde. Die vollständige Liste steht in der
 <a href="artifacts.html">Artefaktübersicht</a>.</p>
@@ -361,20 +350,6 @@ herausgegeben.</p>
 <a href="http://unitsofmeasure.org">UCUM</a> kodiert (u. a. L, L/s, %, kPa/(L/s),
 mmol/(min·kPa)).</p>
 
-<!-- TODO:REVIEW (Gate B) Die Quellseite trägt die Autorenmarke "//TODO" und
-     einen leeren Abschnitt "Weitere genutzte Codesysteme". Der UCUM-Absatz oben
-     ist aus den Profilen belegt (Einheitenbindung), aber KEIN Quelltext —
-     bitte bestätigen oder ersetzen. -->
-
-<div class="ig-highlight ig-highlight-grey">
-  <p><strong>Versionspinning SNOMED CT — zu klären (Gate A).</strong> Das Modul selbst pinnt in
-<code class="language-plaintext highlighter-rouge">input/fsh/Aliase.fsh</code> die SNOMED-CT-Edition <strong>20240701</strong>, das
-Expansions-Manifest des Modul-Templates
-(<code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code>) dagegen <strong>20250701</strong>. Die
-Migration hat beide Werte unverändert übernommen; welcher gelten soll, ist eine
-fachliche Entscheidung.</p>
-</div>
-
 
 
 
@@ -403,7 +378,7 @@ fachliche Entscheidung.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

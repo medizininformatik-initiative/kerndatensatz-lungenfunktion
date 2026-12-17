@@ -32,7 +32,7 @@ Data Integration Centers (DIC), software developers and system architects buildi
 
 ### Related guides
 
-This module is part of the MII Core Dataset and reuses the modules PERSON, FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR (procedure), MEDIKATION (medication) and INTENSIVMEDIZIN (intensive care) instead of profiling their content independently; the individual relationships are described in the [Guidance for Implementers](implementer-guidance.md). The other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
+This module is part of the MII Core Dataset and reuses the modules PERSON, FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR (procedure) and MEDIKATION (medication) instead of profiling their content independently; the individual relationships are described in the [Guidance for Implementers](implementer-guidance.md). The other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
 More FHIR implementation guides can be found in the official **[FHIR IG Registry](https://fhir.org/guides/registry/)** (source: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 
@@ -51,6 +51,7 @@ Questions about this publication can be asked on the HL7 FHIR Zulip [chat.fhir.o
 ### Authors (in alphabetical order)
 
 * Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+* Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 * Thimo Andre Hölter, Charité Berlin (CHA)
 * Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 * Maximilian Meixner, Charité Berlin (CHA)

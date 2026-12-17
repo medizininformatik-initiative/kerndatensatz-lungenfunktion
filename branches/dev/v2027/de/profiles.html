@@ -303,7 +303,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#grundprofile" id="markdown-toc-grundprofile">Grundprofile</a></li>
+  <li><a href="#metaprofile" id="markdown-toc-metaprofile">Metaprofile</a></li>
   <li><a href="#spirometrie" id="markdown-toc-spirometrie">Spirometrie</a></li>
   <li><a href="#bodyplethysmographie" id="markdown-toc-bodyplethysmographie">Bodyplethysmographie</a></li>
   <li><a href="#diffusionsmessung" id="markdown-toc-diffusionsmessung">Diffusionsmessung</a></li>
@@ -312,16 +312,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!-- PROFILE — deutsche Übersetzung der Quellseite input/pagecontent/profiles.md.
-  Inhalt migriert aus dem Guide-Baum mii-ig-lungenfunktion-de-v2026
-  (main@c2fe7fe): TechnischeImplementierung/FHIR-Profile/Index.page.md sowie
-  die fünf Familien-Indexseiten (Spirometrie, Bodyplethysmographie, Diffusion,
-  Provokationstest, Umgebungsvariablen), die in der Quelle nur aus ihrer
-  Überschrift bestanden und hier zu Abschnitten werden. Die Beschreibungstexte
-  der einzelnen Profile stehen als Intro-Notizen auf den jeweiligen
-  Artefaktseiten (input/translations/de/intro-notes/). Migriert 2026-08-28. -->
-
 <p>Die Arbeiten der Kerndatensatzspezifikationen basieren, wo möglich, auf
 internationalen Standards und Terminologien. Insbesondere sei hier die
 <a href="http://hl7.org/fhir/uv/ips/history.html">International Patient Summary</a>
@@ -336,7 +326,7 @@ StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der
 FHIR-Profile wird in textueller Form auf der jeweiligen Profilseite erläutert.</p>
 
 <div class="ig-highlight">
-  <p><a name="l484">​</a><strong>Verpflichtende / must-support-Elemente:</strong> Für verpflichtende oder als
+  <p><a name="l480">​</a><strong>Verpflichtende / must-support-Elemente:</strong> Für verpflichtende oder als
 must-support markierte Elemente sei an dieser Stelle auf die entsprechenden
 <a href="http://hl7.org/fhir/uv/ips/STU1/design.html#must-support">Regeln der IPS</a>
 verwiesen, die auch für diesen Implementierungsleitfaden gelten.</p>
@@ -345,7 +335,7 @@ verwiesen, die auch für diesen Implementierungsleitfaden gelten.</p>
 <p>Die vollständige, automatisch erzeugte Liste aller Artefakte steht in der
 <a href="artifacts.html">Artefaktübersicht</a>.</p>
 
-<h3 id="grundprofile">Grundprofile</h3>
+<h3 id="metaprofile">Metaprofile</h3>
 
 <p>Diese Profile bilden die gemeinsame Basis: Der Befund ist die Wurzel jedes
 Lungenfunktionstests, die übrigen sind Typ-Basisprofile, von denen die
@@ -354,7 +344,7 @@ konkreten Messwertprofile abgeleitet sind.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-befund.html">MII_PR_Lungenfunktion_Befund</a>
 — DiagnosticReport, Wurzel jedes Lungenfunktionstests.</li>
-  <li><a name="l512">​</a>Messgrößen-Basisprofile:
+  <li>Messgrößen-Basisprofile:
 <a href="StructureDefinition-mii-pr-lungenfunktion-volumen.html">Volumen</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fluss.html">Fluss</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-widerstand.html">Widerstand</a>,
@@ -362,8 +352,7 @@ konkreten Messwertprofile abgeleitet sind.</p>
 <a href="StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.html">1/Viskosität</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.html">Diffusionskapazität</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.html">Transferkoeffizient</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-prozent.html">Prozent</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-gewicht.html">Gewicht</a>.</li>
+<a href="StructureDefinition-mii-pr-lungenfunktion-prozent.html">Prozent</a>.</li>
 </ul>
 
 <h3 id="spirometrie">Spirometrie</h3>
@@ -374,13 +363,13 @@ Volumina, Flusswerte, Quotienten und die Atemfrequenz.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-spirometrie.html">Befund</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.html">Messung</a></li>
-  <li><a name="l558">​</a>Messwerte:
+  <li>Messwerte:
 <a href="StructureDefinition-mii-pr-lungenfunktion-fvc.html">FVC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fev.html">FEV</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-fev-fvc.html">FEV/FVC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-vc.html">VC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-ic.html">IC</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-irv.html">RV</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-irv-erv.html">IRV + ERV</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-pef.html">PEF</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-mef.html">MEF</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-bf.html">Atemfrequenz</a>.</li>
@@ -394,11 +383,11 @@ Leitwertgrößen und die nur plethysmographisch bestimmbaren Volumina.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.html">Befund</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.html">Messung</a></li>
-  <li><a name="l604">​</a>Messwerte:
+  <li>Messwerte:
 <a href="StructureDefinition-mii-pr-lungenfunktion-frc.html">FRC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-tlc.html">TLC</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-rvl.html">RVL</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html">RVL/TLC</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-rv.html">RV</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-rv-tlc.html">RV/TLC</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r.html">R total</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.html">sR total</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-r-effektiv.html">sR effektiv</a>,
@@ -413,13 +402,12 @@ einschließlich des für die Korrektur benötigten Hämoglobinwerts.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-diffusion.html">Befund</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.html">Messung</a></li>
-  <li><a name="l647">​</a>Messwerte:
+  <li>Messwerte:
 <a href="StructureDefinition-mii-pr-lungenfunktion-dlco.html">DLCO</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-dlcoc.html">DLCOc</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-kco.html">KCO</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-kcoc.html">KCOc</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-va.html">VA</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-hb.html">Hb</a>.</li>
+<a href="StructureDefinition-mii-pr-lungenfunktion-va.html">VA</a>.</li>
 </ul>
 
 <h3 id="provokationstest">Provokationstest</h3>
@@ -431,9 +419,10 @@ nach jeder Stufe gemessene FEV-1-Wert.</p>
 <ul>
   <li><a href="StructureDefinition-mii-pr-lungenfunktion-provokationstest.html">Befund</a> ·
 <a href="StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.html">Messung</a></li>
-  <li><a name="l684">​</a>Substanz und Gabe:
+  <li>Substanz und Gabe:
 <a href="StructureDefinition-mii-pr-lungenfunktion-methacholine.html">Methacholin</a>,
-<a href="StructureDefinition-mii-pr-lungenfunktion-dosis.html">Dosis</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.html">Dosis kumuliert</a>,
+<a href="StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.html">Dosis Schwellwert</a>,
 <a href="StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.html">Dosisgabe</a>.</li>
 </ul>
 
@@ -477,7 +466,7 @@ nach jeder Stufe gemessene FEV-1-Wert.</p>
           IG &copy; 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

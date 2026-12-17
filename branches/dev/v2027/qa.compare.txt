@@ -1,10 +1,10 @@
 MII_IG_Lungenfunktion : Validation Results
 =========================================
 
-err = 10, warn = 549, info = 8068, broken links = 14
+err = 7, warn = 549, info = 8068, broken links = 2
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
- Build Errors : 20 / 67 / 0
+ Build Errors : 5 / 67 / 0
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement : 0 / 7 / 95
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund : 0 / 0 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund : 0 / 0 / 2
@@ -223,24 +223,9 @@ WARNING: Unable to find ImplementationGuide.definition.resource.description for 
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-lungenfunktion-vc.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-lungenfunktion-sg-total.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Parameters/mii-param-lungenfunktion-manifest.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-ERROR: /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/output/de/changes.html: The page skips a heading level: <h4> 'Breaking Changes MÜSSEN berichtet und erläutert werden' follows <h2> 'Änderungshistorie', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/output/de/index.html: The page skips a heading level: <h5> 'Implementierende' follows <h3> 'Zielgruppe' (id=zielgruppe), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/div/p/a at Line 347, column 2: The link 'http://hl7.org/fhir/uv/ips/STU1/design.html#must-support' for "Regeln der IPS" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 372, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-gewicht.html' for "Gewicht" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 389, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-irv.html' for "RV" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 406, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-rvl.html' for "RVL" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 407, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html' for "RVL/TLC" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 428, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-hb.html' for "Hb" cannot be resolved
-ERROR: de/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 442, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-dosis.html' for "Dosis" cannot be resolved
-ERROR: /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/output/en/changes.html: The page skips a heading level: <h4> 'Breaking changes MUST be reported and explained' follows <h2> 'Changelog', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
+ERROR: de/profiles.html#/html/body/div/div/div/div/div/div/p/a at Line 335, column 2: The link 'http://hl7.org/fhir/uv/ips/STU1/design.html#must-support' for "Regeln der IPS" cannot be resolved
 ERROR: /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/output/en/index.html: The page skips a heading level: <h5> 'Implementers' follows <h3> 'Target audience' (id=target-audience), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/div/p/a at Line 368, column 2: The link 'http://hl7.org/fhir/uv/ips/STU1/design.html#must-support' for "IPS rules" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 393, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-gewicht.html' for "weight" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 410, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-irv.html' for "RV" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 428, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-rvl.html' for "RVL" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 429, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html' for "RVL/TLC" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 450, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-hb.html' for "Hb" cannot be resolved
-ERROR: en/profiles.html#/html/body/div/div/div/div/div/ul/li/a at Line 464, column 2: The link 'StructureDefinition-mii-pr-lungenfunktion-dosis.html' for "dose" cannot be resolved
+ERROR: en/profiles.html#/html/body/div/div/div/div/div/div/p/a at Line 356, column 2: The link 'http://hl7.org/fhir/uv/ips/STU1/design.html#must-support' for "IPS rules" cannot be resolved
 WARNING: 5: An HTML fragment from the set [expansion-params.xhtml, expansion-params.xhtml] is not included anywhere in the produced implementation guide
 
 

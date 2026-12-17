@@ -2,6 +2,8 @@
 
 ## Resource Profile: MII PR Lungenfunktion Dosis kumuliert 
 
+This Observation represents the administered dose of the provocation agent. It carries the cumulative dose.
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)

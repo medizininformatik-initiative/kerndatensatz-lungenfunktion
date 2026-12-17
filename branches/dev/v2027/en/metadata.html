@@ -341,29 +341,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!-- Default-language (English) page. Ported from kerndatensatz-basis
-     input/pagecontent/metadata.md (branch main) and reduced to what THIS
-     scaffold actually declares in sushi-config.yaml.
-     German mirror: input/translations/de/pagecontent/metadata.md — both files
-     must say the same thing.
-
-     This page is HAND-MAINTAINED. Nothing here is generated: the IG Publisher
-     renders the artifact pages, but it does not write this narrative. Whenever
-     sushi-config.yaml gains or loses a CRMI profile, an artifact-* extension or
-     a manifest parameter, update the tables below in BOTH languages. -->
-<!-- OPTIONAL-PAGE (0..1) — remove this marker when you KEEP the page; remove
-     the page per docs/optional-pages.md when you don't. The convention check
-     (M9) fails a release while this marker is present. -->
-
-<!-- **Optional page (0..1).** The KDS module menu lists this page as *optional* — keep it only when your module's profiles carry the metadata characteristics
- it documents (as, for example, the Base module does). Decide for your module:
- **keep** it — fill it in and delete this banner and the `OPTIONAL-PAGE`
- marker comment (in this file AND the German mirror) — or **remove** it,
- following the per-entry procedure in [`docs/optional-pages.md`](https://github.com/medizininformatik-initiative/kerndatensatz-lungenfunktion/blob/main/docs/optional-pages.md) of this
- repository. A release must not ship with this banner (convention check M9).
-{: .ig-highlight .ig-highlight-grey}-->
-
 <p>This page documents the computable metadata of the <strong>Lungenfunktion (Pulmonary Function)</strong> module.
 The metadata exists so that the artifacts of this guide can be discovered,
 evaluated, validated, cited, governed and reused — by people and by software
@@ -575,7 +552,7 @@ the shareable one.</p>
 is expressed as CRMI metadata.</p>
 
 <p>The module uses calendar versioning in the SemVer-compatible numeric form
-<code class="language-plaintext highlighter-rouge">YYYY.MINOR.PATCH[-label]</code>, currently <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>. The calendar year
+<code class="language-plaintext highlighter-rouge">YYYY.MINOR.PATCH[-label]</code>, currently <code class="language-plaintext highlighter-rouge">2027.0.0</code>. The calendar year
 serves as the CRMI <code class="language-plaintext highlighter-rouge">&lt;major&gt;</code> component; <code class="language-plaintext highlighter-rouge">MINOR</code> and <code class="language-plaintext highlighter-rouge">PATCH</code> keep their usual
 additive and corrective semantics. Stable versions can therefore be compared
 using the declared <code class="language-plaintext highlighter-rouge">semver</code> version algorithm. Labels carry pre-release or build
@@ -633,10 +610,6 @@ package pinning.</p>
 resource at <code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code> with the id
 <code class="language-plaintext highlighter-rouge">mii-param-lungenfunktion-manifest</code>, referenced from <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> via
 <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>, <code class="language-plaintext highlighter-rouge">path-expansion-params</code> and <code class="language-plaintext highlighter-rouge">pin-manifest</code>.</p>
-
-<!-- TODO:REVIEW (Gate A) The manifest pins SNOMED CT 20250701, whereas the
-     module's own alias in input/fsh/Aliase.fsh pins 20240701. See the note on
-     the Value Sets page. -->
 
 <h3 id="relationship-to-fair">Relationship to FAIR</h3>
 
@@ -847,7 +820,7 @@ metadata.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

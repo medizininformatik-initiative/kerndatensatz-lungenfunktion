@@ -308,31 +308,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#allgemeine-hinweise" id="markdown-toc-allgemeine-hinweise">Allgemeine Hinweise</a></li>
-  <li><a href="#fachliche-einordnung" id="markdown-toc-fachliche-einordnung">Fachliche Einordnung</a>    <ul>
-      <li><a href="#grundstruktur" id="markdown-toc-grundstruktur">Grundstruktur</a></li>
-      <li><a href="#funktionstests" id="markdown-toc-funktionstests">Funktionstests</a></li>
-      <li><a href="#status" id="markdown-toc-status">Status</a></li>
-    </ul>
-  </li>
-  <li><a href="#anwendungsszenarien" id="markdown-toc-anwendungsszenarien">Anwendungsszenarien</a>    <ul>
-      <li><a href="#erstdiagnostik-und-schweregradeinteilung-einer-copd" id="markdown-toc-erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</a></li>
-      <li><a href="#verlaufskontrolle-einer-interstitiellen-lungenerkrankung" id="markdown-toc-verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</a></li>
-      <li><a href="#broncho-provokationstestung-bei-asthmaverdacht" id="markdown-toc-broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</a></li>
-    </ul>
-  </li>
+  <li><a href="#fachliche-einordnung" id="markdown-toc-fachliche-einordnung">Fachliche Einordnung</a></li>
+  <li><a href="#grundstruktur" id="markdown-toc-grundstruktur">Grundstruktur</a></li>
+  <li><a href="#funktionstests" id="markdown-toc-funktionstests">Funktionstests</a></li>
+  <li><a href="#status" id="markdown-toc-status">Status</a></li>
+  <li><a href="#anwendungsszenarien" id="markdown-toc-anwendungsszenarien">Anwendungsszenarien</a></li>
+  <li><a href="#erstdiagnostik-und-schweregradeinteilung-einer-copd" id="markdown-toc-erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</a></li>
+  <li><a href="#verlaufskontrolle-einer-interstitiellen-lungenerkrankung" id="markdown-toc-verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</a></li>
+  <li><a href="#broncho-provokationstestung-bei-asthmaverdacht" id="markdown-toc-broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</a></li>
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  ANLEITUNG — deutsche Übersetzung der Quellseite input/pagecontent/guidance.md.
-  Inhalt migriert aus dem Guide-Baum mii-ig-lungenfunktion-de-v2026
-  (main@c2fe7fe): BeschreibungModul.page.md (Abschnitte Grundstruktur,
-  Funktionstests, Status) und
-  AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md
-  (Anwendungsszenarien). Migriert 2026-08-28.
--->
-
 <p>Dieser Abschnitt bündelt die fachliche Anleitung zur Umsetzung und Nutzung des
 Moduls <strong>Lungenfunktion</strong>.</p>
 
@@ -358,7 +344,7 @@ bislang kaum erschlossen. Das Modul ermöglicht die strukturierte Erfassung der
 zentralen diagnostischen Verfahren zusammen mit den Einflussfaktoren, die für
 eine differenzierte funktionelle Beurteilung erforderlich sind.</p>
 
-<h4 id="grundstruktur">Grundstruktur</h4>
+<h3 id="grundstruktur">Grundstruktur</h3>
 
 <p>Jede durchgeführte Untersuchung wird durch einen DiagnosticReport
 (Lungenfunktionstest) und eine zugehörige Procedure (Lungenfunktionsmessung)
@@ -376,22 +362,22 @@ sondern auch in ihrer Interpretation standortübergreifend vergleichbar.</p>
 durch anamnestische Informationen ergänzt, die als referenzierte Anamnesedaten
 eingebunden sind.</p>
 
-<h4 id="funktionstests">Funktionstests</h4>
+<h3 id="funktionstests">Funktionstests</h3>
 
 <p>Im Abschnitt Funktionstest ist explizit definiert, aus welchen Einzelmessungen
 sich die jeweiligen Verfahren zusammensetzen können. Berücksichtigt werden:</p>
 
 <ul>
-  <li><strong>Spirometrie</strong> — statische und dynamische Volumina (VC IN, FVC, VC MAX, IC,
-ERV, FEV 1, FIV 1), Flusswerte (PEF, FEF 25/50/75, MEF 25/50/75),
-Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC IN, FEV 1 % FVC /
-Tiffeneau-Index, FEV 1 % VC MAX).</li>
+  <li><strong>Spirometrie</strong> — statische und dynamische Volumina (VC, FVC, IC,
+ERV, FEV 1), Flusswerte (PEF, MEF 25/50/75),
+Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC, FEV 1 % FVC /
+Tiffeneau-Index).</li>
   <li><strong>Bodyplethysmographie</strong> — die spirometrischen Parameter zuzüglich der
 Widerstands- und Leitwertgrößen (R tot, sR tot, sR eff, sG tot) sowie der nur
-plethysmographisch bestimmbaren Volumina (FRCpleth, RV, TLC, RV % TLC).</li>
-  <li><strong>Diffusionsmessung im Single-Breath-Verfahren</strong> — DLCO_SB, KCO_SB, VA_SB und
-die Hb-korrigierten Werte (DLCOcSB, KCOcSB) sowie die im selben Manöver
-mitbestimmten Volumina (VIN_SB, TLC_SB, FRC_SB, ERV_SB, RV_SB, RV%TLC_SB).
+plethysmographisch bestimmbaren Volumina (FRC, RV, TLC, RV % TLC).</li>
+  <li><strong>Diffusionsmessung im Single-Breath-Verfahren</strong> — DLCO, KCO, VA und
+die Hb-korrigierten Werte (DLCOc, KCOc) sowie die im selben Manöver
+mitbestimmten Volumina (VC, TLC, FRC, ERV, RV, RV%TLC).
 Der Hämoglobinwert wird mitgeführt, da er für die Interpretation der
 Diffusionskapazität erforderlich ist.</li>
   <li><strong>Broncho-Provokationstestung</strong> — der Testverlauf wird stufenweise abgebildet
@@ -404,7 +390,7 @@ fehlende Reversibilität in einem einzelnen Test schließt ein Asthma jedoch
 nicht aus.</li>
 </ul>
 
-<h4 id="status">Status</h4>
+<h3 id="status">Status</h3>
 
 <p>Das Informationsmodell wurde mit dem Modul-3-Projekt CALM-QE und dem MII-Projekt
 SOMNOLINK sowie mit Blick auf die ISiK- und ICU-Spezifikationen abgestimmt. Es
@@ -414,7 +400,7 @@ inkrementellen Verfeinerungsprozess.</p>
 
 <h3 id="anwendungsszenarien">Anwendungsszenarien</h3>
 
-<h4 id="erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</h4>
+<h3 id="erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</h3>
 
 <p>Ein Patient mit langjähriger Raucheranamnese stellt sich mit Belastungsdyspnoe
 und chronischem Husten vor. Zur Abklärung wird eine Bodyplethysmographie
@@ -442,7 +428,7 @@ gesicherter COPD-Diagnose weisen einen FEV-1-Wert unter 50 % des Sollwerts
 auf?” lassen sich die benötigten Daten durch die FHIR-Implementierung ohne
 manuelle Befundsichtung auswerten.</p>
 
-<h4 id="verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</h4>
+<h3 id="verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</h3>
 
 <p>Bei einer Patientin mit bekannter Lungenfibrose wird halbjährlich eine
 Verlaufskontrolle mit Spirometrie und Diffusionsmessung im
@@ -462,7 +448,7 @@ dann, wenn zwischenzeitlich das Messplatzsystem gewechselt wurde. Damit werden
 Fragestellungen wie „Bei wie vielen Patientinnen und Patienten mit ILD ist die
 FVC innerhalb von zwölf Monaten um mehr als 10 % gefallen?” auswertbar.</p>
 
-<h4 id="broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</h4>
+<h3 id="broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</h3>
 
 <p>Eine Patientin berichtet über anfallsartige Atemnot bei körperlicher Belastung,
 zeigt in der Spirometrie jedoch einen unauffälligen Befund. Zur Abklärung einer
@@ -510,7 +496,7 @@ Fragestellungen nur durch manuelle Nachrecherche zu beantworten.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 

@@ -329,16 +329,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  VALUE SETS — English is the IG's default language; the CONTENT is a
-  translation of input/translations/de/pagecontent/value-sets.md, which carries
-  the migrated original text (guide tree mii-ig-lungenfunktion-de-v2026,
-  main@c2fe7fe: TechnischeImplementierung/Terminologien.page.md).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
-  M9 decision: page KEPT (32 value sets measured).
--->
-
 <p>This page describes the ValueSets of the <strong>Lungenfunktion (Pulmonary Function)</strong>
 module (naming convention <code class="language-plaintext highlighter-rouge">MII_VS_&lt;Module&gt;_&lt;Name&gt;</code>). The module defines 32
 ValueSets: 20 based on LOINC codes (<code class="language-plaintext highlighter-rouge">mii-vs-lufu-lnc-…</code>) for the measured
@@ -379,20 +369,6 @@ for Drugs and Medical Devices (BfArM).</p>
 <a href="http://unitsofmeasure.org">UCUM</a> (among others L, L/s, %, kPa/(L/s),
 mmol/(min·kPa)).</p>
 
-<!-- TODO:REVIEW (Gate B) The source page carries the author marker "//TODO"
-     and an empty section "Further code systems used". The UCUM paragraph above
-     is evidenced by the profiles (unit binding) but is NOT source text —
-     please confirm or replace. -->
-
-<div class="ig-highlight ig-highlight-grey">
-  <p><strong>SNOMED CT version pinning — to be clarified (Gate A).</strong> The module itself pins
-the SNOMED CT edition <strong>20240701</strong> in <code class="language-plaintext highlighter-rouge">input/fsh/Aliase.fsh</code>, whereas the module
-template’s expansion manifest
-(<code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code>) pins <strong>20250701</strong>. The
-migration carried both values over unchanged; which one applies is a domain
-decision.</p>
-</div>
-
 
 
 
@@ -421,7 +397,7 @@ decision.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 10:49:00 +0000">
+  <span title="2026-12-17 13:59:00 +0000">
     2026-12-17
   </span>
 
