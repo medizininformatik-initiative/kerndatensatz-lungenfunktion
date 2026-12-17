@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR Lungenfunktion Luftfeuchtigkeit 
 
-This Observation represents the measured air humidity in the patient’s environment.
+This Observation represents the measured air humidity in the patient's environment.
 
 **Usages:**
 

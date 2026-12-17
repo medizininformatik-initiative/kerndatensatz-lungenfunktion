@@ -4,7 +4,7 @@
 
 ### Introduction
 
-This specification describes the FHIR representation of the Core Dataset (CDS) module **Lungenfunktion (Pulmonary Function)** of the Medical Informatics Initiative (MII). It covers the module’s use cases and the associated FHIR profiles and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
+This specification describes the FHIR representation of the Core Dataset (CDS) module **Lungenfunktion (Pulmonary Function)** of the Medical Informatics Initiative (MII). It covers the module's use cases and the associated FHIR profiles and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
 
 The Pulmonary Function module covers measurements and the classification of pulmonary function tests. It is part of the extension modules of the Core Dataset. Pulmonary function diagnostics is the central instrument for detecting, classifying and monitoring ventilation and gas exchange disorders; the module supports clinical decision-making in particular for chronic obstructive pulmonary diseases (e.g. COPD, bronchial asthma) and interstitial lung diseases, as well as in preoperative risk assessment and in occupational medicine. A detailed domain introduction is given under [Guidance](guidance.md).
 

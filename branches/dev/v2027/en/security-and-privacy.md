@@ -14,7 +14,7 @@ How data leaving a Data Integration Center is de-identified in practice is speci
 
 ### 3. Module-specific aspects
 
-This is the module’s own contribution: the security and privacy properties that follow from the **kind of data this module carries**.
+This is the module's own contribution: the security and privacy properties that follow from the **kind of data this module carries**.
 
 Beyond the overarching framework above — the overarching data protection concept, the Broad Consent it rests on, and DIMP — the measured values carried by this module (volumes, flows, resistances and their predicted values) raise no security or privacy aspects beyond those of health data in general.
 

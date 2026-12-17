@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR Lungenfunktion Lufttemperatur 
 
-This Observation represents the measured air temperature in the patient’s environment.
+This Observation represents the measured air temperature in the patient's environment.
 
 **Usages:**
 

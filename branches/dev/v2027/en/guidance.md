@@ -6,7 +6,7 @@ This section collects the domain guidance for implementing and using the **Lunge
 
 ### General Implementation Guidance
 
-* **[Datasets and Descriptions](logical-models.md)** — the module’s data elements, described as a logical model.
+* **[Datasets and Descriptions](logical-models.md)** — the module's data elements, described as a logical model.
 * **[UML Diagrams](uml-diagrams.md)** — visual representation of the information model and its relationships.
 * **[Guidance for Implementers](implementer-guidance.md)** — relationships to the other KDS modules, delimitation and references.
 
@@ -46,7 +46,7 @@ The examination is documented as a pulmonary function test (DiagnosticReport) wi
 
 Since the FEV 1 value increases by less than 12 % or 200 ml after bronchodilation and the Tiffeneau index remains below the lower limit of normal, a not fully reversible obstruction is reported. The resulting diagnosis is linked via the DIAGNOSE module.
 
-For a research question such as “How many patients with a confirmed COPD diagnosis have an FEV 1 value below 50 % of predicted?”, the required data can be evaluated through the FHIR implementation without manual review of reports.
+For a research question such as "How many patients with a confirmed COPD diagnosis have an FEV 1 value below 50 % of predicted?", the required data can be evaluated through the FHIR implementation without manual review of reports.
 
 #### Follow-up of an interstitial lung disease
 
@@ -54,7 +54,7 @@ For a patient with known pulmonary fibrosis, a follow-up examination with spirom
 
 Because the diffusing capacity depends on haemoglobin, the Hb value determined at about the same time is referenced from the LABOR module and the corrected value (DLCOcSB) is carried along. Without this reference, a decline in diffusing capacity could not be distinguished from anaemia that developed in the meantime.
 
-Each examination is documented as its own pulmonary function test and assigned to the respective contact via the FALL module. Thanks to the uniform coding of the parameters and the consistent recording of predicted value and z-score, the course can be compared over years and across site boundaries — even if the measuring workstation was replaced in the meantime. This makes questions such as “In how many patients with ILD did the FVC fall by more than 10 % within twelve months?” evaluable.
+Each examination is documented as its own pulmonary function test and assigned to the respective contact via the FALL module. Thanks to the uniform coding of the parameters and the consistent recording of predicted value and z-score, the course can be compared over years and across site boundaries — even if the measuring workstation was replaced in the meantime. This makes questions such as "In how many patients with ILD did the FVC fall by more than 10 % within twelve months?" evaluable.
 
 #### Bronchial provocation testing for suspected asthma
 

@@ -42,7 +42,7 @@ The following CRMI-related metadata is set in [`sushi-config.yaml`](https://gith
 | [Artifact Usage](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-usage.html) | Publishing; implementation | `ImplementationGuide.extension` | States how the artifact is to be used within the MII core dataset specification. |
 | [Artifact Topic](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-topic.html) | Publishing; distribution | `ImplementationGuide.extension`, coded with the NCI Thesaurus | Adds high-level content topics for filtering, searching and grouping. |
 | [Artifact Version Algorithm](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionAlgorithm.html) | Artifact conventions; versioning | `ImplementationGuide.extension`(`semver`) | Declares how versions are compared to determine which is more current. |
-| [Artifact Version Policy](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionPolicy.html) | Artifact lifecycle; versioning | `ImplementationGuide.extension`(`package`) | Declares that artifact versions are managed with the package version — a release can bump an artifact’s version even when its content did not change. |
+| [Artifact Version Policy](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionPolicy.html) | Artifact lifecycle; versioning | `ImplementationGuide.extension`(`package`) | Declares that artifact versions are managed with the package version — a release can bump an artifact's version even when its content did not change. |
 | [Package Source](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-package-source.html) | Version manifest; packaging; distribution | `ImplementationGuide.extension`(packageId, version, uri) | Declares the package in which an artifact is defined, so evaluation environments resolve namespaces and dependencies in the intended scope. |
 | [Resource Approval Date](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html) | Artifact lifecycle; publishing; governance | `ImplementationGuide.extension`(`2026-08-28`) | Records the date on which the publisher officially approved the content for use. |
 | [Resource Effective Period](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-effectivePeriod.html) | Artifact lifecycle; publishing; implementation | `ImplementationGuide.extension`(start`2026`) | Records the period during which the content is planned to be, or has been, effective. |
@@ -53,7 +53,7 @@ Not enabled in this scaffold, but prepared as commented blocks in `sushi-config.
 * [Artifact Related Artifact](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html) — a literature citation for the module.
 * [CQF Expansion Parameters](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html) together with a [CRMI Manifest Parameters](https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html) resource and the `path-expansion-params` / `pin-manifest` parameters.
 
-The CRMI profiles above are claimed by the **ImplementationGuide resource** of this module. Its own StructureDefinitions, ValueSets and the CapabilityStatement do **not** yet claim the CRMI shareable/publishable profiles: the module carries its own rule set library (`input/fsh/rulesets/`), and applying the template’s `crmi.fsh` to the module’s artifacts would change them — a decision for the module authors, not for the migration.
+The CRMI profiles above are claimed by the **ImplementationGuide resource** of this module. Its own StructureDefinitions, ValueSets and the CapabilityStatement do **not** yet claim the CRMI shareable/publishable profiles: the module carries its own rule set library (`input/fsh/rulesets/`), and applying the template's `crmi.fsh` to the module's artifacts would change them — a decision for the module authors, not for the migration.
 
 #### CodeSystem supplements
 
@@ -110,7 +110,7 @@ The example instances shipped with this guide demonstrate FAIR-relevant FHIR str
 | R1 | RDA-R1-01M | A plurality of accurate, relevant attributes is provided | CRMI profiles,`purpose`,`artifact-usage`,`artifact-topic`,`resource-approvalDate`,`resource-effectivePeriod`,`artifact-versionPolicy`,`package-source`and contributors. |
 | R1.1 | RDA-R1.1-01M | Metadata includes licence information | The guide-level`license: CC-BY-4.0`, the copyright notice and the package metadata. Reuse conditions for production clinical data must come from the data providers. |
 | R1.3 | RDA-R1.3-01M | Metadata complies with a community standard | FHIR R4, the CRMI profiles, the KDS publication conventions and canonical resource metadata. |
-| R1.3 | RDA-R1.3-01D | Data complies with a community standard | The examples declare this module’s profiles. In production, conformance must be validated against the profiles, bindings and CapabilityStatement expectations. |
+| R1.3 | RDA-R1.3-01D | Data complies with a community standard | The examples declare this module's profiles. In production, conformance must be validated against the profiles, bindings and CapabilityStatement expectations. |
 | R1.3 | RDA-R1.3-02M | Metadata is machine-understandable per a community standard | CRMI-conformant FHIR metadata as JSON/XML and as a FHIR package in the NPM package format used by the IG Publisher ecosystem. |
 
 The table lists the indicators of priority **Essential**; the complete self-assessment including the **Important** and **Useful** indicators is not part of this release.
@@ -120,7 +120,7 @@ The table lists the indicators of priority **Essential**; the complete self-asse
 Implementers can use this metadata to:
 
 * verify that an artifact belongs to the expected package and version,
-* recognise an artifact’s governance state from approval date, contributors, reviewers and endorsers,
+* recognise an artifact's governance state from approval date, contributors, reviewers and endorsers,
 * understand the intended use through `purpose` and `artifact-usage`,
 * discover artifacts by topic and resource category,
 * reproduce terminology expansion and canonical pinning decisions,

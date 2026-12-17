@@ -329,18 +329,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#general-implementation-guidance" id="markdown-toc-general-implementation-guidance">General Implementation Guidance</a></li>
-  <li><a href="#domain-context" id="markdown-toc-domain-context">Domain context</a>    <ul>
-      <li><a href="#basic-structure" id="markdown-toc-basic-structure">Basic structure</a></li>
-      <li><a href="#function-tests" id="markdown-toc-function-tests">Function tests</a></li>
-      <li><a href="#status" id="markdown-toc-status">Status</a></li>
-    </ul>
-  </li>
-  <li><a href="#application-scenarios" id="markdown-toc-application-scenarios">Application scenarios</a>    <ul>
-      <li><a href="#initial-diagnosis-and-severity-classification-of-copd" id="markdown-toc-initial-diagnosis-and-severity-classification-of-copd">Initial diagnosis and severity classification of COPD</a></li>
-      <li><a href="#follow-up-of-an-interstitial-lung-disease" id="markdown-toc-follow-up-of-an-interstitial-lung-disease">Follow-up of an interstitial lung disease</a></li>
-      <li><a href="#bronchial-provocation-testing-for-suspected-asthma" id="markdown-toc-bronchial-provocation-testing-for-suspected-asthma">Bronchial provocation testing for suspected asthma</a></li>
-    </ul>
-  </li>
+  <li><a href="#domain-context" id="markdown-toc-domain-context">Domain context</a></li>
+  <li><a href="#application-scenarios" id="markdown-toc-application-scenarios">Application scenarios</a></li>
 </ul>
 
 </div>
@@ -350,7 +340,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h3 id="general-implementation-guidance">General Implementation Guidance</h3>
 
 <ul>
-  <li><strong><a href="logical-models.html">Datasets and Descriptions</a></strong> — the module’s data
+  <li><strong><a href="logical-models.html">Datasets and Descriptions</a></strong> — the module's data
 elements, described as a logical model.</li>
   <li><strong><a href="uml-diagrams.html">UML Diagrams</a></strong> — visual representation of the
 information model and its relationships.</li>
@@ -446,8 +436,8 @@ bronchodilation and the Tiffeneau index remains below the lower limit of normal,
 a not fully reversible obstruction is reported. The resulting diagnosis is
 linked via the DIAGNOSE module.</p>
 
-<p>For a research question such as “How many patients with a confirmed COPD
-diagnosis have an FEV 1 value below 50 % of predicted?”, the required data can
+<p>For a research question such as "How many patients with a confirmed COPD
+diagnosis have an FEV 1 value below 50 % of predicted?", the required data can
 be evaluated through the FHIR implementation without manual review of reports.</p>
 
 <h4 id="follow-up-of-an-interstitial-lung-disease">Follow-up of an interstitial lung disease</h4>
@@ -467,8 +457,8 @@ to the respective contact via the FALL module. Thanks to the uniform coding of
 the parameters and the consistent recording of predicted value and z-score, the
 course can be compared over years and across site boundaries — even if the
 measuring workstation was replaced in the meantime. This makes questions such as
-“In how many patients with ILD did the FVC fall by more than 10 % within twelve
-months?” evaluable.</p>
+"In how many patients with ILD did the FVC fall by more than 10 % within twelve
+months?" evaluable.</p>
 
 <h4 id="bronchial-provocation-testing-for-suspected-asthma">Bronchial provocation testing for suspected asthma</h4>
 
@@ -517,7 +507,7 @@ answered by manual research.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 13:59:00 +0000">
+  <span title="2026-12-17 15:02:00 +0000">
     2026-12-17
   </span>
 
