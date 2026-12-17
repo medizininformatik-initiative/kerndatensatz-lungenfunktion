@@ -1,6 +1,12 @@
 {
+  "_note" : [
+    "ImplementationGuide.definition.parameter.code: the IG Publisher parameters (copyrightyear, path-expansion-params, ...) are not in the R4 value set guide-parameter-code, which binds the code as required; every IG built with the IG Publisher has them. The validator reports them as Terminology_TX_NoValid_16 or as UNABLE_TO_INFER_CODESYSTEM.",
+    "Unknown_Code_in_Version: the HL7 Java validator looks the code 'package' of artifact-version-policy-codes (CRMI version policy in sushi-config.yaml) up in the package version of the extensions package that defines the extension, not in a version of the CodeSystem. Suppressed only on that extension of the ImplementationGuide."
+  ],
   "suppress" : [
     "Terminology_TX_NoValid_16@ImplementationGuide.definition.parameter.code",
+    "UNABLE_TO_INFER_CODESYSTEM@ImplementationGuide.definition.parameter.code",
+    "Unknown_Code_in_Version@ImplementationGuide.extension.value.ofType(CodeableConcept).coding.code",
     "MSG_DRAFT",
     "TERMINOLOGY_TX_WARNING@StructureDefinition.*",
     "http://hl7.org/fhir/StructureDefinition/DomainResource#dom-6",
