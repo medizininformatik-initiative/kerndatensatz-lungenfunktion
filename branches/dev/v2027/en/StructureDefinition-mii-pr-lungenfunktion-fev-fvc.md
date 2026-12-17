@@ -268,38 +268,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       }]
     },
     {
-      "id" : "Observation.component",
-      "path" : "Observation.component",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "code"
-        }],
-        "description" : "Slicing for predicted, percentPredicted and z-score components.",
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
       "id" : "Observation.component:predicted",
       "path" : "Observation.component",
       "sliceName" : "predicted"
     },
     {
       "id" : "Observation.component:predicted.code",
-      "path" : "Observation.component.code",
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fev-fvc"
-      }
-    },
-    {
-      "id" : "Observation.component:percentPredicted",
-      "path" : "Observation.component",
-      "sliceName" : "percentPredicted"
-    },
-    {
-      "id" : "Observation.component:percentPredicted.code",
       "path" : "Observation.component.code",
       "binding" : {
         "strength" : "required",

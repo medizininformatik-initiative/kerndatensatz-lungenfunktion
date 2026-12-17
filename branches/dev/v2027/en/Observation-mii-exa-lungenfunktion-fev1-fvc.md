@@ -44,8 +44,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
 
 > **component****code**: Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)**value**: 105 % (Details: UCUM code% = '%')
 
-> **component****code**: Forced expiratory volume in one second/Forced vital capacity percent (observable entity)**value**: 79.9 % (Details: UCUM code% = '%')
-
 
 
 ## Resource Content
@@ -132,20 +130,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
     },
     "valueQuantity" : {
       "value" : 105,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "313222007",
-        "display" : "Forced expiratory volume in one second/Forced vital capacity percent (observable entity)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 79.9,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
     }

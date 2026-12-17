@@ -1321,8 +1321,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "id" : "Observation.component",
       "path" : "Observation.component",
       "slicing" : {
-        "description" : "Slicing for predicted, percentPredicted and z-score components.",
-        "ordered" : false,
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "value.ofType(Quantity).system"
+        },
+        {
+          "type" : "value",
+          "path" : "value.ofType(Quantity).code"
+        }],
         "rules" : "open"
       },
       "short" : "Bestandteile",
@@ -1459,91 +1465,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     },
     {
       "id" : "Observation.component:predicted.value[x].code",
-      "path" : "Observation.component.value[x].code",
-      "patternCode" : "%"
-    },
-    {
-      "id" : "Observation.component:percentPredicted",
-      "path" : "Observation.component",
-      "sliceName" : "percentPredicted",
-      "short" : "Verhältnis",
-      "_short" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Verhältnis"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en-US"
-          },
-          {
-            "url" : "content",
-            "valueString" : "ratio"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "definition" : "Verhältnis von Messwert zu vorhergesagtem Ergebnis",
-      "_definition" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Verhältnis von Messwert zu vorhergesagtem Ergebnis"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en-US"
-          },
-          {
-            "url" : "content",
-            "valueString" : "ratio of measured value to prediction"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "min" : 0,
-      "max" : "1",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.component:percentPredicted.code",
-      "path" : "Observation.component.code",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x]",
-      "path" : "Observation.component.value[x]",
-      "type" : [{
-        "code" : "Quantity"
-      }]
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x].unit",
-      "path" : "Observation.component.value[x].unit",
-      "patternString" : "%"
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x].system",
-      "path" : "Observation.component.value[x].system",
-      "patternUri" : "http://unitsofmeasure.org"
-    },
-    {
-      "id" : "Observation.component:percentPredicted.value[x].code",
       "path" : "Observation.component.value[x].code",
       "patternCode" : "%"
     },

@@ -297,19 +297,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       }
     },
     {
-      "id" : "Observation.component",
-      "path" : "Observation.component",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "code"
-        }],
-        "description" : "Slicing for predicted, percentPredicted and z-score components.",
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
       "id" : "Observation.component:predicted",
       "path" : "Observation.component",
       "sliceName" : "predicted"
