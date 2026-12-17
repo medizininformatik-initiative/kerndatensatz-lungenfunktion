@@ -1321,14 +1321,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "id" : "Observation.component",
       "path" : "Observation.component",
       "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "value.ofType(Quantity).system"
-        },
-        {
-          "type" : "value",
-          "path" : "value.ofType(Quantity).code"
-        }],
         "rules" : "open"
       },
       "short" : "Bestandteile",

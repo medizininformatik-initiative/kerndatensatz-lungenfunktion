@@ -297,6 +297,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       }
     },
     {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "code"
+        }],
+        "rules" : "open"
+      }
+    },
+    {
       "id" : "Observation.component:predicted",
       "path" : "Observation.component",
       "sliceName" : "predicted"

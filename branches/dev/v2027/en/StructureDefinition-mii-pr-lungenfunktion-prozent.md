@@ -1281,14 +1281,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "id" : "Observation.component",
       "path" : "Observation.component",
       "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "value.ofType(Quantity).system"
-        },
-        {
-          "type" : "value",
-          "path" : "value.ofType(Quantity).code"
-        }],
         "rules" : "open"
       },
       "short" : "Bestandteile",

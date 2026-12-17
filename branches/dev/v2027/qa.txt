@@ -1,9 +1,9 @@
 MII_IG_Lungenfunktion : Validation Results
 =========================================
 
-err = 12, warn = 584, info = 8114, broken links = 14
-IG Publisher Version: 3.0.7 Out of date - current version is null
-Generated Wed Dec 16 15:57:51 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
+err = 16, warn = 584, info = 8112, broken links = 14
+IG Publisher Version: 3.0.7 Out of date - current version is 3.0.11
+Generated Thu Dec 17 08:24:51 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
  Build Errors : 20 / 67 / 0
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement : 0 / 7 / 95
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund : 0 / 0 / 4
@@ -26,7 +26,7 @@ Generated Wed Dec 16 15:57:51 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-erv : 0 / 2 / 4
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1 : 0 / 2 / 6
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-b : 0 / 2 / 3
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-fvc : 1 / 2 / 5
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-fvc : 2 / 2 / 4
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-p3 : 0 / 2 / 3
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-p4 : 0 / 2 / 3
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-p5 : 0 / 2 / 3
@@ -56,7 +56,7 @@ Generated Wed Dec 16 15:57:51 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-r-p4 : 0 / 3 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-r-p5 : 0 / 3 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-rv : 0 / 2 / 6
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-rv-tlc : 1 / 2 / 5
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-rv-tlc : 2 / 2 / 4
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-sg-total : 0 / 3 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-sr-eff : 0 / 4 / 3
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/Observation-mii-exa-lungenfunktion-sr-total : 0 / 3 / 3
@@ -103,7 +103,7 @@ Generated Wed Dec 16 15:57:51 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-pef : 0 / 1 / 169
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-provokationstest : 0 / 1 / 101
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung : 0 / 2 / 178
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-prozent : 0 / 5 / 194
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-prozent : 2 / 5 / 194
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r : 0 / 1 / 166
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r-effektiv : 0 / 1 / 166
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/StructureDefinition-mii-pr-lungenfunktion-r-spezifisch : 0 / 1 / 166
@@ -448,7 +448,7 @@ ERROR: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.definition
 ERROR: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.definition.extension[25].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
 ERROR: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.definition.extension[25].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
 WARNING: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
-WARNING: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot released on 2026-09-11, but the most recent appropriate version is 2026.0.1. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot released on 2026-09-11, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.dependsOn[3]: The canonical URL http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.laborbefund doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.dependsOn[4]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
 INFORMATION: ImplementationGuide/mii-ig-lungenfunktion: ImplementationGuide.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -590,8 +590,8 @@ WARNING: Observation/mii-exa-lungenfunktion-fev1-b: Observation: Best Practice R
 
 
 == fsh-generated/resources/Observation-mii-exa-lungenfunktion-fev1-fvc.json ==
-ERROR: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.component[1]: Profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc|2027.0.0, Element matches more than one slice - predicted, percentPredicted
-INFORMATION: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.component[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.component[0]: Slicing cannot be evaluated: Could not match discriminator (code) for slice Observation.component:percentPredicted in profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc|2027.0.0 - the discriminator [code] does not have fixed value, binding or existence assertions
+ERROR: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.component[1]: Slicing cannot be evaluated: Could not match discriminator (code) for slice Observation.component:percentPredicted in profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc|2027.0.0 - the discriminator [code] does not have fixed value, binding or existence assertions
 INFORMATION: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.referenceRange[0].low: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Observation/mii-exa-lungenfunktion-fev1-fvc: Observation.component[1].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
@@ -839,8 +839,8 @@ WARNING: Observation/mii-exa-lungenfunktion-rv: Observation: Best Practice Recom
 
 
 == fsh-generated/resources/Observation-mii-exa-lungenfunktion-rv-tlc.json ==
-ERROR: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.component[1]: Profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc|2027.0.0, Element matches more than one slice - predicted, percentPredicted
-INFORMATION: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.component[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.component[0]: Slicing cannot be evaluated: Could not match discriminator (code) for slice Observation.component:percentPredicted in profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc|2027.0.0 - the discriminator [code] does not have fixed value, binding or existence assertions
+ERROR: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.component[1]: Slicing cannot be evaluated: Could not match discriminator (code) for slice Observation.component:percentPredicted in profile https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc|2027.0.0 - the discriminator [code] does not have fixed value, binding or existence assertions
 INFORMATION: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.referenceRange[0].low: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Observation/mii-exa-lungenfunktion-rv-tlc: Observation.component[1].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
@@ -3824,7 +3824,7 @@ INFORMATION: StructureDefinition.differential.element[1].binding.valueSet: Pinne
 INFORMATION: StructureDefinition.differential.element[2].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev-fvc to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[3].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[3].type[0].targetProfile[1]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[5].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fev-fvc to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[6].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-fev-fvc to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-fev-fvc: StructureDefinition.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-fev-fvc: StructureDefinition.extension[6].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-lungenfunktion-fev-fvc: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
@@ -6425,6 +6425,8 @@ WARNING: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.extension[8].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+ERROR: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[87].slicing: Constraint failed: eld-1: 'If there are no discriminators, there must be a definition (discriminator.exists() or description.exists())' at Observation.component
+ERROR: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.differential.element[36].slicing: Constraint failed: eld-1: 'If there are no discriminators, there must be a definition (discriminator.exists() or description.exists())' at Observation.component
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.differential.element[10].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[24].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-prozent: StructureDefinition.snapshot.element[29].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
@@ -7273,7 +7275,7 @@ INFORMATION: StructureDefinition.snapshot.element[134].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[135].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[136].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.differential.element[2].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-rv-tlc to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-rv-tlc to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[5].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-rv-tlc to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-rv-tlc: StructureDefinition.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: StructureDefinition/mii-pr-lungenfunktion-rv-tlc: StructureDefinition.extension[6].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-lungenfunktion-rv-tlc: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
