@@ -221,21 +221,6 @@
         }
       },
       {
-        "id": "Observation.component",
-        "path": "Observation.component",
-        "slicing": {
-          "rules": "open",
-          "ordered": false,
-          "description": "Slicing for predicted, percentPredicted and z-score components.",
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "code"
-            }
-          ]
-        }
-      },
-      {
         "id": "Observation.component:predicted",
         "path": "Observation.component",
         "sliceName": "predicted"
