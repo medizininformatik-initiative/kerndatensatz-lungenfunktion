@@ -16,7 +16,9 @@ Description: "Dieses Beobachtung beschreibt den prozentualen Anteil des Residual
 * insert LicenseCodeableCCBY40
 //Profile
 * code.coding[loinc] from MII_VS_Lufu_LNC_RV_TLC
-* code.coding[sct] = $sct-no-ver#1366666000 "Residual volume/total lung capacity ratio (observable entity)" 
+* code.coding[sct] = $sct-no-ver#1366666000 "Residual volume/total lung capacity ratio (observable entity)"
+* component ^slicing.discriminator[0].type = #value
+* component ^slicing.discriminator[0].path = "code"
 //* component[predicted].code.coding[sct] = $sct-no-ver#TODO
 * component[predicted].code from MII_VS_Lufu_LNC_RV_TLC
 //* component[percentPredicted].code.coding[sct] = $sct-no-ver#TODO

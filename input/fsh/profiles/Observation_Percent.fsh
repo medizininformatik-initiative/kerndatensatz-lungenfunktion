@@ -69,10 +69,10 @@ Description: "Dieses Beobachtung beschreibt einen prozentualen Anteil."
 * hasMember only Reference(Observation)
 * derivedFrom MS
 * component MS
-* component ^slicing.discriminator[0].type = #value
-* component ^slicing.discriminator[0].path = "value.ofType(Quantity).system"
-* component ^slicing.discriminator[1].type = #value
-* component ^slicing.discriminator[1].path = "value.ofType(Quantity).code"
+//* component ^slicing.discriminator[0].type = #value
+//* component ^slicing.discriminator[0].path = "value.ofType(Quantity).system"
+//* component ^slicing.discriminator[1].type = #value
+//* component ^slicing.discriminator[1].path = "value.ofType(Quantity).code"
 * component ^slicing.rules = #open
 * component contains
     predicted 0..1 MS and
