@@ -29,9 +29,9 @@ ausführliche fachliche Einordnung steht unter
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-12-19    |
+| Datum            | 2026-12-18    |
 | Version          | 2027.0.0      |
-| Status           | Ballot        |
+| Status           | aktiv         |
 | Realm            | DE            |
 
 ### Zielgruppe

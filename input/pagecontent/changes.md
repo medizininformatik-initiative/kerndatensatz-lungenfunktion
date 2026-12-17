@@ -72,13 +72,16 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 ---
 #### Version 2027.0.0
 
-**Datum:** 2026-12-19
+**Datum:** 2026-12-18
 
 **Changed:** **Breaking** "/ext/" deleted from URLs
 **Changed:** **Breaking** CPS-URL changed for namingconventions
 **Changed:** **Breaking** Hb-Profile from CDS Labor
 **Changed:** **Breaking** Typo in URL of Observation_RV_TLC
 **Changed:** **Breaking** LM-URL changed for namingconventions
+**Changed:** **Breaking** Doserepresentation divided into two profiles
+**Changed:** **Breaking** Deleted Slicing "percentPredicted" in Percentprofiles
+**Changed:** No restrictions in Observation.partOf
 **Fixed:** URL searchparameters
 **Fixed:** IDs in examples
 **Fixed:** examples suited to profiles
@@ -88,10 +91,15 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 **Fixed:** Slicing-system changed to SNOMED CT without versioning
 **Fixed:** Slicing-rules fixed for Validierung
 **Fixed:** Slicing-pattern changed to "isActive" for Methacholine Medication
-**Fixed:** Typo in Provokationprocedure.code
+**Fixed:** Slicing-pattern in every Observation.component
+**Fixde:** Slicing-pattern in Observation.code
+**Fixed:** Typo in provocationprocedure.code
 **Fixed:** added experimental-Tag in profiles
+**Fixed:** Mapping in LogicalModel
+**Fixed:** Codes in Examples
 **Added:** added CRMI to all ressources
 **Added:** VS SCT Findings expanded with respiratory measurements
+**Added:** BF-Example to bodyplethysmography report
 **Removed:** ValueSet for DiagnosticReport.code for to less codes
 **Removed:** all TODO-codes from profiles and examples
 

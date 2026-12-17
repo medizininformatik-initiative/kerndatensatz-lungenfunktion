@@ -80,28 +80,36 @@ werden können.</p>
 ---
 #### Version 2027.0.0
 
-**Datum:** 2026-12-19
+**Datum:** 2026-12-18
 
-**Geändert:** **Breaking** "/ext/" aus den URLs entfernt
-**Geändert:** **Breaking** CPS-URL an Namenskonventionen angepasst
-**Geändert:** **Breaking** Hb-Profil aus KDS Labor bezogen
-**Geändert:** **Breaking** Tippfehler in URL Observation_RV_TLC
-**Geändert:** **Breaking** LM-URL an Namensconventionen angepasst
-**Behoben:** URL Suchparameter korrigiert
-**Behoben:** IDs in Beispielen korrigiert
-**Behoben:** Beispiele an Änderungen der Profile angepasst
-**Behoben:** Lizenz in Umgebungsvariablen eingefügt 
-**Behoben:** Tippfehler im ValueSet SCT Procedure
-**Behoben:** UCUM Einheiten ausgebessert in BF, sG und Hb
-**Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
-**Behoben:** Slicing-Regeln angepasst für Validierung
-**Behoben:** Slicing-Muster angepasst auf "isActive" für Methacholin Medikation
-**Behoben:** Tippfehler in Provokationmessung.code
-**Behoben:** experimental-Tag in Profile eingefügt
-**Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt
-**Hinzugefügt:** VS SCT Findings um Atemswegsmessungen ergänzt
-**Entfernt:** ValueSet für DiagnosticReport.code aufgrund nicht ausreichender Codeanzahl entfernt
-**Entfernt:** Alle TODO-Codes entfernt aus Profilen und Beispielen
+**Geändert** **Breaking** "/ext/" aus URLs entfernt
+**Geändert** **Breaking** CPS-URL an Namenskonventionen angepasst
+**Geändert** **Breaking** Hb-Profil aus dem KDS Labor
+**Geändert** **Breaking** Typo in der URL von Observation_RV_TLC
+**Geändert** **Breaking** LM-URL an Namenskonventionen angepasst
+**Geändert** **Breaking** Dosisrepresentation auf zwei Profile aufgeteilt
+**Geändert** **Breaking** Slicing "percentPredicted" in Prozentrofilen gelöscht
+**Geändert** Keine Einschränkung von Observation.partOf
+**Behoben** URL Suchparameter
+**Behoben** IDs in Beispielen
+**Behoben** Beispiele passend zu Profilen
+**Behoben** Lizenz in Umgebungsvariablen eingefügt 
+**Behoben** Typo in ValueSet SCT Procedure
+**Behoben** UCUM Einheiten in BF, sG und Hb
+**Behoben** Slicing-system zu SNOMED CT ohne Version geändert
+**Behoben** Slicing-rules angepasst für Validierung
+**Behoben** Slicing-pattern geändert auf "isActive" in Methacholine Medication
+**Behoben** Slicing-pattern in jeder Observation.component angepasst
+**Behoben** Slicing-pattern in jeder Observation.code angepasst
+**Behoben** Typo in Provocationsmessung.code
+**Behoben** experimental-Tag in Profilen hinzugefügt
+**Behoben** Mapping im LogicalModel angepasst
+**Behoben** Codes in Beispielen angepasst
+**Hinzugefügt** CRMI zu allen Ressourcen hinzugefügt
+**Hinzugefügt** VS SCT Findings um Respiratorische Messungen ergänzt
+**Hinzugefügt** BF-Beispiel in Bodyplethysmographiebefund eingefügt
+**Entfernt** ValueSet für DiagnosticReport.code aufgrund fehlender Codeentfernt
+**Entfernt** alle TODO-codes aus Profilen und Beispielen entfernt
 
 #### Version 2027.0.0-ballot.1
 
