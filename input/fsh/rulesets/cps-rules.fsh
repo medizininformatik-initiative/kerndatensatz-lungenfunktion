@@ -17,12 +17,6 @@ RuleSet: Profile (profile)
 //* rest.resource[=].profile[=].extension[0].url = $exp
 //* rest.resource[=].profile[=].extension[0].valueCode = {expectation}
 
-RuleSet: SupportProfile (profile, expectation)
-// This rule set must follow a SupportResource rule set, and applies to that resource.
-* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0-ballot.1"
-* rest.resource[=].supportedProfile[=].extension[0].url = $exp
-* rest.resource[=].supportedProfile[=].extension[0].valueCode = {expectation}
-
 RuleSet: SupportInteraction (interaction, expectation)
 // This rule set must follow a SupportResource rule set, and applies to that resource.
 * rest.resource[=].interaction[+].code = {interaction}
