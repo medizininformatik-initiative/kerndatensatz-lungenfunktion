@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion KCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion KCOc**
+# MII Example Lungenfunktion KCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion KCOc
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md)
+Profil: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md)
 
 **partOf**: [Procedure Carbon monoxide diffusing capacity measurement (procedure)](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 
@@ -20,7 +16,7 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
 
 **category**: Procedure
 
-**code**: Diffusion capacity/Alveolar volume
+**code**: Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -41,14 +37,14 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
 
 **derivedFrom**: 
 
-* [Observation Diffusion capacity.carbon monoxide](Observation-mii-exa-lungenfunktion-dlcoc.md)
+* [Observation Diffusion capacity.carbon monoxide adjusted for hemoglobin](Observation-mii-exa-lungenfunktion-dlcoc.md)
 * [Observation Alveolar volume (observable entity)](Observation-mii-exa-lungenfunktion-va.md)
+
+> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
 
 > **component****code**: Diffusion capacity/Alveolar volume Predicted**value**: 1.52 mmol/(min.kPa.L) (Details: UCUM codemmol/(min.kPa.L) = 'mmol/(min.kPa.L)')
 
 > **component****code**: (Diffusion capacity/Alveolar volume)/predicted**value**: 112 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
 
 
 
@@ -59,7 +55,7 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-kcoc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -74,8 +70,8 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "19916-6",
-      "display" : "Diffusion capacity/Alveolar volume"
+      "code" : "69578-3",
+      "display" : "Diffusion capacity.carbon monoxide/Alveolar volume adjusted for hemoglobin"
     }]
   },
   "subject" : {
@@ -96,7 +92,6 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -115,6 +110,19 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
     "reference" : "Observation/mii-exa-lungenfunktion-va"
   }],
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.8,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
@@ -140,20 +148,6 @@ Profile: [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-
       "value" : 112,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.8,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

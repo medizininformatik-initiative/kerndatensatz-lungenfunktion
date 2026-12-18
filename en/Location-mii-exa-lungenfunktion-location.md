@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Umgebung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Umgebung**
+# MII Example Lungenfunktion Umgebung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Location: MII Example Lungenfunktion Umgebung
 
@@ -14,9 +10,14 @@
 
 Profile: [MII PR Lungenfunktion Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md)
 
-**type**: Patient's Residence
+Unnamed Location (Patient's Residence)
 
-**physicalType**: Location inside building (environment)
+-------
+
+| | |
+| :--- | :--- |
+| Form: | Location inside building (environment) |
+| Type: | Patient's Residence |
 
 
 
@@ -27,7 +28,7 @@ Profile: [MII PR Lungenfunktion Umgebung](StructureDefinition-mii-pr-lungenfunkt
   "resourceType" : "Location",
   "id" : "mii-exa-lungenfunktion-location",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"]
   },
   "type" : [{
     "coding" : [{
@@ -38,7 +39,6 @@ Profile: [MII PR Lungenfunktion Umgebung](StructureDefinition-mii-pr-lungenfunkt
   "physicalType" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "224709006",
       "display" : "Location inside building (environment)"
     }]

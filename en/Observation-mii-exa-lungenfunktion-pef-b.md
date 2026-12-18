@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation PEF B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation PEF B**
+# MII Example Lungenfunktion Provokation PEF B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation PEF B
 
@@ -48,7 +44,7 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-pef-b",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -63,7 +59,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "18491006",
       "display" : "Peak expiratory flow rate (observable entity)"
     }]
@@ -86,7 +81,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -95,7 +89,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "313192007",
         "display" : "Expected peak expiratory flow rate (observable entity)"
       }]

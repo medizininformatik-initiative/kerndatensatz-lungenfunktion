@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation sR tot Base - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation sR tot Base**
+# MII Example Lungenfunktion Provokation sR tot Base - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation sR tot Base
 
@@ -20,7 +16,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific airway resistance by Plethysmograph body box
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -32,13 +28,6 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **method**: Sitting upright (finding)
 
-### Components
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Value[x]** |
-| * | TODO | 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s') |
-
 
 
 ## Resource Content
@@ -48,7 +37,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-sr-total-b",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -63,8 +52,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "91980-3",
+      "display" : "Specific airway resistance by Plethysmograph body box"
     }]
   },
   "subject" : {
@@ -85,25 +74,10 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  }]
+  }
 }
 
 ```

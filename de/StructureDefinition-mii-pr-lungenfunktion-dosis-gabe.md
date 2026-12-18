@@ -1,26 +1,14 @@
-# MII PR Lungenfunktion Dosisgabe - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Lungenfunktion Dosisgabe**
+# MII PR Lungenfunktion Dosisgabe - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Ressourcenprofil: MII PR Lungenfunktion Dosisgabe 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Lungenfunktion_Dosis_Gabe |
-
- 
-Dieses Profil beschreibt die Gabe der Dosis. 
 
 Diese MedicationAdministration beschreibt die Verabreichung des Provokations-Medikament.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md) and [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
-* Examples for this Profile: [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-1](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md), [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-2](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-2.md) and [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-3.md)
-* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
+* Refer to this Profil: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
+* Examples for this Profil: [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-1](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md), [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-2](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-2.md) and [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-3.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.json)
 
@@ -38,26 +26,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
-
-** Summary **
-
-Mandatory: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Provokations Messung (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung)](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md)
-* [MII PR Lungenfunktion Dosisgabe (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe)](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
-* [MII PR Lungenfunktion Methacholine (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine)](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication.html)
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -67,7 +42,7 @@ This structure refers to these other structures:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -75,20 +50,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
-
-** Summary **
-
-Mandatory: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Lungenfunktion Provokations Messung (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung)](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md)
-* [MII PR Lungenfunktion Dosisgabe (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe)](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
-* [MII PR Lungenfunktion Methacholine (https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine)](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication.html)
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  
 
@@ -154,7 +116,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -218,7 +180,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -226,8 +188,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "start" : "2027"
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
-  "version" : "2027.0.0-ballot.1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_Dosis_Gabe",
   "_name" : {
     "extension" : [{
@@ -257,7 +219,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -323,8 +286,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "path" : "MedicationAdministration.partOf",
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung",
-        "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung",
+        "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"]
       }]
     },
     {
@@ -333,7 +296,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-lunge
       "sliceName" : "medicationReference",
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
         "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"]
       }]
     },

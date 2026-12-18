@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation PEF P3 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation PEF P3**
+# MII Example Lungenfunktion Provokation PEF P3 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation PEF P3
 
@@ -17,7 +13,7 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
 **partOf**: 
 
 * [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
 
 **status**: Final
 
@@ -51,7 +47,7 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-pef-p3",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -69,7 +65,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "18491006",
       "display" : "Peak expiratory flow rate (observable entity)"
     }]
@@ -92,7 +87,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -101,7 +95,6 @@ Profile: [MII PR Lungenfunktion PEF](StructureDefinition-mii-pr-lungenfunktion-p
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "313192007",
         "display" : "Expected peak expiratory flow rate (observable entity)"
       }]

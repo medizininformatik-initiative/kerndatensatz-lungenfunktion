@@ -9,11 +9,11 @@
   </meta>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-lungenfunktion</b></p><a name="de-mii-ig-lungenfunktion"> </a><a name="de-hcmii-ig-lungenfunktion"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Lungenfunktion</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion</pre><div><p>FHIR profiles for representing pulmonary function diagnostics - spirometry, body plethysmography, diffusion capacity and associated environmental parameters - as part of the MII core dataset.</p>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-lungenfunktion</b></p><a name="de-mii-ig-lungenfunktion"> </a><a name="de-hcmii-ig-lungenfunktion"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Lungenfunktion</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion</pre><div><p>FHIR profiles for representing pulmonary function diagnostics - spirometry, body plethysmography, diffusion capacity and associated environmental parameters - as part of the MII core dataset.</p>
 </div></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-15"/>
+    <valueDate value="2026-12-19"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -35,10 +35,10 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.lungenfunktion"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot.1"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <extension url="uri">
-      <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion"/>
+      <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion"/>
     </extension>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
@@ -120,13 +120,13 @@
       </coding>
     </valueCodeableConcept>
   </extension>
-  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion"/>
-  <version value="2027.0.0-ballot.1"/>
+  <url value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_Lungenfunktion"/>
   <title value="MII IG Kerndatensatz-Modul Lungenfunktion"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-15"/>
+  <date value="2026-12-19"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -149,17 +149,22 @@
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_meta">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
-    <version value="2027.0.0-ballot"/>
+    <version value="2027.0.0"/>
   </dependsOn>
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_base">
     <uri value="https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.base"/>
-    <version value="2027.0.0-ballot"/>
+    <version value="2027.0.0"/>
   </dependsOn>
   <dependsOn id="de_medizininformatikinitiative_kerndatensatz_medikation">
     <uri value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation"/>
     <packageId value="de.medizininformatikinitiative.kerndatensatz.medikation"/>
-    <version value="2027.0.0-ballot"/>
+    <version value="2027.0.0"/>
+  </dependsOn>
+  <dependsOn id="de_medizininformatikinitiative_kerndatensatz_laborbefund">
+    <uri value="https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor"/>
+    <packageId value="de.medizininformatikinitiative.kerndatensatz.laborbefund"/>
+    <version value="2027.0.0"/>
   </dependsOn>
   <dependsOn id="de_basisprofil_r4">
     <uri value="http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4"/>
@@ -169,378 +174,26 @@
   <dependsOn id="hl7_fhir_uv_crmi">
     <uri value="http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi"/>
     <packageId value="hl7.fhir.uv.crmi"/>
-    <version value="2.0.0"/>
+    <version value="3.0.0-ballot"/>
   </dependsOn>
   <dependsOn id="hl7_terminology_r4">
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.3.0"/>
+    <version value="7.5.0"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_extensions_r4">
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <definition>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="copyrightyear"/>
-      </extension>
-      <extension url="value">
-        <valueString value="2024+"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="releaselabel"/>
-      </extension>
-      <extension url="value">
-        <valueString value="ci-build"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="i18n-default-lang"/>
-      </extension>
-      <extension url="value">
-        <valueString value="en"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="i18n-lang"/>
-      </extension>
-      <extension url="value">
-        <valueString value="de"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="translation-sources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/translations/de"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludexml"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludejson"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludettl"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludemap"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="init"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="progress"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="context"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="tx"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="pin-canonicals"/>
-      </extension>
-      <extension url="value">
-        <valueString value="pin-all"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-expansion-params"/>
-      </extension>
-      <extension url="value">
-        <valueString value="../../input/resources/Parameters-expansion-manifest.json"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="pin-manifest"/>
-      </extension>
-      <extension url="value">
-        <valueString value="mii-param-lungenfunktion-manifest"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="suppress-mappings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/v3"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="suppress-mappings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/v3/cda"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="autoload-resources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-qa"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/qa"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-temp"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/pages"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-output"/>
-      </extension>
-      <extension url="value">
-        <valueString value="output"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-suppressed-warnings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/ignoreWarnings.txt"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-history"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/history.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-md"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page-md.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-contact"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-context"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-copyright"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-jurisdiction"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-license"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-publisher"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-version"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-wg"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="active-tables"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="fmm-definition"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="propagate-status"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludelogbinaryformat"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="tabbed-snapshots"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="wantGen-ttl"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="wantGen-ttl-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
       <valueReference>
         <reference value="Parameters/expansion-parameters"/>
       </valueReference>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r4#1.1.2"/>
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
@@ -704,7 +357,7 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="template/liquid"/>
@@ -712,10 +365,26 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -755,7 +424,7 @@
         <valueCode value="path-history"/>
       </extension>
       <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/history.html"/>
+        <valueString value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/history.html"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -935,7 +604,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-bf"/>
       </reference>
       <name value="MII Example Lungenfunktion BF"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -945,7 +614,7 @@
         <reference value="DiagnosticReport/mii-exa-lungenfunktion-bodyplethysmographie-befund"/>
       </reference>
       <name value="MII Example Lungenfunktion Bodyplethysmographie Befund"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -955,7 +624,7 @@
         <reference value="Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"/>
       </reference>
       <name value="MII Example Lungenfunktion Bodyplethysmographie Messung"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -965,7 +634,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-co2"/>
       </reference>
       <name value="MII Example Lungenfunktion CO2-Konzentration"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -975,7 +644,7 @@
         <reference value="DiagnosticReport/mii-exa-lungenfunktion-diffusion-befund"/>
       </reference>
       <name value="MII Example Lungenfunktion Diffusion Befund"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -985,7 +654,7 @@
         <reference value="Procedure/mii-exa-lungenfunktion-diffusion-messung"/>
       </reference>
       <name value="MII Example Lungenfunktion Diffusion Messung"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -995,7 +664,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dlco"/>
       </reference>
       <name value="MII Example Lungenfunktion DLCO"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1005,7 +674,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dlcoc"/>
       </reference>
       <name value="MII Example Lungenfunktion DLCOc"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1015,7 +684,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dosis-kumuliert"/>
       </reference>
       <name value="MII Example Lungenfunktion Dosis kumuliert"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1025,7 +694,7 @@
         <reference value="MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3"/>
       </reference>
       <name value="MII Example Lungenfunktion Dosisgabe"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1035,7 +704,7 @@
         <reference value="MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-1"/>
       </reference>
       <name value="MII Example Lungenfunktion Dosisgabe 1"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1045,7 +714,7 @@
         <reference value="MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-2"/>
       </reference>
       <name value="MII Example Lungenfunktion Dosisgabe 2"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1055,7 +724,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-dosis-schwellwert"/>
       </reference>
       <name value="MII Example Lungenfunktion ERV"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1065,7 +734,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-erv"/>
       </reference>
       <name value="MII Example Lungenfunktion ERV"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1075,7 +744,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1"/>
       </reference>
       <name value="MII Example Lungenfunktion FEV 1"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1085,7 +754,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1-fvc"/>
       </reference>
       <name value="MII Example Lungenfunktion FEV1/FVC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1095,7 +764,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-frc"/>
       </reference>
       <name value="MII Example Lungenfunktion FRC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1105,7 +774,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fvc"/>
       </reference>
       <name value="MII Example Lungenfunktion FVC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1115,7 +784,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-hb"/>
       </reference>
       <name value="MII Example Lungenfunktion Hb"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1125,7 +794,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-ic"/>
       </reference>
       <name value="MII Example Lungenfunktion IC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1135,7 +804,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-kco"/>
       </reference>
       <name value="MII Example Lungenfunktion KCO"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1145,7 +814,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-kcoc"/>
       </reference>
       <name value="MII Example Lungenfunktion KCOc"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1155,7 +824,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-luftfeuchtigkeit"/>
       </reference>
       <name value="MII Example Lungenfunktion Luftfeuchtigkeit"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1165,7 +834,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-lufttemperatur"/>
       </reference>
       <name value="MII Example Lungenfunktion Lufttemperatur"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1175,7 +844,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-mef25"/>
       </reference>
       <name value="MII Example Lungenfunktion MEF 25"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1185,7 +854,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-mef50"/>
       </reference>
       <name value="MII Example Lungenfunktion MEF 50"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1195,7 +864,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-mef75"/>
       </reference>
       <name value="MII Example Lungenfunktion MEF 75"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1205,7 +874,7 @@
         <reference value="Medication/mii-exa-lungenfunktion-methacholine"/>
       </reference>
       <name value="MII Example Lungenfunktion Methacholin"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1215,7 +884,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-pef"/>
       </reference>
       <name value="MII Example Lungenfunktion PEF"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1225,7 +894,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1-b"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FEV 1 B"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1235,7 +904,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1-p3"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FEV 1 P3"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1245,7 +914,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1-p4"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FEV 1 P4"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1255,7 +924,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-fev1-p5"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FEV 1 P5"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1265,7 +934,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-frc-b"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FRC B"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1275,7 +944,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-frc-p3"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FRC P3"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1285,7 +954,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-frc-p4"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FRC P4"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1295,7 +964,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-frc-p5"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation FRC P5"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1305,7 +974,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-pef-b"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation PEF B"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1315,7 +984,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-pef-p3"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation PEF P3"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1325,7 +994,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-pef-p4"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation PEF P4"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1335,7 +1004,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-pef-p5"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation PEF P5"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1345,7 +1014,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-r-b"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation R tot B"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1355,7 +1024,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-r-p3"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation R tot P3"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1365,7 +1034,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-r-p4"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation R tot P4"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1375,7 +1044,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-r-p5"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation R tot P5"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1385,7 +1054,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-total-b"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation sR tot Base"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1395,7 +1064,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-total-p3"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation sR tot P3"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1405,7 +1074,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-total-p4"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation sR tot P4"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1415,7 +1084,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-total-p5"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokation sR tot P5"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1425,7 +1094,7 @@
         <reference value="DiagnosticReport/mii-exa-lungenfunktion-provokationstest-befund"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokationstest Befund"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1435,7 +1104,7 @@
         <reference value="Procedure/mii-exa-lungenfunktion-provokationstest-messung"/>
       </reference>
       <name value="MII Example Lungenfunktion Provokationstest Messung"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1445,7 +1114,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-r"/>
       </reference>
       <name value="MII Example Lungenfunktion R tot"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1455,7 +1124,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-eff"/>
       </reference>
       <name value="MII Example Lungenfunktion R tot"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1465,7 +1134,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sr-total"/>
       </reference>
       <name value="MII Example Lungenfunktion R tot"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1475,7 +1144,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-rv"/>
       </reference>
       <name value="MII Example Lungenfunktion RV"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1485,7 +1154,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-rv-tlc"/>
       </reference>
       <name value="MII Example Lungenfunktion RV/TLC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1495,7 +1164,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-sg-total"/>
       </reference>
       <name value="MII Example Lungenfunktion sG total"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1505,7 +1174,7 @@
         <reference value="DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund"/>
       </reference>
       <name value="MII Example Lungenfunktion Spirometrie Befund"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1515,7 +1184,7 @@
         <reference value="Procedure/mii-exa-lungenfunktion-spirometrie-messung"/>
       </reference>
       <name value="MII Example Lungenfunktion Spirometrie Messung"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1525,7 +1194,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-tlc"/>
       </reference>
       <name value="MII Example Lungenfunktion TLC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1535,7 +1204,7 @@
         <reference value="Location/mii-exa-lungenfunktion-location"/>
       </reference>
       <name value="MII Example Lungenfunktion Umgebung"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1545,7 +1214,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-va"/>
       </reference>
       <name value="MII Example Lungenfunktion VA"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1555,7 +1224,7 @@
         <reference value="Observation/mii-exa-lungenfunktion-vc"/>
       </reference>
       <name value="MII Example Lungenfunktion VC"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1694,10 +1363,21 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis"/>
+        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"/>
       </reference>
-      <name value="MII PR Lungenfunktion Dosis"/>
-      <description value="Dieses Profil beschreibt die Messung der Dosis."/>
+      <name value="MII PR Lungenfunktion Dosis kumuliert"/>
+      <description value="Dieses Profil beschreibt die Messung der kumulierten Dosis."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"/>
+      </reference>
+      <name value="MII PR Lungenfunktion Dosis Schwellwert"/>
+      <description value="Dieses Profil beschreibt die Messung der Schwellwertdosis."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1764,28 +1444,6 @@
       </reference>
       <name value="MII PR Lungenfunktion FVC"/>
       <description value="Dieses Profil beschreibt die Messung der forcierten Vitalkapazität."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-lungenfunktion-gewicht"/>
-      </reference>
-      <name value="MII PR Lungenfunktion Gewicht"/>
-      <description value="Dieses Beobachtung beschreibt eine Gewichtsressource."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-lungenfunktion-hb"/>
-      </reference>
-      <name value="MII PR Lungenfunktion Hb"/>
-      <description value="Dieses Profil beschreibt die Messung des Hämoglobin."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2233,17 +1891,6 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-lufu-lnc-procedure"/>
-      </reference>
-      <name value="MII VS Lufu LNC Procedure Report"/>
-      <description value="Import the ValueSet for lungfunction"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
         <reference value="ValueSet/mii-vs-lufu-lnc-r"/>
       </reference>
       <name value="MII VS Lufu LNC R"/>
@@ -2459,136 +2106,85 @@
       <exampleBoolean value="false"/>
     </resource>
     <page>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-        <valueUrl value="toc.html"/>
-      </extension>
       <nameUrl value="toc.html"/>
       <title value="Inhaltsverzeichnis"/>
       <generation value="html"/>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="index.html"/>
-        </extension>
         <nameUrl value="index.html"/>
         <title value="Startseite"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="guidance.html"/>
-        </extension>
         <nameUrl value="guidance.html"/>
         <title value="Anleitung"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="implementer-guidance.html"/>
-          </extension>
           <nameUrl value="implementer-guidance.html"/>
           <title value="Anleitung für Implementierende"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="uml-diagrams.html"/>
-          </extension>
           <nameUrl value="uml-diagrams.html"/>
           <title value="UML-Diagramme"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="security-and-privacy.html"/>
-        </extension>
         <nameUrl value="security-and-privacy.html"/>
         <title value="Sicherheit und Datenschutz"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="profiles.html"/>
-        </extension>
         <nameUrl value="profiles.html"/>
         <title value="Profile"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="capability-statements.html"/>
-        </extension>
         <nameUrl value="capability-statements.html"/>
         <title value="CapabilityStatements"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="logical-models.html"/>
-        </extension>
         <nameUrl value="logical-models.html"/>
         <title value="Logische Modelle"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="value-sets.html"/>
-        </extension>
         <nameUrl value="value-sets.html"/>
         <title value="ValueSets"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="examples.html"/>
-        </extension>
         <nameUrl value="examples.html"/>
         <title value="Beispiele"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="downloads.html"/>
-        </extension>
         <nameUrl value="downloads.html"/>
         <title value="Downloads"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="changes.html"/>
-        </extension>
         <nameUrl value="changes.html"/>
         <title value="Änderungshistorie"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="metadata.html"/>
-        </extension>
         <nameUrl value="metadata.html"/>
         <title value="Metadaten-Übersicht"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="version-history.html"/>
-        </extension>
         <nameUrl value="version-history.html"/>
         <title value="Versionierung"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="ImplementationGuide-mii-ig-lungenfunktion.html"/>
-        </extension>
         <nameUrl value="ImplementationGuide-mii-ig-lungenfunktion.html"/>
         <title value="MII ImplementationGuide Ressource"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="translationinfo.html"/>
-        </extension>
         <nameUrl value="translationinfo.html"/>
         <title value="Hinweise zur Übersetzung"/>
         <generation value="markdown"/>
@@ -2648,7 +2244,7 @@
     </parameter>
     <parameter>
       <code value="path-pages"/>
-      <value value="template/config"/>
+      <value value="input/assets"/>
     </parameter>
     <parameter>
       <code value="path-pages"/>

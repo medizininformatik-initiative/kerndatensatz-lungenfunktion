@@ -1,24 +1,11 @@
-# MII PR Lungenfunktion Bodyplethysmographie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion Bodyplethysmographie Messung**
+# MII PR Lungenfunktion Bodyplethysmographie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Resource Profile: MII PR Lungenfunktion Bodyplethysmographie Messung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_Lungenfunktion_Bodyplethysmographie_Messung |
-
- 
-The profile describes a advisory for medical care. 
 
 This Procedure represents the body plethysmography measurement procedure.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII PR Lungenfunktion R Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.md)... Show 4 more, [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII PR Lungenfunktion sG Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md) and [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md)
 * Examples for this Profile: [Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 * CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
@@ -26,7 +13,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -155,8 +142,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "start" : "2027"
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung",
-  "version" : "2027.0.0-ballot.1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_Bodyplethysmographie_Messung",
   "_name" : {
     "extension" : [{
@@ -186,7 +173,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -253,7 +241,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "23426006",
         "display" : "Measurement of respiratory function (procedure)"
       }
@@ -264,7 +251,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "28275007",
         "display" : "Total body plethysmography (procedure)"
       }
@@ -391,7 +377,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       },
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"]
       }],
       "mustSupport" : true
     }]

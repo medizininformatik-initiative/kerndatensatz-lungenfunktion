@@ -1,59 +1,59 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.lungenfunktion",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [],
   "profiles": {
     "Observation": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va",
         "title": "MII PR Lungenfunktion VA"
       },
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc",
         "title": "MII PR Lungenfunktion VC"
       },
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-viskositaet",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-viskositaet",
         "title": "MII PR Lungenfunktion Viskosität"
       },
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-volumen",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-volumen",
         "title": "MII PR Lungenfunktion Volumen"
       },
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-widerstand",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-widerstand",
         "title": "MII PR Lungenfunktion Widerstand"
       }
     ],
     "DiagnosticReport": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie",
         "title": "MII PR Lungenfunktion Spirometrie"
       }
     ],
     "Procedure": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung",
         "title": "MII PR Lungenfunktion Spirometire Messung"
       }
     ],
     "MedicationAdministration": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
         "title": "MII PR Lungenfunktion Dosisgabe"
       }
     ],
     "Medication": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
         "title": "MII PR Lungenfunktion Methacholine"
       }
     ],
     "Location": [
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung",
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung",
         "title": "MII PR Lungenfunktion Umgebung"
       }
     ]
@@ -62,18 +62,24 @@
     "http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum": [
       "Procedure"
     ],
+    "http://fhir.de/StructureDefinition/WirkstofftypEX": [
+      "Medication.ingredient"
+    ],
     "http://fhir.de/StructureDefinition/seitenlokalisation": [
       "Procedure.code.coding"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
@@ -81,22 +87,28 @@
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
+      "CapabilityStatement",
       "ImplementationGuide",
-      "StructureDefinition"
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
@@ -113,6 +125,7 @@
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
@@ -132,13 +145,17 @@
       "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
-      "ImplementationGuide"
+      "CapabilityStatement.meta",
+      "ImplementationGuide",
+      "StructureDefinition.meta"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
+      "CapabilityStatement",
       "ImplementationGuide",
       "StructureDefinition"
     ],
@@ -159,6 +176,7 @@
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.name",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "StructureDefinition.title"
@@ -169,11 +187,6 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
     ],
@@ -183,10 +196,10 @@
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation": [
-      "Medication.ingredient"
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp": [
+    "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation": [
       "Medication.ingredient"
     ],
     "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht": [

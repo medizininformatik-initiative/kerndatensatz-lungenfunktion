@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Spirometrie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Spirometrie Messung**
+# MII Example Lungenfunktion Spirometrie Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Procedure: MII Example Lungenfunktion Spirometrie Messung
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
+Profil: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md)
 
 **status**: Completed
 
@@ -39,13 +35,12 @@ Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-
   "resourceType" : "Procedure",
   "id" : "mii-exa-lungenfunktion-spirometrie-messung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"]
   },
   "status" : "completed",
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "23426006",
       "display" : "Measurement of respiratory function (procedure)"
     }]
@@ -53,7 +48,6 @@ Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "127783003",
       "display" : "Spirometry (procedure)"
     }]
@@ -68,7 +62,6 @@ Profile: [MII PR Lungenfunktion Spirometire Messung](StructureDefinition-mii-pr-
   "outcome" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "385669000",
       "display" : "Successful (qualifier value)"
     }]

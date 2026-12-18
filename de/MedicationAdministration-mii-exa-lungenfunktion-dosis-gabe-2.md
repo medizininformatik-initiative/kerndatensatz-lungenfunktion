@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Dosisgabe 2 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Dosisgabe 2**
+# MII Example Lungenfunktion Dosisgabe 2 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel MedicationAdministration: MII Example Lungenfunktion Dosisgabe 2
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
+Profil: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md)
 
 **partOf**: [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
 
 **status**: Completed
 
-**medication**: [Medication Provokit® 0,33%](Medication-mii-exa-lungenfunktion-methacholine.md)
+**medication**: [Medication Provokit® 0,33% 10x2 Durchstechfl. N1](Medication-mii-exa-lungenfunktion-methacholine.md)
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -40,7 +36,7 @@ Profile: [MII PR Lungenfunktion Dosisgabe](StructureDefinition-mii-pr-lungenfunk
   "resourceType" : "MedicationAdministration",
   "id" : "mii-exa-lungenfunktion-dosis-gabe-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"

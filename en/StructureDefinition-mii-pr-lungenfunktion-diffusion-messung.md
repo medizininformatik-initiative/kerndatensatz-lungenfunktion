@@ -1,24 +1,11 @@
-# MII PR Lungenfunktion Diffusion Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Lungenfunktion Diffusion Messung**
+# MII PR Lungenfunktion Diffusion Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Resource Profile: MII PR Lungenfunktion Diffusion Messung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_Lungenfunktion_Diffusion_Messung |
-
- 
-The profile describes a advisory for medical care 
 
 This Procedure represents the diffusing capacity measurement procedure.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII PR Lungenfunktion KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md) and [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md)
 * Examples for this Profile: [Procedure/mii-exa-lungenfunktion-diffusion-messung](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 * CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
@@ -26,7 +13,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -155,8 +142,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "start" : "2027"
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung",
-  "version" : "2027.0.0-ballot.1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Lungenfunktion_Diffusion_Messung",
   "_name" : {
     "extension" : [{
@@ -186,7 +173,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -253,7 +241,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "23426006",
         "display" : "Measurement of respiratory function (procedure)"
       }
@@ -264,7 +251,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "36421003",
         "display" : "Carbon monoxide diffusing capacity measurement (procedure)"
       }
@@ -391,7 +377,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-lungenfunk
       },
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"]
       }],
       "mustSupport" : true
     }]

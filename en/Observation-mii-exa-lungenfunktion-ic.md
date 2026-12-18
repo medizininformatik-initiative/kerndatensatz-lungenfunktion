@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion IC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion IC**
+# MII Example Lungenfunktion IC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion IC
 
@@ -52,7 +48,7 @@ Profile: [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-ic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -67,7 +63,6 @@ Profile: [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "29533001",
       "display" : "Inspiratory capacity (observable entity)"
     }]
@@ -90,7 +85,6 @@ Profile: [MII PR Lungenfunktion IC](StructureDefinition-mii-pr-lungenfunktion-ic
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]

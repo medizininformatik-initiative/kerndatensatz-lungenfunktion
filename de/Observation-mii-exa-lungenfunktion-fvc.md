@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion FVC**
+# MII Example Lungenfunktion FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion FVC
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
+Profil: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
@@ -39,11 +35,11 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
 | - | **Low** |
 | * | 3.76 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.4
+
 > **component****code**: Expected forced vital capacity (observable entity)**value**: 4.79 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Percentage of predicted forced vital capacity (observable entity)**value**: 55 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -3.4
 
 
 
@@ -54,7 +50,7 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-fvc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -69,7 +65,6 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "50834005",
       "display" : "Forced vital capacity (observable entity)"
     }]
@@ -92,7 +87,6 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -108,7 +102,19 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -3.4,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "310521000",
         "display" : "Expected forced vital capacity (observable entity)"
       }]
@@ -123,7 +129,6 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "445210000",
         "display" : "Percentage of predicted forced vital capacity (observable entity)"
       }]
@@ -132,20 +137,6 @@ Profile: [MII PR Lungenfunktion FVC](StructureDefinition-mii-pr-lungenfunktion-f
       "value" : 55,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -3.4,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion DLCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion DLCO**
+# MII Example Lungenfunktion DLCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion DLCO
 
@@ -43,7 +39,7 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
 
 > **component****code**: Diffusion capacity.carbon monoxide/Predicted**value**: 87 % (Details: UCUM code% = '%')
 
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9 1 (Details: UCUM code1 = '1')
 
 
 
@@ -54,7 +50,7 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-dlco",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -91,7 +87,6 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -135,14 +130,14 @@ Profile: [MII PR Lungenfunktion DLCO](StructureDefinition-mii-pr-lungenfunktion-
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]
     },
     "valueQuantity" : {
       "value" : -0.9,
-      "system" : "http://unitsofmeasure.org"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
     }
   }]
 }

@@ -1,9 +1,8 @@
-# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **MII ImplementationGuide Ressource**
+# MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## MII ImplementationGuide Ressource
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese ImplementationGuide-Ressource definiert die technischen Details dieser Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
 
@@ -17,6 +16,14 @@ This is an R4 IG. None of the features it uses are changed in R4B, so it can be 
 ### IG-Abhängigkeiten
 
 Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
+
+
+
+
+
+
+
+
 
 
 
@@ -43,7 +50,7 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Lungenfunktion_CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md), [MII_IG_Lungenfunktion](index.md)... Show 81 more, [MII_LM_Lungenfunktion](StructureDefinition-mii-lm-lungenfunktion.md), [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md), [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Bodyplethysmographie_Messung](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md), [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusion_Messung](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md), [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_Gewicht](StructureDefinition-mii-pr-lungenfunktion-gewicht.md), [MII_PR_Lungenfunktion_Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Provokationstest_Messung](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_Spirometrie_Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [MII_VS_Lufu_LNC_DLCO](ValueSet-mii-vs-lufu-lnc-dlco.md), [MII_VS_Lufu_LNC_DLCOc](ValueSet-mii-vs-lufu-lnc-dlcoc.md), [MII_VS_Lufu_LNC_FEV](ValueSet-mii-vs-lufu-lnc-fev.md), [MII_VS_Lufu_LNC_FEV_FVC](ValueSet-mii-vs-lufu-lnc-fev-fvc.md), [MII_VS_Lufu_LNC_FRC](ValueSet-mii-vs-lufu-lnc-frc.md), [MII_VS_Lufu_LNC_FVC](ValueSet-mii-vs-lufu-lnc-fvc.md), [MII_VS_Lufu_LNC_IC](ValueSet-mii-vs-lufu-lnc-ic.md), [MII_VS_Lufu_LNC_IRV_ERV](ValueSet-mii-vs-lufu-lnc-irv-erv.md), [MII_VS_Lufu_LNC_KCO](ValueSet-mii-vs-lufu-lnc-kco.md), [MII_VS_Lufu_LNC_MEF](ValueSet-mii-vs-lufu-lnc-mef.md), [MII_VS_Lufu_LNC_Observable](ValueSet-mii-vs-lufu-lnc-observable.md), [MII_VS_Lufu_LNC_PEF](ValueSet-mii-vs-lufu-lnc-pef.md), [MII_VS_Lufu_LNC_Procedure](ValueSet-mii-vs-lufu-lnc-procedure.md), [MII_VS_Lufu_LNC_R](ValueSet-mii-vs-lufu-lnc-r.md), [MII_VS_Lufu_LNC_RV](ValueSet-mii-vs-lufu-lnc-rv.md), [MII_VS_Lufu_LNC_RV_TLC](ValueSet-mii-vs-lufu-lnc-rv-tlc.md), [MII_VS_Lufu_LNC_TLC](ValueSet-mii-vs-lufu-lnc-tlc.md), [MII_VS_Lufu_LNC_VC](ValueSet-mii-vs-lufu-lnc-vc.md), [MII_VS_Lufu_LNC_sR](ValueSet-mii-vs-lufu-lnc-sr.md), [MII_VS_Lufu_LNC_sR_eff](ValueSet-mii-vs-lufu-lnc-sr-eff.md), [MII_VS_Lufu_SCT_FEV](ValueSet-mii-vs-lufu-sct-fev.md), [MII_VS_Lufu_SCT_FEV_FVC](ValueSet-mii-vs-lufu-sct-fev-fvc.md), [MII_VS_Lufu_SCT_FVC](ValueSet-mii-vs-lufu-sct-fvc.md), [MII_VS_Lufu_SCT_Findings](ValueSet-mii-vs-lufu-sct-findings.md), [MII_VS_Lufu_SCT_IRV_ERV](ValueSet-mii-vs-lufu-sct-irv-erv.md), [MII_VS_Lufu_SCT_Location](ValueSet-mii-vs-lufu-sct-location.md), [MII_VS_Lufu_SCT_MEF](ValueSet-mii-vs-lufu-sct-mef.md), [MII_VS_Lufu_SCT_Observable](ValueSet-mii-vs-lufu-sct-observable.md), [MII_VS_Lufu_SCT_PEF](ValueSet-mii-vs-lufu-sct-pef.md), [MII_VS_Lufu_SCT_Procedure](ValueSet-mii-vs-lufu-sct-procedure.md), [MII_VS_Lufu_SCT_Technique](ValueSet-mii-vs-lufu-sct-technique.md) and [MII_VS_Lufu_SCT_VC](ValueSet-mii-vs-lufu-sct-vc.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Lungenfunktion_CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md), [MII_IG_Lungenfunktion](index.md)... Show 79 more, [MII_LM_Lungenfunktion](StructureDefinition-mii-lm-lungenfunktion.md), [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md), [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Bodyplethysmographie_Messung](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md), [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusion_Messung](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md), [MII_PR_Lungenfunktion_Dosis_Kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.md), [MII_PR_Lungenfunktion_Dosis_Schwellwert](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Provokationstest_Messung](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_Spirometrie_Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [MII_VS_Lufu_LNC_DLCO](ValueSet-mii-vs-lufu-lnc-dlco.md), [MII_VS_Lufu_LNC_DLCOc](ValueSet-mii-vs-lufu-lnc-dlcoc.md), [MII_VS_Lufu_LNC_FEV](ValueSet-mii-vs-lufu-lnc-fev.md), [MII_VS_Lufu_LNC_FEV_FVC](ValueSet-mii-vs-lufu-lnc-fev-fvc.md), [MII_VS_Lufu_LNC_FRC](ValueSet-mii-vs-lufu-lnc-frc.md), [MII_VS_Lufu_LNC_FVC](ValueSet-mii-vs-lufu-lnc-fvc.md), [MII_VS_Lufu_LNC_IC](ValueSet-mii-vs-lufu-lnc-ic.md), [MII_VS_Lufu_LNC_IRV_ERV](ValueSet-mii-vs-lufu-lnc-irv-erv.md), [MII_VS_Lufu_LNC_KCO](ValueSet-mii-vs-lufu-lnc-kco.md), [MII_VS_Lufu_LNC_MEF](ValueSet-mii-vs-lufu-lnc-mef.md), [MII_VS_Lufu_LNC_Observable](ValueSet-mii-vs-lufu-lnc-observable.md), [MII_VS_Lufu_LNC_PEF](ValueSet-mii-vs-lufu-lnc-pef.md), [MII_VS_Lufu_LNC_R](ValueSet-mii-vs-lufu-lnc-r.md), [MII_VS_Lufu_LNC_RV](ValueSet-mii-vs-lufu-lnc-rv.md), [MII_VS_Lufu_LNC_RV_TLC](ValueSet-mii-vs-lufu-lnc-rv-tlc.md), [MII_VS_Lufu_LNC_TLC](ValueSet-mii-vs-lufu-lnc-tlc.md), [MII_VS_Lufu_LNC_VC](ValueSet-mii-vs-lufu-lnc-vc.md), [MII_VS_Lufu_LNC_sR](ValueSet-mii-vs-lufu-lnc-sr.md), [MII_VS_Lufu_LNC_sR_eff](ValueSet-mii-vs-lufu-lnc-sr-eff.md), [MII_VS_Lufu_SCT_FEV](ValueSet-mii-vs-lufu-sct-fev.md), [MII_VS_Lufu_SCT_FEV_FVC](ValueSet-mii-vs-lufu-sct-fev-fvc.md), [MII_VS_Lufu_SCT_FVC](ValueSet-mii-vs-lufu-sct-fvc.md), [MII_VS_Lufu_SCT_Findings](ValueSet-mii-vs-lufu-sct-findings.md), [MII_VS_Lufu_SCT_IRV_ERV](ValueSet-mii-vs-lufu-sct-irv-erv.md), [MII_VS_Lufu_SCT_Location](ValueSet-mii-vs-lufu-sct-location.md), [MII_VS_Lufu_SCT_MEF](ValueSet-mii-vs-lufu-sct-mef.md), [MII_VS_Lufu_SCT_Observable](ValueSet-mii-vs-lufu-sct-observable.md), [MII_VS_Lufu_SCT_PEF](ValueSet-mii-vs-lufu-sct-pef.md), [MII_VS_Lufu_SCT_Procedure](ValueSet-mii-vs-lufu-sct-procedure.md), [MII_VS_Lufu_SCT_Technique](ValueSet-mii-vs-lufu-sct-technique.md) and [MII_VS_Lufu_SCT_VC](ValueSet-mii-vs-lufu-sct-vc.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
@@ -51,23 +58,34 @@ This publication includes IP covered under the following statements.
 * [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md), [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)... Show 54 more, [Medication/mii-exa-lungenfunktion-methacholine](Medication-mii-exa-lungenfunktion-methacholine.md), [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-1](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md), [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-2](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-2.md), [MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-3.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-co2](Observation-mii-exa-lungenfunktion-co2.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-luftfeuchtigkeit](Observation-mii-exa-lungenfunktion-luftfeuchtigkeit.md), [Observation/mii-exa-lungenfunktion-lufttemperatur](Observation-mii-exa-lungenfunktion-lufttemperatur.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
 
 
+* This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms & Conditions in https://www.whocc.no/use_of_atc_ddd/
+
+* [WHO ATC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-WC.html): [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md) and [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
+
+
+* This artifact includes content from EDQM Standard Terms. EDQM Standard Terms are copyright European Directorate for the Quality of Medicines. Terms & Conditions in https://www.edqm.eu/en/standard-terms-database
+
+* : [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md) and [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
+
+
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)... Show 84 more, [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_Gewicht](StructureDefinition-mii-pr-lungenfunktion-gewicht.md), [MII_PR_Lungenfunktion_Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [MII_VS_Lufu_LNC_DLCO](ValueSet-mii-vs-lufu-lnc-dlco.md), [MII_VS_Lufu_LNC_DLCOc](ValueSet-mii-vs-lufu-lnc-dlcoc.md), [MII_VS_Lufu_LNC_FEV](ValueSet-mii-vs-lufu-lnc-fev.md), [MII_VS_Lufu_LNC_FEV_FVC](ValueSet-mii-vs-lufu-lnc-fev-fvc.md), [MII_VS_Lufu_LNC_FRC](ValueSet-mii-vs-lufu-lnc-frc.md), [MII_VS_Lufu_LNC_FVC](ValueSet-mii-vs-lufu-lnc-fvc.md), [MII_VS_Lufu_LNC_IC](ValueSet-mii-vs-lufu-lnc-ic.md), [MII_VS_Lufu_LNC_IRV_ERV](ValueSet-mii-vs-lufu-lnc-irv-erv.md), [MII_VS_Lufu_LNC_KCO](ValueSet-mii-vs-lufu-lnc-kco.md), [MII_VS_Lufu_LNC_MEF](ValueSet-mii-vs-lufu-lnc-mef.md), [MII_VS_Lufu_LNC_Observable](ValueSet-mii-vs-lufu-lnc-observable.md), [MII_VS_Lufu_LNC_PEF](ValueSet-mii-vs-lufu-lnc-pef.md), [MII_VS_Lufu_LNC_Procedure](ValueSet-mii-vs-lufu-lnc-procedure.md), [MII_VS_Lufu_LNC_R](ValueSet-mii-vs-lufu-lnc-r.md), [MII_VS_Lufu_LNC_RV](ValueSet-mii-vs-lufu-lnc-rv.md), [MII_VS_Lufu_LNC_RV_TLC](ValueSet-mii-vs-lufu-lnc-rv-tlc.md), [MII_VS_Lufu_LNC_TLC](ValueSet-mii-vs-lufu-lnc-tlc.md), [MII_VS_Lufu_LNC_VC](ValueSet-mii-vs-lufu-lnc-vc.md), [MII_VS_Lufu_LNC_sR](ValueSet-mii-vs-lufu-lnc-sr.md), [MII_VS_Lufu_LNC_sR_eff](ValueSet-mii-vs-lufu-lnc-sr-eff.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
+* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)... Show 80 more, [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis_Kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_VS_Lufu_LNC_DLCO](ValueSet-mii-vs-lufu-lnc-dlco.md), [MII_VS_Lufu_LNC_DLCOc](ValueSet-mii-vs-lufu-lnc-dlcoc.md), [MII_VS_Lufu_LNC_FEV](ValueSet-mii-vs-lufu-lnc-fev.md), [MII_VS_Lufu_LNC_FEV_FVC](ValueSet-mii-vs-lufu-lnc-fev-fvc.md), [MII_VS_Lufu_LNC_FRC](ValueSet-mii-vs-lufu-lnc-frc.md), [MII_VS_Lufu_LNC_FVC](ValueSet-mii-vs-lufu-lnc-fvc.md), [MII_VS_Lufu_LNC_IC](ValueSet-mii-vs-lufu-lnc-ic.md), [MII_VS_Lufu_LNC_IRV_ERV](ValueSet-mii-vs-lufu-lnc-irv-erv.md), [MII_VS_Lufu_LNC_KCO](ValueSet-mii-vs-lufu-lnc-kco.md), [MII_VS_Lufu_LNC_MEF](ValueSet-mii-vs-lufu-lnc-mef.md), [MII_VS_Lufu_LNC_Observable](ValueSet-mii-vs-lufu-lnc-observable.md), [MII_VS_Lufu_LNC_PEF](ValueSet-mii-vs-lufu-lnc-pef.md), [MII_VS_Lufu_LNC_R](ValueSet-mii-vs-lufu-lnc-r.md), [MII_VS_Lufu_LNC_RV](ValueSet-mii-vs-lufu-lnc-rv.md), [MII_VS_Lufu_LNC_RV_TLC](ValueSet-mii-vs-lufu-lnc-rv-tlc.md), [MII_VS_Lufu_LNC_TLC](ValueSet-mii-vs-lufu-lnc-tlc.md), [MII_VS_Lufu_LNC_VC](ValueSet-mii-vs-lufu-lnc-vc.md), [MII_VS_Lufu_LNC_sR](ValueSet-mii-vs-lufu-lnc-sr.md), [MII_VS_Lufu_LNC_sR_eff](ValueSet-mii-vs-lufu-lnc-sr-eff.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [DiagnosticReport/mii-exa-lungenfunktion-bodyplethysmographie-befund](DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund.md), [DiagnosticReport/mii-exa-lungenfunktion-diffusion-befund](DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund.md)... Show 118 more, [DiagnosticReport/mii-exa-lungenfunktion-provokationstest-befund](DiagnosticReport-mii-exa-lungenfunktion-provokationstest-befund.md), [DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund](DiagnosticReport-mii-exa-lungenfunktion-spirometrie-befund.md), [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md), [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md), [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Bodyplethysmographie_Messung](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md), [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusion_Messung](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md), [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_Gewicht](StructureDefinition-mii-pr-lungenfunktion-gewicht.md), [MII_PR_Lungenfunktion_Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Provokationstest_Messung](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_Spirometrie_Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [MII_VS_Lufu_SCT_FEV](ValueSet-mii-vs-lufu-sct-fev.md), [MII_VS_Lufu_SCT_FEV_FVC](ValueSet-mii-vs-lufu-sct-fev-fvc.md), [MII_VS_Lufu_SCT_FVC](ValueSet-mii-vs-lufu-sct-fvc.md), [MII_VS_Lufu_SCT_Findings](ValueSet-mii-vs-lufu-sct-findings.md), [MII_VS_Lufu_SCT_IRV_ERV](ValueSet-mii-vs-lufu-sct-irv-erv.md), [MII_VS_Lufu_SCT_Location](ValueSet-mii-vs-lufu-sct-location.md), [MII_VS_Lufu_SCT_MEF](ValueSet-mii-vs-lufu-sct-mef.md), [MII_VS_Lufu_SCT_Observable](ValueSet-mii-vs-lufu-sct-observable.md), [MII_VS_Lufu_SCT_PEF](ValueSet-mii-vs-lufu-sct-pef.md), [MII_VS_Lufu_SCT_Procedure](ValueSet-mii-vs-lufu-sct-procedure.md), [MII_VS_Lufu_SCT_Technique](ValueSet-mii-vs-lufu-sct-technique.md), [MII_VS_Lufu_SCT_VC](ValueSet-mii-vs-lufu-sct-vc.md), [Medication/mii-exa-lungenfunktion-methacholine](Medication-mii-exa-lungenfunktion-methacholine.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-co2](Observation-mii-exa-lungenfunktion-co2.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-luftfeuchtigkeit](Observation-mii-exa-lungenfunktion-luftfeuchtigkeit.md), [Observation/mii-exa-lungenfunktion-lufttemperatur](Observation-mii-exa-lungenfunktion-lufttemperatur.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md), [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md), [Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md), [Procedure/mii-exa-lungenfunktion-diffusion-messung](Procedure-mii-exa-lungenfunktion-diffusion-messung.md), [Procedure/mii-exa-lungenfunktion-provokationstest-messung](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md) and [Procedure/mii-exa-lungenfunktion-spirometrie-messung](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [DiagnosticReport/mii-exa-lungenfunktion-bodyplethysmographie-befund](DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund.md), [DiagnosticReport/mii-exa-lungenfunktion-diffusion-befund](DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund.md)... Show 115 more, [DiagnosticReport/mii-exa-lungenfunktion-provokationstest-befund](DiagnosticReport-mii-exa-lungenfunktion-provokationstest-befund.md), [DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund](DiagnosticReport-mii-exa-lungenfunktion-spirometrie-befund.md), [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md), [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md), [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Bodyplethysmographie_Messung](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie-messung.md), [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Diffusion_Messung](StructureDefinition-mii-pr-lungenfunktion-diffusion-messung.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis_Gabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.md), [MII_PR_Lungenfunktion_Dosis_Schwellwert](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md), [MII_PR_Lungenfunktion_Provokationstest_Messung](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md), [MII_PR_Lungenfunktion_Spirometrie_Messung](StructureDefinition-mii-pr-lungenfunktion-spirometrie-messung.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_Umgebung](StructureDefinition-mii-pr-lungenfunktion-umgebung.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [MII_VS_Lufu_SCT_FEV](ValueSet-mii-vs-lufu-sct-fev.md), [MII_VS_Lufu_SCT_FEV_FVC](ValueSet-mii-vs-lufu-sct-fev-fvc.md), [MII_VS_Lufu_SCT_FVC](ValueSet-mii-vs-lufu-sct-fvc.md), [MII_VS_Lufu_SCT_Findings](ValueSet-mii-vs-lufu-sct-findings.md), [MII_VS_Lufu_SCT_IRV_ERV](ValueSet-mii-vs-lufu-sct-irv-erv.md), [MII_VS_Lufu_SCT_Location](ValueSet-mii-vs-lufu-sct-location.md), [MII_VS_Lufu_SCT_MEF](ValueSet-mii-vs-lufu-sct-mef.md), [MII_VS_Lufu_SCT_Observable](ValueSet-mii-vs-lufu-sct-observable.md), [MII_VS_Lufu_SCT_PEF](ValueSet-mii-vs-lufu-sct-pef.md), [MII_VS_Lufu_SCT_Procedure](ValueSet-mii-vs-lufu-sct-procedure.md), [MII_VS_Lufu_SCT_Technique](ValueSet-mii-vs-lufu-sct-technique.md), [MII_VS_Lufu_SCT_VC](ValueSet-mii-vs-lufu-sct-vc.md), [Medication/mii-exa-lungenfunktion-methacholine](Medication-mii-exa-lungenfunktion-methacholine.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-co2](Observation-mii-exa-lungenfunktion-co2.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-luftfeuchtigkeit](Observation-mii-exa-lungenfunktion-luftfeuchtigkeit.md), [Observation/mii-exa-lungenfunktion-lufttemperatur](Observation-mii-exa-lungenfunktion-lufttemperatur.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md), [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md), [Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md), [Procedure/mii-exa-lungenfunktion-diffusion-messung](Procedure-mii-exa-lungenfunktion-diffusion-messung.md), [Procedure/mii-exa-lungenfunktion-provokationstest-messung](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md) and [Procedure/mii-exa-lungenfunktion-spirometrie-messung](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)... Show 84 more, [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_Gewicht](StructureDefinition-mii-pr-lungenfunktion-gewicht.md), [MII_PR_Lungenfunktion_Hb](StructureDefinition-mii-pr-lungenfunktion-hb.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-co2](Observation-mii-exa-lungenfunktion-co2.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-luftfeuchtigkeit](Observation-mii-exa-lungenfunktion-luftfeuchtigkeit.md), [Observation/mii-exa-lungenfunktion-lufttemperatur](Observation-mii-exa-lungenfunktion-lufttemperatur.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
-* [diagnosticServiceSectionId](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0074.html): [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md) and [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
-* [ActCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-lungenfunktion-kontakt](Encounter-mii-exa-lungenfunktion-kontakt.md)
-* [ObservationInterpretation](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ObservationInterpretation.html): [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md)... Show 45 more, [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
-* [RoleCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-RoleCode.html): [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Lungenfunktion_1_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.md), [MII_PR_Lungenfunktion_BF](StructureDefinition-mii-pr-lungenfunktion-bf.md)... Show 83 more, [MII_PR_Lungenfunktion_CO2_Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md), [MII_PR_Lungenfunktion_DLCO](StructureDefinition-mii-pr-lungenfunktion-dlco.md), [MII_PR_Lungenfunktion_DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.md), [MII_PR_Lungenfunktion_Diffusionskapzitaet](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.md), [MII_PR_Lungenfunktion_Dosis_Kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.md), [MII_PR_Lungenfunktion_Dosis_Schwellwert](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.md), [MII_PR_Lungenfunktion_FEV](StructureDefinition-mii-pr-lungenfunktion-fev.md), [MII_PR_Lungenfunktion_FEV_FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md), [MII_PR_Lungenfunktion_FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md), [MII_PR_Lungenfunktion_FVC](StructureDefinition-mii-pr-lungenfunktion-fvc.md), [MII_PR_Lungenfunktion_Fluss](StructureDefinition-mii-pr-lungenfunktion-fluss.md), [MII_PR_Lungenfunktion_IC](StructureDefinition-mii-pr-lungenfunktion-ic.md), [MII_PR_Lungenfunktion_IRV_ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md), [MII_PR_Lungenfunktion_KCO](StructureDefinition-mii-pr-lungenfunktion-kco.md), [MII_PR_Lungenfunktion_KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.md), [MII_PR_Lungenfunktion_Luftfeuchtigkeit](StructureDefinition-mii-pr-lungenfunktion-luftfeuchtigkeit.md), [MII_PR_Lungenfunktion_Lufttemperatur](StructureDefinition-mii-pr-lungenfunktion-lufttemperatur.md), [MII_PR_Lungenfunktion_MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md), [MII_PR_Lungenfunktion_PEF](StructureDefinition-mii-pr-lungenfunktion-pef.md), [MII_PR_Lungenfunktion_Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.md), [MII_PR_Lungenfunktion_R](StructureDefinition-mii-pr-lungenfunktion-r.md), [MII_PR_Lungenfunktion_RV](StructureDefinition-mii-pr-lungenfunktion-rv.md), [MII_PR_Lungenfunktion_RV_TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.md), [MII_PR_Lungenfunktion_R_Effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.md), [MII_PR_Lungenfunktion_R_Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md), [MII_PR_Lungenfunktion_TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md), [MII_PR_Lungenfunktion_Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.md), [MII_PR_Lungenfunktion_VA](StructureDefinition-mii-pr-lungenfunktion-va.md), [MII_PR_Lungenfunktion_VC](StructureDefinition-mii-pr-lungenfunktion-vc.md), [MII_PR_Lungenfunktion_Viskositaet](StructureDefinition-mii-pr-lungenfunktion-viskositaet.md), [MII_PR_Lungenfunktion_Volumen](StructureDefinition-mii-pr-lungenfunktion-volumen.md), [MII_PR_Lungenfunktion_Widerstand](StructureDefinition-mii-pr-lungenfunktion-widerstand.md), [MII_PR_Lungenfunktion_sG_Total](StructureDefinition-mii-pr-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-co2](Observation-mii-exa-lungenfunktion-co2.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md), [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-luftfeuchtigkeit](Observation-mii-exa-lungenfunktion-luftfeuchtigkeit.md), [Observation/mii-exa-lungenfunktion-lufttemperatur](Observation-mii-exa-lungenfunktion-lufttemperatur.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
+* [diagnosticServiceSectionId](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html): [MII_PR_Lungenfunktion_Befund](StructureDefinition-mii-pr-lungenfunktion-befund.md), [MII_PR_Lungenfunktion_Bodyplethysmographie](StructureDefinition-mii-pr-lungenfunktion-bodyplethysmographie.md), [MII_PR_Lungenfunktion_Diffusion](StructureDefinition-mii-pr-lungenfunktion-diffusion.md), [MII_PR_Lungenfunktion_Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md) and [MII_PR_Lungenfunktion_Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
+* [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-lungenfunktion-kontakt](Encounter-mii-exa-lungenfunktion-kontakt.md)
+* [ObservationInterpretation](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ObservationInterpretation.html): [Observation/mii-exa-lungenfunktion-bf](Observation-mii-exa-lungenfunktion-bf.md), [Observation/mii-exa-lungenfunktion-dlco](Observation-mii-exa-lungenfunktion-dlco.md)... Show 45 more, [Observation/mii-exa-lungenfunktion-dlcoc](Observation-mii-exa-lungenfunktion-dlcoc.md), [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md), [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md), [Observation/mii-exa-lungenfunktion-erv](Observation-mii-exa-lungenfunktion-erv.md), [Observation/mii-exa-lungenfunktion-fev1](Observation-mii-exa-lungenfunktion-fev1.md), [Observation/mii-exa-lungenfunktion-fev1-b](Observation-mii-exa-lungenfunktion-fev1-b.md), [Observation/mii-exa-lungenfunktion-fev1-fvc](Observation-mii-exa-lungenfunktion-fev1-fvc.md), [Observation/mii-exa-lungenfunktion-fev1-p3](Observation-mii-exa-lungenfunktion-fev1-p3.md), [Observation/mii-exa-lungenfunktion-fev1-p4](Observation-mii-exa-lungenfunktion-fev1-p4.md), [Observation/mii-exa-lungenfunktion-fev1-p5](Observation-mii-exa-lungenfunktion-fev1-p5.md), [Observation/mii-exa-lungenfunktion-frc](Observation-mii-exa-lungenfunktion-frc.md), [Observation/mii-exa-lungenfunktion-frc-b](Observation-mii-exa-lungenfunktion-frc-b.md), [Observation/mii-exa-lungenfunktion-frc-p3](Observation-mii-exa-lungenfunktion-frc-p3.md), [Observation/mii-exa-lungenfunktion-frc-p4](Observation-mii-exa-lungenfunktion-frc-p4.md), [Observation/mii-exa-lungenfunktion-frc-p5](Observation-mii-exa-lungenfunktion-frc-p5.md), [Observation/mii-exa-lungenfunktion-fvc](Observation-mii-exa-lungenfunktion-fvc.md), [Observation/mii-exa-lungenfunktion-hb](Observation-mii-exa-lungenfunktion-hb.md), [Observation/mii-exa-lungenfunktion-ic](Observation-mii-exa-lungenfunktion-ic.md), [Observation/mii-exa-lungenfunktion-kco](Observation-mii-exa-lungenfunktion-kco.md), [Observation/mii-exa-lungenfunktion-kcoc](Observation-mii-exa-lungenfunktion-kcoc.md), [Observation/mii-exa-lungenfunktion-mef25](Observation-mii-exa-lungenfunktion-mef25.md), [Observation/mii-exa-lungenfunktion-mef50](Observation-mii-exa-lungenfunktion-mef50.md), [Observation/mii-exa-lungenfunktion-mef75](Observation-mii-exa-lungenfunktion-mef75.md), [Observation/mii-exa-lungenfunktion-pef](Observation-mii-exa-lungenfunktion-pef.md), [Observation/mii-exa-lungenfunktion-pef-b](Observation-mii-exa-lungenfunktion-pef-b.md), [Observation/mii-exa-lungenfunktion-pef-p3](Observation-mii-exa-lungenfunktion-pef-p3.md), [Observation/mii-exa-lungenfunktion-pef-p4](Observation-mii-exa-lungenfunktion-pef-p4.md), [Observation/mii-exa-lungenfunktion-pef-p5](Observation-mii-exa-lungenfunktion-pef-p5.md), [Observation/mii-exa-lungenfunktion-r](Observation-mii-exa-lungenfunktion-r.md), [Observation/mii-exa-lungenfunktion-r-b](Observation-mii-exa-lungenfunktion-r-b.md), [Observation/mii-exa-lungenfunktion-r-p3](Observation-mii-exa-lungenfunktion-r-p3.md), [Observation/mii-exa-lungenfunktion-r-p4](Observation-mii-exa-lungenfunktion-r-p4.md), [Observation/mii-exa-lungenfunktion-r-p5](Observation-mii-exa-lungenfunktion-r-p5.md), [Observation/mii-exa-lungenfunktion-rv](Observation-mii-exa-lungenfunktion-rv.md), [Observation/mii-exa-lungenfunktion-rv-tlc](Observation-mii-exa-lungenfunktion-rv-tlc.md), [Observation/mii-exa-lungenfunktion-sg-total](Observation-mii-exa-lungenfunktion-sg-total.md), [Observation/mii-exa-lungenfunktion-sr-eff](Observation-mii-exa-lungenfunktion-sr-eff.md), [Observation/mii-exa-lungenfunktion-sr-total](Observation-mii-exa-lungenfunktion-sr-total.md), [Observation/mii-exa-lungenfunktion-sr-total-b](Observation-mii-exa-lungenfunktion-sr-total-b.md), [Observation/mii-exa-lungenfunktion-sr-total-p3](Observation-mii-exa-lungenfunktion-sr-total-p3.md), [Observation/mii-exa-lungenfunktion-sr-total-p4](Observation-mii-exa-lungenfunktion-sr-total-p4.md), [Observation/mii-exa-lungenfunktion-sr-total-p5](Observation-mii-exa-lungenfunktion-sr-total-p5.md), [Observation/mii-exa-lungenfunktion-tlc](Observation-mii-exa-lungenfunktion-tlc.md), [Observation/mii-exa-lungenfunktion-va](Observation-mii-exa-lungenfunktion-va.md) and [Observation/mii-exa-lungenfunktion-vc](Observation-mii-exa-lungenfunktion-vc.md)
+* [RoleCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-RoleCode.html): [Location/mii-exa-lungenfunktion-location](Location-mii-exa-lungenfunktion-location.md)
 
 
 * Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
@@ -95,7 +113,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   "language" : "en",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -122,11 +140,11 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot.1"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
-      "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion"
+      "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion"
     }],
     "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
   },
@@ -221,13 +239,13 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       }]
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion",
-  "version" : "2027.0.0-ballot.1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Lungenfunktion",
   "title" : "MII IG Kerndatensatz-Modul Lungenfunktion",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -251,19 +269,25 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_base",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_medikation",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.medikation",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
+  },
+  {
+    "id" : "de_medizininformatikinitiative_kerndatensatz_laborbefund",
+    "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
+    "packageId" : "de.medizininformatikinitiative.kerndatensatz.laborbefund",
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_basisprofil_r4",
@@ -275,506 +299,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
-    "version" : "2.0.0"
+    "version" : "3.0.0-ballot"
   },
   {
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2024+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-lungenfunktion-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -782,7 +322,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1007,7 +547,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1018,11 +558,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1077,7 +639,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/history.html"
+        "valueString" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/history.html"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1329,7 +891,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-bf"
       },
       "name" : "MII Example Lungenfunktion BF",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
     },
     {
       "extension" : [{
@@ -1344,7 +906,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DiagnosticReport/mii-exa-lungenfunktion-bodyplethysmographie-befund"
       },
       "name" : "MII Example Lungenfunktion Bodyplethysmographie Befund",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
     },
     {
       "extension" : [{
@@ -1359,7 +921,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
       },
       "name" : "MII Example Lungenfunktion Bodyplethysmographie Messung",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"
     },
     {
       "extension" : [{
@@ -1374,7 +936,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-co2"
       },
       "name" : "MII Example Lungenfunktion CO2-Konzentration",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"
     },
     {
       "extension" : [{
@@ -1389,7 +951,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DiagnosticReport/mii-exa-lungenfunktion-diffusion-befund"
       },
       "name" : "MII Example Lungenfunktion Diffusion Befund",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
     },
     {
       "extension" : [{
@@ -1404,7 +966,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
       },
       "name" : "MII Example Lungenfunktion Diffusion Messung",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
     },
     {
       "extension" : [{
@@ -1419,7 +981,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-dlco"
       },
       "name" : "MII Example Lungenfunktion DLCO",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
     },
     {
       "extension" : [{
@@ -1434,7 +996,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-dlcoc"
       },
       "name" : "MII Example Lungenfunktion DLCOc",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"
     },
     {
       "extension" : [{
@@ -1449,7 +1011,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-dosis-kumuliert"
       },
       "name" : "MII Example Lungenfunktion Dosis kumuliert",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
     },
     {
       "extension" : [{
@@ -1464,7 +1026,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-3"
       },
       "name" : "MII Example Lungenfunktion Dosisgabe",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
     },
     {
       "extension" : [{
@@ -1479,7 +1041,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-1"
       },
       "name" : "MII Example Lungenfunktion Dosisgabe 1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
     },
     {
       "extension" : [{
@@ -1494,7 +1056,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationAdministration/mii-exa-lungenfunktion-dosis-gabe-2"
       },
       "name" : "MII Example Lungenfunktion Dosisgabe 2",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
     },
     {
       "extension" : [{
@@ -1509,7 +1071,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-dosis-schwellwert"
       },
       "name" : "MII Example Lungenfunktion ERV",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
     },
     {
       "extension" : [{
@@ -1524,7 +1086,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-erv"
       },
       "name" : "MII Example Lungenfunktion ERV",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
     },
     {
       "extension" : [{
@@ -1539,7 +1101,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1"
       },
       "name" : "MII Example Lungenfunktion FEV 1",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     },
     {
       "extension" : [{
@@ -1554,7 +1116,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1-fvc"
       },
       "name" : "MII Example Lungenfunktion FEV1/FVC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
     },
     {
       "extension" : [{
@@ -1569,7 +1131,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-frc"
       },
       "name" : "MII Example Lungenfunktion FRC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
     },
     {
       "extension" : [{
@@ -1584,7 +1146,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fvc"
       },
       "name" : "MII Example Lungenfunktion FVC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"
     },
     {
       "extension" : [{
@@ -1599,7 +1161,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-hb"
       },
       "name" : "MII Example Lungenfunktion Hb",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1614,7 +1176,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-ic"
       },
       "name" : "MII Example Lungenfunktion IC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"
     },
     {
       "extension" : [{
@@ -1629,7 +1191,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-kco"
       },
       "name" : "MII Example Lungenfunktion KCO",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
     },
     {
       "extension" : [{
@@ -1644,7 +1206,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-kcoc"
       },
       "name" : "MII Example Lungenfunktion KCOc",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"
     },
     {
       "extension" : [{
@@ -1659,7 +1221,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-luftfeuchtigkeit"
       },
       "name" : "MII Example Lungenfunktion Luftfeuchtigkeit",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"
     },
     {
       "extension" : [{
@@ -1674,7 +1236,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-lufttemperatur"
       },
       "name" : "MII Example Lungenfunktion Lufttemperatur",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
     },
     {
       "extension" : [{
@@ -1689,7 +1251,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-mef25"
       },
       "name" : "MII Example Lungenfunktion MEF 25",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
     },
     {
       "extension" : [{
@@ -1704,7 +1266,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-mef50"
       },
       "name" : "MII Example Lungenfunktion MEF 50",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
     },
     {
       "extension" : [{
@@ -1719,7 +1281,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-mef75"
       },
       "name" : "MII Example Lungenfunktion MEF 75",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
     },
     {
       "extension" : [{
@@ -1734,7 +1296,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Medication/mii-exa-lungenfunktion-methacholine"
       },
       "name" : "MII Example Lungenfunktion Methacholin",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
     },
     {
       "extension" : [{
@@ -1749,7 +1311,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-pef"
       },
       "name" : "MII Example Lungenfunktion PEF",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     },
     {
       "extension" : [{
@@ -1764,7 +1326,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1-b"
       },
       "name" : "MII Example Lungenfunktion Provokation FEV 1 B",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     },
     {
       "extension" : [{
@@ -1779,7 +1341,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1-p3"
       },
       "name" : "MII Example Lungenfunktion Provokation FEV 1 P3",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     },
     {
       "extension" : [{
@@ -1794,7 +1356,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1-p4"
       },
       "name" : "MII Example Lungenfunktion Provokation FEV 1 P4",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     },
     {
       "extension" : [{
@@ -1809,7 +1371,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-fev1-p5"
       },
       "name" : "MII Example Lungenfunktion Provokation FEV 1 P5",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     },
     {
       "extension" : [{
@@ -1824,7 +1386,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-frc-b"
       },
       "name" : "MII Example Lungenfunktion Provokation FRC B",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
     },
     {
       "extension" : [{
@@ -1839,7 +1401,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-frc-p3"
       },
       "name" : "MII Example Lungenfunktion Provokation FRC P3",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
     },
     {
       "extension" : [{
@@ -1854,7 +1416,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-frc-p4"
       },
       "name" : "MII Example Lungenfunktion Provokation FRC P4",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
     },
     {
       "extension" : [{
@@ -1869,7 +1431,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-frc-p5"
       },
       "name" : "MII Example Lungenfunktion Provokation FRC P5",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
     },
     {
       "extension" : [{
@@ -1884,7 +1446,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-pef-b"
       },
       "name" : "MII Example Lungenfunktion Provokation PEF B",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     },
     {
       "extension" : [{
@@ -1899,7 +1461,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-pef-p3"
       },
       "name" : "MII Example Lungenfunktion Provokation PEF P3",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     },
     {
       "extension" : [{
@@ -1914,7 +1476,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-pef-p4"
       },
       "name" : "MII Example Lungenfunktion Provokation PEF P4",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     },
     {
       "extension" : [{
@@ -1929,7 +1491,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-pef-p5"
       },
       "name" : "MII Example Lungenfunktion Provokation PEF P5",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     },
     {
       "extension" : [{
@@ -1944,7 +1506,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-r-b"
       },
       "name" : "MII Example Lungenfunktion Provokation R tot B",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     },
     {
       "extension" : [{
@@ -1959,7 +1521,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-r-p3"
       },
       "name" : "MII Example Lungenfunktion Provokation R tot P3",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     },
     {
       "extension" : [{
@@ -1974,7 +1536,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-r-p4"
       },
       "name" : "MII Example Lungenfunktion Provokation R tot P4",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     },
     {
       "extension" : [{
@@ -1989,7 +1551,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-r-p5"
       },
       "name" : "MII Example Lungenfunktion Provokation R tot P5",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     },
     {
       "extension" : [{
@@ -2004,7 +1566,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-total-b"
       },
       "name" : "MII Example Lungenfunktion Provokation sR tot Base",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     },
     {
       "extension" : [{
@@ -2019,7 +1581,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-total-p3"
       },
       "name" : "MII Example Lungenfunktion Provokation sR tot P3",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     },
     {
       "extension" : [{
@@ -2034,7 +1596,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-total-p4"
       },
       "name" : "MII Example Lungenfunktion Provokation sR tot P4",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     },
     {
       "extension" : [{
@@ -2049,7 +1611,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-total-p5"
       },
       "name" : "MII Example Lungenfunktion Provokation sR tot P5",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     },
     {
       "extension" : [{
@@ -2064,7 +1626,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DiagnosticReport/mii-exa-lungenfunktion-provokationstest-befund"
       },
       "name" : "MII Example Lungenfunktion Provokationstest Befund",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
     },
     {
       "extension" : [{
@@ -2079,7 +1641,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
       },
       "name" : "MII Example Lungenfunktion Provokationstest Messung",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"
     },
     {
       "extension" : [{
@@ -2094,7 +1656,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-r"
       },
       "name" : "MII Example Lungenfunktion R tot",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     },
     {
       "extension" : [{
@@ -2109,7 +1671,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-eff"
       },
       "name" : "MII Example Lungenfunktion R tot",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"
     },
     {
       "extension" : [{
@@ -2124,7 +1686,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sr-total"
       },
       "name" : "MII Example Lungenfunktion R tot",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     },
     {
       "extension" : [{
@@ -2139,7 +1701,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-rv"
       },
       "name" : "MII Example Lungenfunktion RV",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
     },
     {
       "extension" : [{
@@ -2154,7 +1716,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-rv-tlc"
       },
       "name" : "MII Example Lungenfunktion RV/TLC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"
     },
     {
       "extension" : [{
@@ -2169,7 +1731,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-sg-total"
       },
       "name" : "MII Example Lungenfunktion sG total",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
     },
     {
       "extension" : [{
@@ -2184,7 +1746,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DiagnosticReport/mii-exa-lungenfunktion-spirometrie-befund"
       },
       "name" : "MII Example Lungenfunktion Spirometrie Befund",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"
     },
     {
       "extension" : [{
@@ -2199,7 +1761,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
       },
       "name" : "MII Example Lungenfunktion Spirometrie Messung",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"
     },
     {
       "extension" : [{
@@ -2214,7 +1776,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-tlc"
       },
       "name" : "MII Example Lungenfunktion TLC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"
     },
     {
       "extension" : [{
@@ -2229,7 +1791,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-lungenfunktion-location"
       },
       "name" : "MII Example Lungenfunktion Umgebung",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"
     },
     {
       "extension" : [{
@@ -2244,7 +1806,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-va"
       },
       "name" : "MII Example Lungenfunktion VA",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"
     },
     {
       "extension" : [{
@@ -2259,7 +1821,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-lungenfunktion-vc"
       },
       "name" : "MII Example Lungenfunktion VC",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
     },
     {
       "extension" : [{
@@ -2460,13 +2022,29 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-lungenfunktion-dosis.html"
+        "valueUri" : "StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis"
+        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
       },
-      "name" : "MII PR Lungenfunktion Dosis",
-      "description" : "Dieses Profil beschreibt die Messung der Dosis.",
+      "name" : "MII PR Lungenfunktion Dosis kumuliert",
+      "description" : "Dieses Profil beschreibt die Messung der kumulierten Dosis.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
+      },
+      "name" : "MII PR Lungenfunktion Dosis Schwellwert",
+      "description" : "Dieses Profil beschreibt die Messung der Schwellwertdosis.",
       "exampleBoolean" : false
     },
     {
@@ -2563,38 +2141,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII PR Lungenfunktion FVC",
       "description" : "Dieses Profil beschreibt die Messung der forcierten Vitalkapazität.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-lungenfunktion-gewicht.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-lungenfunktion-gewicht"
-      },
-      "name" : "MII PR Lungenfunktion Gewicht",
-      "description" : "Dieses Beobachtung beschreibt eine Gewichtsressource.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-lungenfunktion-hb.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-lungenfunktion-hb"
-      },
-      "name" : "MII PR Lungenfunktion Hb",
-      "description" : "Dieses Profil beschreibt die Messung des Hämoglobin.",
       "exampleBoolean" : false
     },
     {
@@ -3244,22 +2790,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-lufu-lnc-procedure.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/mii-vs-lufu-lnc-procedure"
-      },
-      "name" : "MII VS Lufu LNC Procedure Report",
-      "description" : "Import the ValueSet for lungfunction",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-lufu-lnc-r.html"
       }],
       "reference" : {
@@ -3573,10 +3103,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -3594,10 +3120,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -3616,10 +3138,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -3637,10 +3155,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -3659,10 +3173,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -3682,10 +3192,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -3704,10 +3210,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -3726,10 +3228,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -3748,10 +3246,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -3770,10 +3264,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -3792,10 +3282,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -3814,10 +3300,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -3836,10 +3318,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -3858,10 +3336,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -3880,10 +3354,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -3902,10 +3372,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-lungenfunktion.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-lungenfunktion.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -3924,10 +3390,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -4000,7 +3462,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

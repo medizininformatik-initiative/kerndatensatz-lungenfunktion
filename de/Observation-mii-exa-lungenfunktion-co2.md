@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion CO2-Konzentration - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion CO2-Konzentration**
+# MII Example Lungenfunktion CO2-Konzentration - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion CO2-Konzentration
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md)
+Profil: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lungenfunktion-co2-konzentration.md)
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profile: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lu
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
-**focus**: [Location: type = Patient's Residence; physicalType = Location inside building (environment)](Location-mii-exa-lungenfunktion-location.md)
+**focus**: [Unnamed Location (Patient's Residence)](Location-mii-exa-lungenfunktion-location.md)
 
 **issued**: 2024-07-19 13:03:20+0200
 
@@ -37,7 +33,7 @@ Profile: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lu
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-co2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"]
   },
   "status" : "final",
   "category" : [{
@@ -49,7 +45,6 @@ Profile: [MII PR Lungenfunktion CO2 Konzentration](StructureDefinition-mii-pr-lu
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "250780004",
       "display" : "Carbon dioxide concentration (observable entity)"
     }]

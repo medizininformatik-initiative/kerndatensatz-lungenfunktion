@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion FEV1/FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion FEV1/FVC**
+# MII Example Lungenfunktion FEV1/FVC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion FEV1/FVC
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md)
+Profil: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
@@ -44,9 +40,9 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
 * [Observation Forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-fev1.md)
 * [Observation Forced vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-fvc.md)
 
-> **component****code**: Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)**value**: 105 % (Details: UCUM code% = '%')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 0.7
+
+> **component****code**: Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)**value**: 105 % (Details: UCUM code% = '%')
 
 
 
@@ -57,7 +53,7 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-fev1-fvc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -72,7 +68,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "251944000",
       "display" : "Forced expired volume in one second/forced vital capacity ratio (observable entity)"
     }]
@@ -95,7 +90,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -117,7 +111,19 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.7,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
         "code" : "310360002",
         "display" : "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
       }]
@@ -126,20 +132,6 @@ Profile: [MII PR Lungenfunktion FEV/FVC](StructureDefinition-mii-pr-lungenfunkti
       "value" : 105,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.7,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

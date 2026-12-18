@@ -1,14 +1,8 @@
-# Startseite - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_IG_Lungenfunktion |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einleitung
 
@@ -18,16 +12,16 @@ Das Kerndatensatzmodul Lungenfunktion umfasst Informationen zu Messungen und zur
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-15 |
-| Version | 2027.0.0-ballot.1 (CalVer`JJJJ.n.n`) |
-| Status | Ballot |
+| Datum | 2026-12-18 |
+| Version | 2027.0.0 |
+| Status | aktiv |
 | Realm | DE |
 
 ### Zielgruppe
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
@@ -61,6 +55,7 @@ Fragen zu dieser Publikation können im HL7-FHIR-Zulip [chat.fhir.org](https://c
 ### Autor:innen (in alphabetischer Reihenfolge)
 
 * Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+* Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 * Thimo Andre Hölter, Charité Berlin (CHA)
 * Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 * Maximilian Meixner, Charité Berlin (CHA)

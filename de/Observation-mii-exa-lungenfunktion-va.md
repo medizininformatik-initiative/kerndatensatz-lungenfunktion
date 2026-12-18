@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion VA - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion VA**
+# MII Example Lungenfunktion VA - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion VA
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md)
+Profil: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va.md)
 
 **partOf**: [Procedure Carbon monoxide diffusing capacity measurement (procedure)](Procedure-mii-exa-lungenfunktion-diffusion-messung.md)
 
@@ -39,11 +35,12 @@ Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va
 | - | **Low** |
 | * | 5.11 L (Details: UCUM codeL = 'L') |
 
-> **component****code**: TODO**value**: 6.3 L (Details: UCUM codeL = 'L')
+### Components
 
-> **component****code**: TODO**value**: 77 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -2
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Z-score calculation technique (qualifier value) | -2 |
 
 
 
@@ -54,7 +51,7 @@ Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-va",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -69,7 +66,6 @@ Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "251953007",
       "display" : "Alveolar volume (observable entity)"
     }]
@@ -92,7 +88,6 @@ Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -108,35 +103,6 @@ Profile: [MII PR Lungenfunktion VA](StructureDefinition-mii-pr-lungenfunktion-va
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 6.3,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "L"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 77,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

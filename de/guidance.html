@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Anleitung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1</title>
+    <title>Anleitung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2"}
     h3,h4,h5,h6{--heading-prefix:"2.0"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Lungenfunktion</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -231,18 +234,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -253,7 +258,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Anleitung</b></li>
@@ -276,11 +281,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Lungenfunktion (Pulmonary Function) (v2027.0.0-ballot.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-lungenfunktion/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Lungenfunktion (Pulmonary Function) (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-lungenfunktion/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Anleitung</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -296,20 +309,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#allgemeine-hinweise" id="markdown-toc-allgemeine-hinweise">Allgemeine Hinweise</a></li>
   <li><a href="#fachliche-einordnung" id="markdown-toc-fachliche-einordnung">Fachliche Einordnung</a></li>
+  <li><a href="#grundstruktur" id="markdown-toc-grundstruktur">Grundstruktur</a></li>
+  <li><a href="#funktionstests" id="markdown-toc-funktionstests">Funktionstests</a></li>
+  <li><a href="#status" id="markdown-toc-status">Status</a></li>
   <li><a href="#anwendungsszenarien" id="markdown-toc-anwendungsszenarien">Anwendungsszenarien</a></li>
+  <li><a href="#erstdiagnostik-und-schweregradeinteilung-einer-copd" id="markdown-toc-erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</a></li>
+  <li><a href="#verlaufskontrolle-einer-interstitiellen-lungenerkrankung" id="markdown-toc-verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</a></li>
+  <li><a href="#broncho-provokationstestung-bei-asthmaverdacht" id="markdown-toc-broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</a></li>
 </ul>
 
 </div>
-<!-- markdownlint-disable MD041 -->
-<!--
-  ANLEITUNG — deutsche Übersetzung der Quellseite input/pagecontent/guidance.md.
-  Inhalt migriert aus dem Guide-Baum mii-ig-lungenfunktion-de-v2026
-  (main@c2fe7fe): BeschreibungModul.page.md (Abschnitte Grundstruktur,
-  Funktionstests, Status) und
-  AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md
-  (Anwendungsszenarien). Migriert 2026-08-28.
--->
-
 <p>Dieser Abschnitt bündelt die fachliche Anleitung zur Umsetzung und Nutzung des
 Moduls <strong>Lungenfunktion</strong>.</p>
 
@@ -335,7 +344,7 @@ bislang kaum erschlossen. Das Modul ermöglicht die strukturierte Erfassung der
 zentralen diagnostischen Verfahren zusammen mit den Einflussfaktoren, die für
 eine differenzierte funktionelle Beurteilung erforderlich sind.</p>
 
-<h4 id="grundstruktur">Grundstruktur</h4>
+<h3 id="grundstruktur">Grundstruktur</h3>
 
 <p>Jede durchgeführte Untersuchung wird durch einen DiagnosticReport
 (Lungenfunktionstest) und eine zugehörige Procedure (Lungenfunktionsmessung)
@@ -353,22 +362,22 @@ sondern auch in ihrer Interpretation standortübergreifend vergleichbar.</p>
 durch anamnestische Informationen ergänzt, die als referenzierte Anamnesedaten
 eingebunden sind.</p>
 
-<h4 id="funktionstests">Funktionstests</h4>
+<h3 id="funktionstests">Funktionstests</h3>
 
 <p>Im Abschnitt Funktionstest ist explizit definiert, aus welchen Einzelmessungen
 sich die jeweiligen Verfahren zusammensetzen können. Berücksichtigt werden:</p>
 
 <ul>
-  <li><strong>Spirometrie</strong> — statische und dynamische Volumina (VC IN, FVC, VC MAX, IC,
-ERV, FEV 1, FIV 1), Flusswerte (PEF, FEF 25/50/75, MEF 25/50/75),
-Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC IN, FEV 1 % FVC /
-Tiffeneau-Index, FEV 1 % VC MAX).</li>
+  <li><strong>Spirometrie</strong> — statische und dynamische Volumina (VC, FVC, IC,
+ERV, FEV 1), Flusswerte (PEF, MEF 25/50/75),
+Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC, FEV 1 % FVC /
+Tiffeneau-Index).</li>
   <li><strong>Bodyplethysmographie</strong> — die spirometrischen Parameter zuzüglich der
 Widerstands- und Leitwertgrößen (R tot, sR tot, sR eff, sG tot) sowie der nur
-plethysmographisch bestimmbaren Volumina (FRCpleth, RV, TLC, RV % TLC).</li>
-  <li><strong>Diffusionsmessung im Single-Breath-Verfahren</strong> — DLCO_SB, KCO_SB, VA_SB und
-die Hb-korrigierten Werte (DLCOcSB, KCOcSB) sowie die im selben Manöver
-mitbestimmten Volumina (VIN_SB, TLC_SB, FRC_SB, ERV_SB, RV_SB, RV%TLC_SB).
+plethysmographisch bestimmbaren Volumina (FRC, RV, TLC, RV % TLC).</li>
+  <li><strong>Diffusionsmessung im Single-Breath-Verfahren</strong> — DLCO, KCO, VA und
+die Hb-korrigierten Werte (DLCOc, KCOc) sowie die im selben Manöver
+mitbestimmten Volumina (VC, TLC, FRC, ERV, RV, RV%TLC).
 Der Hämoglobinwert wird mitgeführt, da er für die Interpretation der
 Diffusionskapazität erforderlich ist.</li>
   <li><strong>Broncho-Provokationstestung</strong> — der Testverlauf wird stufenweise abgebildet
@@ -381,7 +390,7 @@ fehlende Reversibilität in einem einzelnen Test schließt ein Asthma jedoch
 nicht aus.</li>
 </ul>
 
-<h4 id="status">Status</h4>
+<h3 id="status">Status</h3>
 
 <p>Das Informationsmodell wurde mit dem Modul-3-Projekt CALM-QE und dem MII-Projekt
 SOMNOLINK sowie mit Blick auf die ISiK- und ICU-Spezifikationen abgestimmt. Es
@@ -391,7 +400,7 @@ inkrementellen Verfeinerungsprozess.</p>
 
 <h3 id="anwendungsszenarien">Anwendungsszenarien</h3>
 
-<h4 id="erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</h4>
+<h3 id="erstdiagnostik-und-schweregradeinteilung-einer-copd">Erstdiagnostik und Schweregradeinteilung einer COPD</h3>
 
 <p>Ein Patient mit langjähriger Raucheranamnese stellt sich mit Belastungsdyspnoe
 und chronischem Husten vor. Zur Abklärung wird eine Bodyplethysmographie
@@ -419,7 +428,7 @@ gesicherter COPD-Diagnose weisen einen FEV-1-Wert unter 50 % des Sollwerts
 auf?" lassen sich die benötigten Daten durch die FHIR-Implementierung ohne
 manuelle Befundsichtung auswerten.</p>
 
-<h4 id="verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</h4>
+<h3 id="verlaufskontrolle-einer-interstitiellen-lungenerkrankung">Verlaufskontrolle einer interstitiellen Lungenerkrankung</h3>
 
 <p>Bei einer Patientin mit bekannter Lungenfibrose wird halbjährlich eine
 Verlaufskontrolle mit Spirometrie und Diffusionsmessung im
@@ -439,7 +448,7 @@ dann, wenn zwischenzeitlich das Messplatzsystem gewechselt wurde. Damit werden
 Fragestellungen wie „Bei wie vielen Patientinnen und Patienten mit ILD ist die
 FVC innerhalb von zwölf Monaten um mehr als 10 % gefallen?" auswertbar.</p>
 
-<h4 id="broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</h4>
+<h3 id="broncho-provokationstestung-bei-asthmaverdacht">Broncho-Provokationstestung bei Asthmaverdacht</h3>
 
 <p>Eine Patientin berichtet über anfallsartige Atemnot bei körperlicher Belastung,
 zeigt in der Spirometrie jedoch einen unauffälligen Befund. Zur Abklärung einer
@@ -473,9 +482,11 @@ Fragestellungen nur durch manuelle Nachrecherche zu beantworten.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -483,8 +494,12 @@ Fragestellungen nur durch manuelle Nachrecherche zu beantworten.</p>
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Sep 15, 2026 09:16+0000">2026-09-15</span>
+          Package de.medizininformatikinitiative.kerndatensatz.lungenfunktion#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-18 13:50:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -494,9 +509,8 @@ Fragestellungen nur durch manuelle Nachrecherche zu beantworten.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -507,10 +521,25 @@ Fragestellungen nur durch manuelle Nachrecherche zu beantworten.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

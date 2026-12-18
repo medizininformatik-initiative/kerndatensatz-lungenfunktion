@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Spirometrie Befund - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion Spirometrie Befund**
+# MII Example Lungenfunktion Spirometrie Befund - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel DiagnosticReport: MII Example Lungenfunktion Spirometrie Befund
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
+Profil: [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfunktion-spirometrie.md)
 
-## Open spirometry (procedure) (Pulmonary function report (record artifact)) 
+### Open spirometry (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |
@@ -25,39 +21,39 @@ Profile: [MII PR Lungenfunktion Spirometrie](StructureDefinition-mii-pr-lungenfu
 **Report Details**
 
 * **Code**: [Forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-fev1.md)
-  * **Value**: 2.23 L (Details: UCUM codeL = 'L')
+  * **Wert**: 2.23 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >2.98 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
 * **Code**: [Forced vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-fvc.md)
-  * **Value**: 2.65 L (Details: UCUM codeL = 'L')
+  * **Wert**: 2.65 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >3.76 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
 * **Code**: [Forced expired volume in one second/forced vital capacity ratio (observable entity)](Observation-mii-exa-lungenfunktion-fev1-fvc.md)
-  * **Value**: 83.93 % (Details: UCUM code% = '%')
+  * **Wert**: 83.93 % (Details: UCUM code% = '%')
   * **Reference Range**: >68.88 % (Details: UCUM code% = '%')
   * **Flags**: Final,Normal
 * **Code**: [Maximum expiratory flow rate at 25 percent of vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-mef25.md)
-  * **Value**: 1.21 L/s (Details: UCUM codeL/s = 'L/s')
+  * **Wert**: 1.21 L/s (Details: UCUM codeL/s = 'L/s')
   * **Reference Range**: >0.57 L/s (Details: UCUM codeL/s = 'L/s')
   * **Flags**: Final,Normal
 * **Code**: [Maximum expiratory flow rate at 50 percent of vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-mef50.md)
-  * **Value**: 2.81 L/s (Details: UCUM codeL/s = 'L/s')
+  * **Wert**: 2.81 L/s (Details: UCUM codeL/s = 'L/s')
   * **Reference Range**: >2.59 L/s (Details: UCUM codeL/s = 'L/s')
   * **Flags**: Final,Normal
 * **Code**: [Maximum expiratory flow rate at 75 percent of vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-mef75.md)
-  * **Value**: 3.74 L/s (Details: UCUM codeL/s = 'L/s')
+  * **Wert**: 3.74 L/s (Details: UCUM codeL/s = 'L/s')
   * **Reference Range**: >4.83 L/s (Details: UCUM codeL/s = 'L/s')
   * **Flags**: Final,Normal
 * **Code**: [Peak expiratory flow rate (observable entity)](Observation-mii-exa-lungenfunktion-pef.md)
-  * **Value**: 3.82 L/s (Details: UCUM codeL/s = 'L/s')
+  * **Wert**: 3.82 L/s (Details: UCUM codeL/s = 'L/s')
   * **Reference Range**: >6.79 L/s (Details: UCUM codeL/s = 'L/s')
   * **Flags**: Final,Normal
 * **Code**: [Inspiratory vital capacity (observable entity)](Observation-mii-exa-lungenfunktion-vc.md)
-  * **Value**: 1.98 L (Details: UCUM codeL = 'L')
+  * **Wert**: 1.98 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >3.7 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
 * **Code**: [Expiratory reserve volume (observable entity)](Observation-mii-exa-lungenfunktion-erv.md)
-  * **Value**: 0.23 L (Details: UCUM codeL = 'L')
+  * **Wert**: 0.23 L (Details: UCUM codeL = 'L')
   * **Reference Range**: >1.31 L (Details: UCUM codeL = 'L')
   * **Flags**: Final,Normal
 
@@ -76,13 +72,12 @@ Increased lung compliance
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-lungenfunktion-spirometrie-befund",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"]
   },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "720449003",
       "display" : "Pulmonary function report (record artifact)"
     }]
@@ -90,7 +85,6 @@ Increased lung compliance
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "258058009",
       "display" : "Open spirometry (procedure)"
     }]
@@ -134,7 +128,6 @@ Increased lung compliance
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "21368004",
       "display" : "Increased lung compliance (finding)"
     }]

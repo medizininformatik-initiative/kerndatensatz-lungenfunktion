@@ -1,0 +1,1 @@
+This Observation represents the corrected calculated transfer coefficient for carbon monoxide. It is calculated as the corrected diffusing capacity divided by the alveolar volume. The correction is applied using the measured haemoglobin value.

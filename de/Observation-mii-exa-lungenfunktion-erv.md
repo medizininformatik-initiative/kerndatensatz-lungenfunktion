@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion ERV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion ERV**
+# MII Example Lungenfunktion ERV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion ERV
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md)
+Profil: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lungenfunktion-irv-erv.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
@@ -39,9 +35,12 @@ Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lung
 | - | **Low** |
 | * | 1.31 L (Details: UCUM codeL = 'L') |
 
-> **component****code**: Expiratory reserve Predicted**value**: 1.31 L (Details: UCUM codeL = 'L')
+### Components
 
-> **component****code**: TODO**value**: 18 % (Details: UCUM code% = '%')
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Expiratory reserve Predicted | 1.31 L (Details: UCUM codeL = 'L') |
 
 
 
@@ -52,7 +51,7 @@ Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lung
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-erv",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -67,7 +66,6 @@ Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lung
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "55532004",
       "display" : "Expiratory reserve volume (observable entity)"
     }]
@@ -90,7 +88,6 @@ Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lung
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -114,20 +111,6 @@ Profile: [MII PR Lungenfunktion Reserve Volumen](StructureDefinition-mii-pr-lung
       "value" : 1.31,
       "system" : "http://unitsofmeasure.org",
       "code" : "L"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
     }
   }]
 }

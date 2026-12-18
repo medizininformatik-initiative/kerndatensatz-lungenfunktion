@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Dosis kumuliert - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Dosis kumuliert**
+# MII Example Lungenfunktion Dosis kumuliert - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Dosis kumuliert
 
@@ -12,20 +8,20 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.md)
+Profile: [MII PR Lungenfunktion Dosis kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.md)
 
 **partOf**: 
 
 * [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-2.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-3.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-2.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-3.md)
 
 **status**: Final
 
 **category**: Procedure
 
-**code**: Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)
+**code**: Methacholine [Mass] of Dose
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -44,7 +40,7 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-dosis-kumuliert",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -67,10 +63,9 @@ Profile: [MII PR Lungenfunktion Dosis](StructureDefinition-mii-pr-lungenfunktion
   }],
   "code" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "1376040001",
-      "display" : "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
+      "system" : "http://loinc.org",
+      "code" : "65866-6",
+      "display" : "Methacholine [Mass] of Dose"
     }]
   },
   "subject" : {

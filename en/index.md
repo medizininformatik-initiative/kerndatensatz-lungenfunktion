@@ -1,14 +1,6 @@
-# Home - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ImplementationGuide/mii-ig-lungenfunktion | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_IG_Lungenfunktion |
 
 ### Introduction
 
@@ -18,9 +10,9 @@ The Pulmonary Function module covers measurements and the classification of pulm
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-15 |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
-| Status | Ballot |
+| Date | 2026-12-18 |
+| Version | 2027.0.0 |
+| Status | active |
 | Realm | DE |
 
 ### Target audience
@@ -40,7 +32,7 @@ Data Integration Centers (DIC), software developers and system architects buildi
 
 ### Related guides
 
-This module is part of the MII Core Dataset and reuses the modules PERSON, FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR (procedure), MEDIKATION (medication) and INTENSIVMEDIZIN (intensive care) instead of profiling their content independently; the individual relationships are described in the [Guidance for Implementers](implementer-guidance.md). The other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
+This module is part of the MII Core Dataset and reuses the modules PERSON, FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR (procedure) and MEDIKATION (medication) instead of profiling their content independently; the individual relationships are described in the [Guidance for Implementers](implementer-guidance.md). The other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
 More FHIR implementation guides can be found in the official **[FHIR IG Registry](https://fhir.org/guides/registry/)** (source: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 
@@ -59,6 +51,7 @@ Questions about this publication can be asked on the HL7 FHIR Zulip [chat.fhir.o
 ### Authors (in alphabetical order)
 
 * Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+* Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 * Thimo Andre Hölter, Charité Berlin (CHA)
 * Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 * Maximilian Meixner, Charité Berlin (CHA)

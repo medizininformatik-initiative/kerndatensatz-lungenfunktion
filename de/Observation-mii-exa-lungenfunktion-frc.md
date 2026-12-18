@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion FRC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion FRC**
+# MII Example Lungenfunktion FRC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion FRC
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md)
+Profil: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-frc.md)
 
 **partOf**: [Procedure Total body plethysmography (procedure)](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 
@@ -39,11 +35,9 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
 | - | **Low** |
 | * | 2.43 L (Details: UCUM codeL = 'L') |
 
-> **component****code**: Functional residual capacity Predicted**value**: 3.42 L (Details: UCUM codeL = 'L')
-
-> **component****code**: TODO**value**: 102 % (Details: UCUM code% = '%')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 0.1
+
+> **component****code**: Functional residual capacity Predicted**value**: 3.42 L (Details: UCUM codeL = 'L')
 
 
 
@@ -54,7 +48,7 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-frc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -91,7 +85,6 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -106,6 +99,19 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.1,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "19847-3",
         "display" : "Functional residual capacity Predicted"
@@ -115,34 +121,6 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
       "value" : 3.42,
       "system" : "http://unitsofmeasure.org",
       "code" : "L"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 102,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.1,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

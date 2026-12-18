@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation FRC B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation FRC B**
+# MII Example Lungenfunktion Provokation FRC B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation FRC B
 
@@ -48,7 +44,7 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-frc-b",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -85,7 +81,6 @@ Profile: [MII PR Lungenfunktion FRC](StructureDefinition-mii-pr-lungenfunktion-f
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]

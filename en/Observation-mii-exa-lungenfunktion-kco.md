@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion KCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion KCO**
+# MII Example Lungenfunktion KCO - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion KCO
 
@@ -44,11 +40,11 @@ Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-k
 * [Observation Diffusion capacity.carbon monoxide](Observation-mii-exa-lungenfunktion-dlco.md)
 * [Observation Alveolar volume (observable entity)](Observation-mii-exa-lungenfunktion-va.md)
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
+
 > **component****code**: Diffusion capacity/Alveolar volume Predicted**value**: 1.52 mmol/(min.kPa.L) (Details: UCUM codemmol/(min.kPa.L) = 'mmol/(min.kPa.L)')
 
 > **component****code**: (Diffusion capacity/Alveolar volume)/predicted**value**: 112 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: 0.8
 
 
 
@@ -59,7 +55,7 @@ Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-k
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-kco",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -96,7 +92,6 @@ Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-k
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -115,6 +110,19 @@ Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-k
     "reference" : "Observation/mii-exa-lungenfunktion-va"
   }],
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 0.8,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
@@ -140,20 +148,6 @@ Profile: [MII PR Lungenfunktion KCO](StructureDefinition-mii-pr-lungenfunktion-k
       "value" : 112,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.8,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Methacholin - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Methacholin**
+# MII Example Lungenfunktion Methacholin - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Medication: MII Example Lungenfunktion Methacholin
 
@@ -14,11 +10,11 @@
 
 Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.md)
 
-**code**: Provokit® 0,33%
+**code**: Provokit® 0,33% 10x2 Durchstechfl. N1
 
-> **ingredient****item**: Methacholine chloride (substance)**strength**: 33 mg (Details: UCUM codemg = 'mg')/10 ml (Details: UCUM codeml = 'ml')
+> **ingredient****item**: Methacholine chloride (substance)**isActive**: true**strength**: 33 mg (Details: UCUM codemg = 'mg')/10 ml (Details: UCUM codeml = 'ml')
 
-> **ingredient****item**: Water (substance)
+> **ingredient****item**: Water (substance)**isActive**: false
 
 
 
@@ -29,24 +25,24 @@ Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenf
   "resourceType" : "Medication",
   "id" : "mii-exa-lungenfunktion-methacholine",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"]
   },
   "code" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/ifa/pzn",
       "code" : "00171345",
-      "display" : "Provokit® 0,33%"
+      "display" : "Provokit® 0,33% 10x2 Durchstechfl. N1"
     }]
   },
   "ingredient" : [{
     "itemCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "109196007",
         "display" : "Methacholine chloride (substance)"
       }]
     },
+    "isActive" : true,
     "strength" : {
       "numerator" : {
         "value" : 33,
@@ -66,11 +62,11 @@ Profile: [MII PR Lungenfunktion Methacholine](StructureDefinition-mii-pr-lungenf
     "itemCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "11713004",
         "display" : "Water (substance)"
       }]
-    }
+    },
+    "isActive" : false
   }]
 }
 

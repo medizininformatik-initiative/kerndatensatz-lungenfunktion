@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion VC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion VC**
+# MII Example Lungenfunktion VC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion VC
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
+Profil: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
@@ -39,11 +35,11 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
 | - | **Low** |
 | * | 3.7 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.7
+
 > **component****code**: Vital capacity [Volume] Respiratory system Predicted**value**: 4.62 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Percentage of predicted vital capacity (observable entity)**value**: 43 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -4.7
 
 
 
@@ -54,7 +50,7 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-vc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -69,7 +65,6 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "251913009",
       "display" : "Inspiratory vital capacity (observable entity)"
     }]
@@ -92,7 +87,6 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -105,6 +99,19 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
     }
   }],
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -4.7,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
@@ -122,7 +129,6 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "445389005",
         "display" : "Percentage of predicted vital capacity (observable entity)"
       }]
@@ -131,20 +137,6 @@ Profile: [MII PR Lungenfunktion VC](StructureDefinition-mii-pr-lungenfunktion-vc
       "value" : 43,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -4.7,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

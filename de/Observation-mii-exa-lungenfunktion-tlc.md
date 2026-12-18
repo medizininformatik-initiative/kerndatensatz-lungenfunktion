@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion TLC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion TLC**
+# MII Example Lungenfunktion TLC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion TLC
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md)
+Profil: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.md)
 
 **partOf**: [Procedure Total body plethysmography (procedure)](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 
@@ -39,11 +35,11 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
 | - | **Low** |
 | * | 5.67 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -2.6
+
 > **component****code**: Total lung capacity Predicted**value**: 6.82 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Total lung capacity measured/predicted by Plethysmograph body box**value**: 73 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -2.6
 
 
 
@@ -54,7 +50,7 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-tlc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -69,7 +65,6 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "57566009",
       "display" : "Total lung capacity (observable entity)"
     }]
@@ -92,7 +87,6 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -105,6 +99,19 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
     }
   }],
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : -2.6,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
@@ -130,20 +137,6 @@ Profile: [MII PR Lungenfunktion TLC](StructureDefinition-mii-pr-lungenfunktion-t
       "value" : 73,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : -2.6,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Diffusion Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Diffusion Messung**
+# MII Example Lungenfunktion Diffusion Messung - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Procedure: MII Example Lungenfunktion Diffusion Messung
 
@@ -39,13 +35,12 @@ Profile: [MII PR Lungenfunktion Diffusion Messung](StructureDefinition-mii-pr-lu
   "resourceType" : "Procedure",
   "id" : "mii-exa-lungenfunktion-diffusion-messung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"]
   },
   "status" : "completed",
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "23426006",
       "display" : "Measurement of respiratory function (procedure)"
     }]
@@ -53,7 +48,6 @@ Profile: [MII PR Lungenfunktion Diffusion Messung](StructureDefinition-mii-pr-lu
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "36421003",
       "display" : "Carbon monoxide diffusing capacity measurement (procedure)"
     }]
@@ -68,7 +62,6 @@ Profile: [MII PR Lungenfunktion Diffusion Messung](StructureDefinition-mii-pr-lu
   "outcome" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "385669000",
       "display" : "Successful (qualifier value)"
     }]

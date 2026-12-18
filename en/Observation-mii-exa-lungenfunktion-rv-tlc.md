@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion RV/TLC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion RV/TLC**
+# MII Example Lungenfunktion RV/TLC - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion RV/TLC
 
@@ -44,11 +40,9 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
 * [Observation Residual volume](Observation-mii-exa-lungenfunktion-rv.md)
 * [Observation Total lung capacity (observable entity)](Observation-mii-exa-lungenfunktion-tlc.md)
 
-> **component****code**: Residual volume/Total capacity Predicted**value**: 32.68 % (Details: UCUM code% = '%')
-
-> **component****code**: TODO**value**: 156 % (Details: UCUM code% = '%')
-
 > **component****code**: Z-score calculation technique (qualifier value)**value**: 3.3
+
+> **component****code**: Residual volume/Total capacity Predicted**value**: 32.68 % (Details: UCUM code% = '%')
 
 
 
@@ -59,7 +53,7 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-rv-tlc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -74,7 +68,6 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "1366666000",
       "display" : "Residual volume/total lung capacity ratio (observable entity)"
     }]
@@ -97,7 +90,6 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -118,6 +110,19 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
   "component" : [{
     "code" : {
       "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 3.3,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
         "system" : "http://loinc.org",
         "code" : "43252-6",
         "display" : "Residual volume/Total capacity Predicted"
@@ -127,34 +132,6 @@ Profile: [MII PR Lungenfunktion Anteil Residualvolumen an Lungenkapazität](Stru
       "value" : 32.68,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 156,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 3.3,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokationstest Befund - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokationstest Befund**
+# MII Example Lungenfunktion Provokationstest Befund - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example DiagnosticReport: MII Example Lungenfunktion Provokationstest Befund
 
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
 
-## Methacholine challenge (procedure) (Pulmonary function report (record artifact)) 
+### Methacholine challenge (procedure) (Pulmonary function report (record artifact)) 
 
 | | |
 | :--- | :--- |
@@ -72,19 +68,19 @@ Profile: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lun
 * **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-r-p5.md)
   * **Value**: 0.49 kPa/(L/s) (Details: UCUM codekPa/(L/s) = 'kPa/(L/s)')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-b.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-b.md)
   * **Value**: 0.98 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p3.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p3.md)
   * **Value**: 1.15 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p4.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p4.md)
   * **Value**: 0.99 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Airway resistance](Observation-mii-exa-lungenfunktion-sr-total-p5.md)
+* **Code**: [Specific airway resistance by Plethysmograph body box](Observation-mii-exa-lungenfunktion-sr-total-p5.md)
   * **Value**: 2.4 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
   * **Flags**: Final,Normal
-* **Code**: [Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)
+* **Code**: [Methacholine [Mass] of Dose](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)
   * **Value**: 0.22 mg (Details: UCUM codemg = 'mg')
   * **Flags**: Final,Normal
 * **Code**: [Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md)
@@ -106,13 +102,12 @@ Increased lung compliance
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-lungenfunktion-provokationstest-befund",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"]
   },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "720449003",
       "display" : "Pulmonary function report (record artifact)"
     }]
@@ -120,7 +115,6 @@ Increased lung compliance
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "252520007",
       "display" : "Methacholine challenge (procedure)"
     }]
@@ -203,7 +197,6 @@ Increased lung compliance
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "21368004",
       "display" : "Increased lung compliance (finding)"
     }]

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation sR tot P3 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation sR tot P3**
+# MII Example Lungenfunktion Provokation sR tot P3 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation sR tot P3
 
@@ -17,13 +13,13 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 **partOf**: 
 
 * [Procedure Methacholine challenge (procedure)](Procedure-mii-exa-lungenfunktion-provokationstest-messung.md)
-* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33%; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
+* [MedicationAdministration: status = completed; medication[x] = ->Medication Provokit® 0,33% 10x2 Durchstechfl. N1; effective[x] = 2024-07-19 13:03:20+0200](MedicationAdministration-mii-exa-lungenfunktion-dosis-gabe-1.md)
 
 **status**: Final
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific airway resistance by Plethysmograph body box
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -35,13 +31,6 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **method**: Sitting upright (finding)
 
-### Components
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Value[x]** |
-| * | TODO | 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s') |
-
 
 
 ## Resource Content
@@ -51,7 +40,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-sr-total-p3",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -69,8 +58,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "91980-3",
+      "display" : "Specific airway resistance by Plethysmograph body box"
     }]
   },
   "subject" : {
@@ -91,25 +80,10 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  }]
+  }
 }
 
 ```

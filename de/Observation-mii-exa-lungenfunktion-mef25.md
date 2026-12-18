@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion MEF 25 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion MEF 25**
+# MII Example Lungenfunktion MEF 25 - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion MEF 25
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md)
+Profil: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-mef.md)
 
 **partOf**: [Procedure Spirometry (procedure)](Procedure-mii-exa-lungenfunktion-spirometrie-messung.md)
 
@@ -39,11 +35,12 @@ Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-m
 | - | **Low** |
 | * | 0.57 L/s (Details: UCUM codeL/s = 'L/s') |
 
-> **component****code**: TODO**value**: 1.25 L/s (Details: UCUM codeL/s = 'L/s')
+### Components
 
-> **component****code**: TODO**value**: 97 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.1
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Z-score calculation technique (qualifier value) | -0.1 |
 
 
 
@@ -54,7 +51,7 @@ Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-m
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-mef25",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -69,7 +66,6 @@ Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-m
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "251919008",
       "display" : "Maximum expiratory flow rate at 25 percent of vital capacity (observable entity)"
     }]
@@ -92,7 +88,6 @@ Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-m
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -108,35 +103,6 @@ Profile: [MII PR Lungenfunktion MEF](StructureDefinition-mii-pr-lungenfunktion-m
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.25,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "L/s"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 97,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]

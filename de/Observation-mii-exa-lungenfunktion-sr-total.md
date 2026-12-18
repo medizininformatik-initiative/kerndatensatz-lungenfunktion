@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion R tot - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Lungenfunktion R tot**
+# MII Example Lungenfunktion R tot - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Beispiel Observation: MII Example Lungenfunktion R tot
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md)
+Profil: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.md)
 
 **partOf**: [Procedure Total body plethysmography (procedure)](Procedure-mii-exa-lungenfunktion-bodyplethysmographie-messung.md)
 
@@ -20,7 +16,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **category**: Procedure
 
-**code**: Airway resistance
+**code**: Specific airway resistance by Plethysmograph body box
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -32,9 +28,12 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
 
 **method**: Sitting upright (finding)
 
-> **component****code**: TODO**value**: 1.18 kPa.s (Details: UCUM codekPa.s = 'kPa.s')
+### Components
 
-> **component****code**: Airway resistance measured/predicted by Plethysmograph body box**value**: 130 % (Details: UCUM code% = '%')
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Specific airway resistance measured/predicted by Plethysmograph body box | 130 % (Details: UCUM code% = '%') |
 
 
 
@@ -45,7 +44,7 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-sr-total",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -60,8 +59,8 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "75946-4",
-      "display" : "Airway resistance"
+      "code" : "91980-3",
+      "display" : "Specific airway resistance by Plethysmograph body box"
     }]
   },
   "subject" : {
@@ -82,7 +81,6 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -90,23 +88,9 @@ Profile: [MII PR Lungenfunktion R Spezifisch](StructureDefinition-mii-pr-lungenf
   "component" : [{
     "code" : {
       "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 1.18,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa.s"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "91981-1",
-        "display" : "Airway resistance measured/predicted by Plethysmograph body box"
+        "code" : "91982-9",
+        "display" : "Specific airway resistance measured/predicted by Plethysmograph body box"
       }]
     },
     "valueQuantity" : {

@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion Provokation R tot B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion Provokation R tot B**
+# MII Example Lungenfunktion Provokation R tot B - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion Provokation R tot B
 
@@ -32,13 +28,6 @@ Profile: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.m
 
 **method**: Sitting upright (finding)
 
-### Components
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Value[x]** |
-| * | TODO | 0.3 kPa/(L/s) (Details: UCUM codekPa/(L/s) = 'kPa/(L/s)') |
-
 
 
 ## Resource Content
@@ -48,7 +37,7 @@ Profile: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.m
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-r-b",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-provokationstest-messung"
@@ -85,25 +74,10 @@ Profile: [MII PR Lungenfunktion R](StructureDefinition-mii-pr-lungenfunktion-r.m
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
-  },
-  "component" : [{
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "TODO"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 0.3,
-      "system" : "http://unitsofmeasure.org",
-      "code" : "kPa/(L/s)"
-    }
-  }]
+  }
 }
 
 ```

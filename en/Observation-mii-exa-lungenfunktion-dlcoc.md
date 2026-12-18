@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion DLCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion DLCOc**
+# MII Example Lungenfunktion DLCOc - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion DLCOc
 
@@ -20,7 +16,7 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
 
 **category**: Procedure
 
-**code**: Diffusion capacity.carbon monoxide
+**code**: Diffusion capacity.carbon monoxide adjusted for hemoglobin
 
 **subject**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-lungenfunktion-patient.md)
 
@@ -48,7 +44,7 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
 
 > **component****code**: Diffusion capacity.carbon monoxide/Predicted**value**: 87 % (Details: UCUM code% = '%')
 
-> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9
+> **component****code**: Z-score calculation technique (qualifier value)**value**: -0.9 1 (Details: UCUM code1 = '1')
 
 
 
@@ -59,7 +55,7 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-dlcoc",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-diffusion-messung"
@@ -74,8 +70,8 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "19911-7",
-      "display" : "Diffusion capacity.carbon monoxide"
+      "code" : "19913-3",
+      "display" : "Diffusion capacity.carbon monoxide adjusted for hemoglobin"
     }]
   },
   "subject" : {
@@ -96,7 +92,6 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -146,14 +141,14 @@ Profile: [MII PR Lungenfunktion DLCOc](StructureDefinition-mii-pr-lungenfunktion
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
         "code" : "1078210003",
         "display" : "Z-score calculation technique (qualifier value)"
       }]
     },
     "valueQuantity" : {
       "value" : -0.9,
-      "system" : "http://unitsofmeasure.org"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
     }
   }]
 }

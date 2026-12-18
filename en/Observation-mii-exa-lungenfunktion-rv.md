@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion RV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion RV**
+# MII Example Lungenfunktion RV - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion RV
 
@@ -39,11 +35,11 @@ Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv
 | - | **Low** |
 | * | 1.43 L (Details: UCUM codeL = 'L') |
 
+> **component****code**: Z-score calculation technique (qualifier value)**value**: 2.2
+
 > **component****code**: Residual volume Predicted**value**: 2.11 L (Details: UCUM codeL = 'L')
 
 > **component****code**: Residual volume/Predicted by Plethysmograph body box**value**: 143 % (Details: UCUM code% = '%')
-
-> **component****code**: Z-score calculation technique (qualifier value)**value**: 2.2
 
 
 
@@ -54,7 +50,7 @@ Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-rv",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-bodyplethysmographie-messung"
@@ -91,7 +87,6 @@ Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
@@ -104,6 +99,19 @@ Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv
     }
   }],
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "1078210003",
+        "display" : "Z-score calculation technique (qualifier value)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 2.2,
+      "system" : "http://unitsofmeasure.org"
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
@@ -129,20 +137,6 @@ Profile: [MII PR Lungenfunktion RV](StructureDefinition-mii-pr-lungenfunktion-rv
       "value" : 143,
       "system" : "http://unitsofmeasure.org",
       "code" : "%"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "1078210003",
-        "display" : "Z-score calculation technique (qualifier value)"
-      }]
-    },
-    "valueQuantity" : {
-      "value" : 2.2,
-      "system" : "http://unitsofmeasure.org"
     }
   }]
 }

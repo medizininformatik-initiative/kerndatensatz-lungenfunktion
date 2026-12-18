@@ -1,8 +1,4 @@
-# MII Example Lungenfunktion BF - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Lungenfunktion BF**
+# MII Example Lungenfunktion BF - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
 
 ## Example Observation: MII Example Lungenfunktion BF
 
@@ -43,7 +39,7 @@ Profile: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf
   "resourceType" : "Observation",
   "id" : "mii-exa-lungenfunktion-bf",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"]
   },
   "partOf" : [{
     "reference" : "Procedure/mii-exa-lungenfunktion-spirometrie-messung"
@@ -62,7 +58,6 @@ Profile: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "271625008",
       "display" : "Rate of spontaneous respiration (observable entity)"
     }]
@@ -74,6 +69,7 @@ Profile: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf
   "issued" : "2024-07-19T13:03:20+02:00",
   "valueQuantity" : {
     "value" : 12,
+    "unit" : "/min",
     "system" : "http://unitsofmeasure.org",
     "code" : "/min"
   },
@@ -86,7 +82,7 @@ Profile: [MII PR Lungenfunktion BF](StructureDefinition-mii-pr-lungenfunktion-bf
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "249862003",
       "display" : "Sitting upright (finding)"
     }]
