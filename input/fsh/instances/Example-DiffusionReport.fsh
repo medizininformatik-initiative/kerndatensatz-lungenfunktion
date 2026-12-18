@@ -3,7 +3,7 @@ InstanceOf: MII_PR_Lungenfunktion_Diffusion
 Usage: #example
 Title: "MII Example Lungenfunktion Diffusion Befund"
 * status = #final
-* code = $sct#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
+* code = $sct-no-ver#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
 * subject = Reference(Patient/mii-exa-lungenfunktion-patient)
 * encounter = Reference(Encounter/mii-exa-lungenfunktion-kontakt)
 * effectiveDateTime = "2024-07-19T12:03:30+02:00"
@@ -15,4 +15,4 @@ Title: "MII Example Lungenfunktion Diffusion Befund"
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-va)
 * result[+] = Reference(Observation/mii-exa-lungenfunktion-hb)
 * conclusion = "Increased lung compliance"
-* conclusionCode = $sct#21368004 "Increased lung compliance (finding)"
+* conclusionCode = $sct-no-ver#21368004 "Increased lung compliance (finding)"

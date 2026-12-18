@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-sg-total",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
     ]
   },
   "category": [
@@ -27,7 +27,6 @@
       {
         "code": "79412009",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Specific airway conductance (observable entity)"
       }
     ]
@@ -38,7 +37,7 @@
   "issued": "2024-07-19T13:03:20+02:00",
   "valueQuantity": {
     "value": 0.92,
-    "code": "/kPA.s",
+    "code": "/(kPa.s)",
     "system": "http://unitsofmeasure.org"
   },
   "interpretation": [
@@ -56,43 +55,8 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
-  },
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "TODO",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 0.85,
-        "code": "/kPA.s",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "TODO",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 108,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ]
+  }
 }

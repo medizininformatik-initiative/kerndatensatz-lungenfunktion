@@ -1,4 +1,3 @@
-//EXAMPLE LM
 //Head
 Logical: MII_LM_Lungenfunktion
 Parent: Element
@@ -14,7 +13,18 @@ Description: "MII LogicalModel Modul Lungenfunktion"
 * insert PR_CS_VS_Version
 * insert LicenseCodeableCCBY40
 * insert PR_CS_VS_Date
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/LogicalModel/Lungenfunktion"
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2026-09-15)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
+* insert CRMIArtifactContributors
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-lm-lungenfunktion"
+* ^experimental = false
 * . ^short = "Das Erweiterungsmodul Lungenfunktion enthält Datenelemente zur Dokumentation von Lungenfunktionsuntersuchungen (Spirometrie, Bodyplethysmographie, Diffusionskapazität, Provokationstestung) und zugehörigen Befundberichten."
 //LM
 * Lungenfunktionsprozedur 0..1 BackboneElement "Lungenfunktionsprozedur" "Generische Prozedur einer Lungenfunktionmessung. Hier soll das MII KDS-Profil Prozedur verwendet werden."
@@ -136,7 +146,7 @@ Source: MII_LM_Lungenfunktion
     * VorhergesagterMesswert -> "Observation.component[predicted]"
     * VerhaeltnisZurVorhersage -> "Observation.component[%predicted]"
     * zScore -> "Observation.component[z-score]"
-* Umgebungsvariablen -> ""
+* Umgebungsvariablen
   * Umgebung -> "Location"
     * Standorttyp -> "Location.type"
     * Standortform -> "Location.physicalType"

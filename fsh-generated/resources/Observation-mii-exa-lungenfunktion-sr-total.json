@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-sr-total",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
     ]
   },
   "category": [
@@ -25,9 +25,9 @@
   "code": {
     "coding": [
       {
-        "code": "75946-4",
+        "code": "91980-3",
         "system": "http://loinc.org",
-        "display": "Airway resistance"
+        "display": "Specific airway resistance by Plethysmograph body box"
       }
     ]
   },
@@ -55,7 +55,6 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
@@ -65,25 +64,9 @@
       "code": {
         "coding": [
           {
-            "code": "TODO",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 1.18,
-        "code": "kPa.s",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "91981-1",
+            "code": "91982-9",
             "system": "http://loinc.org",
-            "display": "Airway resistance measured/predicted by Plethysmograph body box"
+            "display": "Specific airway resistance measured/predicted by Plethysmograph body box"
           }
         ]
       },

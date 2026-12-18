@@ -1,17 +1,7 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  ANLEITUNG — deutsche Übersetzung der Quellseite input/pagecontent/guidance.md.
-  Inhalt migriert aus dem Guide-Baum mii-ig-lungenfunktion-de-v2026
-  (main@c2fe7fe): BeschreibungModul.page.md (Abschnitte Grundstruktur,
-  Funktionstests, Status) und
-  AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md
-  (Anwendungsszenarien). Migriert 2026-08-28.
--->
-
 Dieser Abschnitt bündelt die fachliche Anleitung zur Umsetzung und Nutzung des
 Moduls **Lungenfunktion**.
 
-### Allgemeine Hinweise
+#### Allgemeine Hinweise
 
 * **[Datensätze und Beschreibungen](logical-models.html)** — die Datenelemente
   des Moduls als logisches Modell.
@@ -20,7 +10,7 @@ Moduls **Lungenfunktion**.
 * **[Anleitung für Implementierende](implementer-guidance.html)** — Bezüge zu
   den anderen KDS-Modulen, Abgrenzung und Referenzen.
 
-### Fachliche Einordnung
+#### Fachliche Einordnung
 
 Lungenfunktionsdaten sind quantitativ, longitudinal vergleichbar und
 international standardisiert erhoben und bieten damit ein hohes Potenzial für
@@ -54,16 +44,16 @@ eingebunden sind.
 Im Abschnitt Funktionstest ist explizit definiert, aus welchen Einzelmessungen
 sich die jeweiligen Verfahren zusammensetzen können. Berücksichtigt werden:
 
-* **Spirometrie** — statische und dynamische Volumina (VC IN, FVC, VC MAX, IC,
-  ERV, FEV 1, FIV 1), Flusswerte (PEF, FEF 25/50/75, MEF 25/50/75),
-  Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC IN, FEV 1 % FVC /
-  Tiffeneau-Index, FEV 1 % VC MAX).
+* **Spirometrie** — statische und dynamische Volumina (VC, FVC, IC,
+  ERV, FEV 1), Flusswerte (PEF, MEF 25/50/75),
+  Atemfrequenz sowie die gängigen Quotienten (FEV 1 % VC, FEV 1 % FVC /
+  Tiffeneau-Index).
 * **Bodyplethysmographie** — die spirometrischen Parameter zuzüglich der
   Widerstands- und Leitwertgrößen (R tot, sR tot, sR eff, sG tot) sowie der nur
-  plethysmographisch bestimmbaren Volumina (FRCpleth, RV, TLC, RV % TLC).
-* **Diffusionsmessung im Single-Breath-Verfahren** — DLCO_SB, KCO_SB, VA_SB und
-  die Hb-korrigierten Werte (DLCOcSB, KCOcSB) sowie die im selben Manöver
-  mitbestimmten Volumina (VIN_SB, TLC_SB, FRC_SB, ERV_SB, RV_SB, RV%TLC_SB).
+  plethysmographisch bestimmbaren Volumina (FRC, RV, TLC, RV % TLC).
+* **Diffusionsmessung im Single-Breath-Verfahren** — DLCO, KCO, VA und
+  die Hb-korrigierten Werte (DLCOc, KCOc) sowie die im selben Manöver
+  mitbestimmten Volumina (VC, TLC, FRC, ERV, RV, RV%TLC).
   Der Hämoglobinwert wird mitgeführt, da er für die Interpretation der
   Diffusionskapazität erforderlich ist.
 * **Broncho-Provokationstestung** — der Testverlauf wird stufenweise abgebildet
@@ -83,7 +73,7 @@ dient als Grundlage für die Entwicklung der FHIR-Profile und
 Implementierungsleitfäden und unterliegt bis zur HL7-Ballotierung einem
 inkrementellen Verfeinerungsprozess.
 
-### Anwendungsszenarien
+#### Anwendungsszenarien
 
 #### Erstdiagnostik und Schweregradeinteilung einer COPD
 

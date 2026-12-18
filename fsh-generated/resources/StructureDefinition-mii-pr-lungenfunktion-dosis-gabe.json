@@ -61,7 +61,7 @@
         "telecom": [
           {
             "system": "email",
-            "value": "thomas.debertshaeuser@charite.de"
+            "value": "julian.sass@charite.de"
           }
         ]
       }
@@ -135,8 +135,8 @@
       }
     }
   ],
-  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
-  "version": "2027.0.0-ballot.1",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe",
+  "version": "2027.0.0",
   "name": "MII_PR_Lungenfunktion_Dosis_Gabe",
   "_name": {
     "extension": [
@@ -174,7 +174,8 @@
     ]
   },
   "status": "active",
-  "date": "2026-09-15",
+  "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -219,8 +220,8 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung",
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+              "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung",
+              "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
             ]
           }
         ]
@@ -233,7 +234,7 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
+              "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine",
               "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
             ]
           }

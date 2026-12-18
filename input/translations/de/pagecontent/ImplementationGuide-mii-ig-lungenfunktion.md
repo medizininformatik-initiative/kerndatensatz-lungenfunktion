@@ -1,23 +1,14 @@
-<!-- markdownlint-disable MD041 -->
-<!-- German mirror of input/pagecontent/ImplementationGuide-mii-ig-lungenfunktion.md —
-     both files must say the same thing. ALL generated fragments (cross-version
-     analysis included) are language-selected via lang-fragment: the pinned
-     publisher writes _includes/<name>-<lang>.xhtml plus a bare default-language
-     alias, and no .html variant — kerndatensatz-basis' .html include names
-     belong to a different publisher version, do not copy them here.
-     FILE NAME CARRIES THE IG ID — rename together with the English page and
-     the IG-level .po catalogue (docs/recipes/create-a-new-module.md step 4). -->
 Diese ImplementationGuide-Ressource definiert die technischen Details dieser
 Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
 
 - [XML](../ImplementationGuide-mii-ig-lungenfunktion.xml)
 - [JSON](../ImplementationGuide-mii-ig-lungenfunktion.json)
 
-### Versionsübergreifende Analyse
+#### Versionsübergreifende Analyse
 
 {% lang-fragment cross-version-analysis.xhtml %}
 
-### IG-Abhängigkeiten
+#### IG-Abhängigkeiten
 
 Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 
@@ -37,7 +28,7 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 > konkreten Build verwendeten Versionen stehen in dessen `qa-versions.json`.
 {: .ig-highlight .ig-highlight-grey}
 
-### Globale Profile
+#### Globale Profile
 
 Dieser IG deklariert die folgenden globalen Profile — Profile, die für jede
 unter diesem Leitfaden ausgetauschte Instanz ihres Ressourcentyps gelten. Eine
@@ -45,11 +36,11 @@ leere Tabelle bedeutet: Dieses Modul deklariert keine.
 
 {% lang-fragment globals-table.xhtml %}
 
-### Urheberrechte
+#### Urheberrechte
 
 {% lang-fragment ip-statements.xhtml %}
 
-### IG-Parametereinstellungen und Expansionsparameter
+#### IG-Parametereinstellungen und Expansionsparameter
 
 Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-
 `$expand`-Operation übergeben werden können, um zu steuern, wie das ValueSet

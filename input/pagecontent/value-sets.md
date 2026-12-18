@@ -1,13 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  VALUE SETS — English is the IG's default language; the CONTENT is a
-  translation of input/translations/de/pagecontent/value-sets.md, which carries
-  the migrated original text (guide tree mii-ig-lungenfunktion-de-v2026,
-  main@c2fe7fe: TechnischeImplementierung/Terminologien.page.md).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
-  M9 decision: page KEPT (32 value sets measured).
--->
-
 This page describes the ValueSets of the **Lungenfunktion (Pulmonary Function)**
 module (naming convention `MII_VS_<Module>_<Name>`). The module defines 32
 ValueSets: 20 based on LOINC codes (`mii-vs-lufu-lnc-…`) for the measured
@@ -21,7 +11,7 @@ terminology server — SU-TermServ if the client certificate is configured,
 otherwise the public HL7 server `tx.fhir.org` (in which case some KDS-specific
 ValueSets may not expand completely).
 
-### Terminologies used
+#### Terminologies used
 
 **SNOMED CT**
 
@@ -48,17 +38,3 @@ for Drugs and Medical Devices (BfArM).
 The units of the measured values are coded via
 [UCUM](http://unitsofmeasure.org) (among others L, L/s, %, kPa/(L/s),
 mmol/(min·kPa)).
-
-<!-- TODO:REVIEW (Gate B) The source page carries the author marker "//TODO"
-     and an empty section "Further code systems used". The UCUM paragraph above
-     is evidenced by the profiles (unit binding) but is NOT source text —
-     please confirm or replace. -->
-
-<div class="ig-highlight ig-highlight-grey" markdown="1">
-**SNOMED CT version pinning — to be clarified (Gate A).** The module itself pins
-the SNOMED CT edition **20240701** in `input/fsh/Aliase.fsh`, whereas the module
-template's expansion manifest
-(`input/resources/Parameters-expansion-manifest.json`) pins **20250701**. The
-migration carried both values over unchanged; which one applies is a domain
-decision.
-</div>

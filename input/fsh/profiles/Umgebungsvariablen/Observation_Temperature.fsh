@@ -4,7 +4,8 @@ Parent: Observation
 Id: mii-pr-lungenfunktion-lufttemperatur
 Title: "MII PR Lungenfunktion Lufttemperatur"
 Description: "Dieses Beobachtung beschreibt eine Lufttemperaturmessung."
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Airtemperature)
 * insert Translation(^title, en-US, MII PR Lungfunction Airtemperature)
@@ -14,18 +15,16 @@ Description: "Dieses Beobachtung beschreibt eine Lufttemperaturmessung."
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
-/*
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2024-03-07)
+* insert CRMIApprovalDate(2026-09-15)
 * insert CRMIResourceEffectivePeriod
-* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
-* insert CRMIArtifactContributorsInstance
-*/
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -40,7 +39,7 @@ Description: "Dieses Beobachtung beschreibt eine Lufttemperaturmessung."
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1
-* code.coding[sct] = $sct#250825003 "Ambient temperature (observable entity)"
+* code.coding[sct] = $sct-no-ver#250825003 "Ambient temperature (observable entity)"
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * code.coding.display MS

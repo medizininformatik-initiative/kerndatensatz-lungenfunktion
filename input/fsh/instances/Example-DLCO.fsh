@@ -10,11 +10,11 @@ Title: "MII Example Lungenfunktion DLCO"
 * issued = "2024-07-19T13:03:20+02:00"
 * valueQuantity = 8.27 'mmol/(min.kPa)'
 * interpretation = $v3-ObseravtionInterpretation#N
-* method = $sct#249862003 "Sitting upright (finding)"
+* method = $sct-no-ver#249862003 "Sitting upright (finding)"
 * referenceRange.low = 7.29 'mmol/(min.kPa)'
 * component[predicted].code = $loinc#19910-9 "Diffusion capacity.carbon monoxide Predicted"
 * component[percentPredicted].code = $loinc#98130-8 "Diffusion capacity.carbon monoxide/Predicted"
-* component[z-score].code = $sct#1078210003 "Z-score calculation technique (qualifier value)"
+* component[z-score].code = $sct-no-ver#1078210003 "Z-score calculation technique (qualifier value)"
 * component[predicted].valueQuantity = 9.50 'mmol/(min.kPa)'
 * component[percentPredicted].valueQuantity = 87 '%'
-* component[z-score].valueQuantity = -0.9 ''
+* component[z-score].valueQuantity = -0.9 '1'

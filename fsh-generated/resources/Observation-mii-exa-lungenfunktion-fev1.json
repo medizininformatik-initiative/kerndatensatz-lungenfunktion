@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-fev1",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     ]
   },
   "category": [
@@ -14,6 +14,55 @@
           "system": "http://terminology.hl7.org/CodeSystem/observation-category"
         }
       ]
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": -3.1,
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "310520004",
+            "system": "http://snomed.info/sct",
+            "display": "Expected forced expired volume in 1 second (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 3.8,
+        "code": "L",
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "313223002",
+            "system": "http://snomed.info/sct",
+            "display": "Percent predicted forced expired volume in one second (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 59,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
     }
   ],
   "partOf": [
@@ -27,7 +76,6 @@
       {
         "code": "59328004",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Forced expired volume in 1 second (observable entity)"
       }
     ]
@@ -56,7 +104,6 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
@@ -66,58 +113,6 @@
       "low": {
         "value": 2.98,
         "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "310520004",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Expected forced expired volume in 1 second (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 3.8,
-        "code": "L",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "313223002",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Percent predicted forced expired volume in one second (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 59,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": -3.1,
         "system": "http://unitsofmeasure.org"
       }
     }

@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-pef-p3",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     ]
   },
   "category": [
@@ -30,7 +30,6 @@
       {
         "code": "18491006",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Peak expiratory flow rate (observable entity)"
       }
     ]
@@ -59,7 +58,6 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
@@ -71,7 +69,6 @@
           {
             "code": "313192007",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "display": "Expected peak expiratory flow rate (observable entity)"
           }
         ]

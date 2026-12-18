@@ -1,16 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- English rendering of input/pagecontent/security-and-privacy.md.
-     Structured in the TF-KDS-agreed THREE stages: (1) the overarching data
-     protection concept, (2) DIMP in the data portal, (3) the
-     module-specific aspects. Stages 1 and 2 are static overarching content —
-     keep them; stage 3 is where the module writes.
-     M11 DECISION (migration 2026-08-28): section 3 is FILLED, not defaulted —
-     the module's ethnicity extension is a module-specific aspect. The
-     template's illustrative example and TODO box were removed accordingly.
-     German mirror: input/translations/de/pagecontent/security-and-privacy.md —
-     both files must say the same thing. -->
-
-
 This section addresses security and privacy experts. General requirements are in
 the FHIR core specification —
 [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) and the
@@ -46,14 +33,6 @@ by the DIMP configuration, not by this guide.
 
 This is the module's own contribution: the security and privacy properties
 that follow from the *kind of data this module carries*.
-
-<!-- DERIVED:suggestion source=none gate=B -->
-> **Written during migration - review before release.** The source guide ships
-> no security and privacy section. The aspect below was derived from the
-> module's own content (the ethnicity extension to Patient described in
-> [Guidance for Implementers](implementer-guidance.html)) and is a proposal, not
-> migrated text.
-{: .ig-highlight .ig-highlight-blue}
 
 Beyond the overarching framework above — the overarching data protection
 concept, the Broad Consent it rests on, and DIMP — the measured values carried

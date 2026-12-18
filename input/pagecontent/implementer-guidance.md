@@ -1,14 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  GUIDANCE FOR IMPLEMENTERS — English is the IG's default language; the CONTENT
-  is a translation of input/translations/de/pagecontent/implementer-guidance.md,
-  which carries the migrated original text (guide tree
-  mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  KontextimGesamtprojektBezgezuanderenModulen.page.md, Referenzen.page.md and
-  the reuse table from BeschreibungModul.page.md).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 This page is aimed at Data Integration Centers and implementers. It describes
 how the Pulmonary Function module fits into the Core Dataset as a whole, which
 content it deliberately reuses from other modules, and which standards it is

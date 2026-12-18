@@ -5,7 +5,17 @@
   "id": "mii-vs-lufu-lnc-fev",
   "title": "MII VS Lufu LNC FEV",
   "description": "Import the ValueSet for lungfunction forced expiratory volume",
-  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/ValueSet/mii-vs-lufu-lnc-fev",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+      "valueCoding": {
+        "code": "semver",
+        "system": "http://hl7.org/fhir/version-algorithm",
+        "display": "SemVer"
+      }
+    }
+  ],
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -17,9 +27,9 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "copyright": "This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc)",
-  "date": "2026-09-15",
+  "date": "2026-12-18",
   "meta": {
     "profile": [
       "http://hl7.org/fhir/StructureDefinition/shareablevalueset"

@@ -124,8 +124,8 @@
       }
     }
   ],
-  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung",
-  "version": "2027.0.0-ballot.1",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung",
+  "version": "2027.0.0",
   "name": "MII_PR_Lungenfunktion_Diffusion_Messung",
   "_name": {
     "extension": [
@@ -163,7 +163,8 @@
     ]
   },
   "status": "active",
-  "date": "2026-09-15",
+  "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -213,7 +214,6 @@
         "patternCoding": {
           "code": "23426006",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
           "display": "Measurement of respiratory function (procedure)"
         }
       },
@@ -224,7 +224,6 @@
         "patternCoding": {
           "code": "36421003",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
           "display": "Carbon monoxide diffusing capacity measurement (procedure)"
         }
       },
@@ -380,7 +379,7 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
+              "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
             ]
           }
         ],

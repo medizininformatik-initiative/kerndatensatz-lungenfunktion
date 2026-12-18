@@ -4,7 +4,8 @@ Parent: $MII-Administration
 Id: mii-pr-lungenfunktion-dosis-gabe
 Title: "MII PR Lungenfunktion Dosisgabe"
 Description: "Dieses Profil beschreibt die Gabe der Dosis."
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Dose_Administration)
 * insert Translation(^title, en-US, MII PR Lungfunction Dose Administration)
@@ -14,18 +15,6 @@ Description: "Dieses Profil beschreibt die Gabe der Dosis."
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
-/*
-* insert CRMIShareableStructureDefinition
-* insert CRMIPublishableStructureDefinition
-* insert CRMIKnowledgeCapabilitiesStructureDefinition
-* insert CRMIVersionPolicyStrict
-* insert CRMIPackageSourceDefinitionalResource
-* insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2024-03-07)
-* insert CRMIResourceEffectivePeriod
-* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
-* insert CRMIArtifactContributorsInstance
-*/
 //Profile
 * partOf only Reference(MII_PR_Lungenfunktion_Provokationstest_Messung or MII_PR_Lungenfunktion_Dosis_Gabe)
 * medicationReference only Reference(MII_PR_Lungenfunktion_Methacholine or $MII-Medikation)

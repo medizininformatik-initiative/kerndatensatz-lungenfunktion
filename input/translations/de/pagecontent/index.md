@@ -1,13 +1,4 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  HOME PAGE — DEUTSCHE ÜBERSETZUNG der Quellseite input/pagecontent/index.md
-  (Englisch ist die Standardsprache des IG). Inhalt migriert aus dem Guide-Baum
-  implementation-guides/mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe), Seiten
-  MIIIGModulLungenfunktion/Index.page.md und BeschreibungModul.page.md.
-  Struktur folgt dem MII-Modul-Seitenset. Migriert 2026-08-28.
--->
-
-### Einleitung
+#### Einleitung
 
 Diese Spezifikation beschreibt die FHIR-Repräsentation des
 Kerndatensatz-(KDS-)Moduls **Lungenfunktion** der Medizininformatik-Initiative
@@ -29,12 +20,12 @@ ausführliche fachliche Einordnung steht unter
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-09-15    |
-| Version          | 2027.0.0-ballot.1 (CalVer `JJJJ.n.n`) |
-| Status           | Ballot        |
+| Datum            | 2026-12-18    |
+| Version          | 2027.0.0      |
+| Status           | aktiv         |
 | Realm            | DE            |
 
-### Zielgruppe
+#### Zielgruppe
 
 Dieser Implementierungsleitfaden richtet sich an:
 
@@ -44,7 +35,7 @@ Dieser Implementierungsleitfaden richtet sich an:
 → siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
 </div>
 
-### Inhalt dieses Leitfadens
+#### Inhalt dieses Leitfadens
 
 - **[Anleitung](guidance.html)** — Einstieg, Anwendungsszenarien und fachliche
   Einordnung des Moduls.
@@ -62,7 +53,7 @@ Dieser Implementierungsleitfaden richtet sich an:
   ImplementationGuide-Ressource mit Abhängigkeitstabelle, versionsübergreifender
   Analyse und Urheberrechtshinweisen.
 
-### Verwandte Leitfäden
+#### Verwandte Leitfäden
 
 Dieses Modul ist Teil des MII-Kerndatensatzes und nutzt die Module PERSON,
 FALL, LABOR, DIAGNOSE, PROZEDUR, MEDIKATION und INTENSIVMEDIZIN nach, statt
@@ -76,13 +67,13 @@ Weitere FHIR-Implementierungsleitfäden finden Sie im offiziellen
 **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle:
 [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 
-### Impressum
+#### Impressum
 
 Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden
 und unterliegt per Governance-Prozess dem Abstimmungsverfahren des
 Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.
 
-### Ansprechpartner
+#### Ansprechpartner
 
 - Lena Raber, Universitätsklinikum Erlangen (UKER)
 - Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte
@@ -96,9 +87,10 @@ werden. Anmerkungen und Kritik werden als *Issues* auf
 [GitHub](https://github.com/medizininformatik-initiative/kerndatensatz-lungenfunktion/issues)
 entgegengenommen.
 
-### Autor:innen (in alphabetischer Reihenfolge)
+#### Autor:innen (in alphabetischer Reihenfolge)
 
 - Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+- Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 - Thimo Andre Hölter, Charité Berlin (CHA)
 - Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 - Maximilian Meixner, Charité Berlin (CHA)
@@ -109,7 +101,7 @@ entgegengenommen.
 - Barbara Weckler, Universitätsklinikum Marburg (UKGM)
 - Dirk Westhölter, Universitätsklinikum Essen (UME)
 
-### Urheberrecht und Lizenz
+#### Urheberrecht und Lizenz
 
 Copyright © 2019+: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
@@ -123,14 +115,7 @@ Einige verwendete Codesysteme werden von anderen Organisationen herausgegeben
 und gepflegt. Es gilt das Copyright der dort jeweils aufgeführten Herausgeber
 (Publisher).
 
-<!-- TODO:REVIEW (Gate A, DEC-1) Der Copyright-Text ist wortgleich aus der
-     Quelle übernommen. Er nennt KEINE SPDX-Lizenz; das Template-Standardfeld
-     CC-BY-4.0 wäre eine Relizenzierung und wurde deshalb in sushi-config.yaml
-     NICHT gesetzt. Zusätzlich divergiert das Copyright-Jahr: die Quellseite
-     sagt "2019+", sushi-config.yaml sagt "2024+". Beides ist eine menschliche
-     Entscheidung. -->
-
-### Haftungsausschluss
+#### Haftungsausschluss
 
 Der Inhalt dieses Dokuments ist öffentlich. Zu beachten ist, dass Teile dieses
 Dokuments auf FHIR Version R4 beruhen, für die das Copyright von

@@ -1,15 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  PROFILE — deutsche Übersetzung der Quellseite input/pagecontent/profiles.md.
-  Inhalt migriert aus dem Guide-Baum mii-ig-lungenfunktion-de-v2026
-  (main@c2fe7fe): TechnischeImplementierung/FHIR-Profile/Index.page.md sowie
-  die fünf Familien-Indexseiten (Spirometrie, Bodyplethysmographie, Diffusion,
-  Provokationstest, Umgebungsvariablen), die in der Quelle nur aus ihrer
-  Überschrift bestanden und hier zu Abschnitten werden. Die Beschreibungstexte
-  der einzelnen Profile stehen als Intro-Notizen auf den jeweiligen
-  Artefaktseiten (input/translations/de/intro-notes/). Migriert 2026-08-28.
--->
-
 Die Arbeiten der Kerndatensatzspezifikationen basieren, wo möglich, auf
 internationalen Standards und Terminologien. Insbesondere sei hier die
 [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html)
@@ -33,7 +21,7 @@ verwiesen, die auch für diesen Implementierungsleitfaden gelten.
 Die vollständige, automatisch erzeugte Liste aller Artefakte steht in der
 [Artefaktübersicht](artifacts.html).
 
-### Grundprofile
+#### Metaprofile
 
 Diese Profile bilden die gemeinsame Basis: Der Befund ist die Wurzel jedes
 Lungenfunktionstests, die übrigen sind Typ-Basisprofile, von denen die
@@ -49,10 +37,9 @@ konkreten Messwertprofile abgeleitet sind.
   [1/Viskosität](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.html),
   [Diffusionskapazität](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.html),
   [Transferkoeffizient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.html),
-  [Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.html),
-  [Gewicht](StructureDefinition-mii-pr-lungenfunktion-gewicht.html).
+  [Prozent](StructureDefinition-mii-pr-lungenfunktion-prozent.html).
 
-### Spirometrie
+#### Spirometrie
 
 Der Befund und die Messung der Spirometrie sowie die statischen und dynamischen
 Volumina, Flusswerte, Quotienten und die Atemfrequenz.
@@ -65,12 +52,12 @@ Volumina, Flusswerte, Quotienten und die Atemfrequenz.
   [FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.html),
   [VC](StructureDefinition-mii-pr-lungenfunktion-vc.html),
   [IC](StructureDefinition-mii-pr-lungenfunktion-ic.html),
-  [RV](StructureDefinition-mii-pr-lungenfunktion-irv.html),
+  [IRV + ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.html),
   [PEF](StructureDefinition-mii-pr-lungenfunktion-pef.html),
   [MEF](StructureDefinition-mii-pr-lungenfunktion-mef.html),
   [Atemfrequenz](StructureDefinition-mii-pr-lungenfunktion-bf.html).
 
-### Bodyplethysmographie
+#### Bodyplethysmographie
 
 Der Befund und die Messung der Bodyplethysmographie sowie die Widerstands- und
 Leitwertgrößen und die nur plethysmographisch bestimmbaren Volumina.
@@ -80,14 +67,14 @@ Leitwertgrößen und die nur plethysmographisch bestimmbaren Volumina.
 * Messwerte:
   [FRC](StructureDefinition-mii-pr-lungenfunktion-frc.html),
   [TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.html),
-  [RVL](StructureDefinition-mii-pr-lungenfunktion-rvl.html),
-  [RVL/TLC](StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html),
+  [RV](StructureDefinition-mii-pr-lungenfunktion-rv.html),
+  [RV/TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.html),
   [R total](StructureDefinition-mii-pr-lungenfunktion-r.html),
   [sR total](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.html),
   [sR effektiv](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.html),
   [sG total](StructureDefinition-mii-pr-lungenfunktion-sg-total.html).
 
-### Diffusionsmessung
+#### Diffusionsmessung
 
 Der Befund und die Messung der Diffusionskapazität im Single-Breath-Verfahren
 einschließlich des für die Korrektur benötigten Hämoglobinwerts.
@@ -99,10 +86,9 @@ einschließlich des für die Korrektur benötigten Hämoglobinwerts.
   [DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.html),
   [KCO](StructureDefinition-mii-pr-lungenfunktion-kco.html),
   [KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.html),
-  [VA](StructureDefinition-mii-pr-lungenfunktion-va.html),
-  [Hb](StructureDefinition-mii-pr-lungenfunktion-hb.html).
+  [VA](StructureDefinition-mii-pr-lungenfunktion-va.html).
 
-### Provokationstest
+#### Provokationstest
 
 Der Befund und die Messung der Broncho-Provokationstestung. Der Testverlauf
 wird stufenweise abgebildet: Substanz, Einzel- und kumulierte Dosis sowie der
@@ -112,10 +98,11 @@ nach jeder Stufe gemessene FEV-1-Wert.
   [Messung](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.html)
 * Substanz und Gabe:
   [Methacholin](StructureDefinition-mii-pr-lungenfunktion-methacholine.html),
-  [Dosis](StructureDefinition-mii-pr-lungenfunktion-dosis.html),
+  [Dosis kumuliert](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.html),
+  [Dosis Schwellwert](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.html),
   [Dosisgabe](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.html).
 
-### Umgebungsvariablen
+#### Umgebungsvariablen
 
 Die Untersuchungsbedingungen, die in die Bewertung der Messwerte eingehen.
 

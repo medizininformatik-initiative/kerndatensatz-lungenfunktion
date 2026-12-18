@@ -1,15 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  LOGICAL MODELS — English is the IG's default language; the CONTENT is a
-  translation of input/translations/de/pagecontent/logical-models.md, which
-  carries the migrated original text (guide tree
-  mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  AnwendungsflleInformationsmodell/Datensaetze_inkl._Beschreibungen.page.md).
-  The Simplifier tree directive is replaced by the snapshot fragment the IG
-  Publisher generates (FQL crosswalk).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 ### Datasets and descriptions
 
 The Pulmonary Function Core Dataset module comprises profiles for representing

@@ -1,12 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  HOME PAGE — English is the IG's DEFAULT language, so this file is the source
-  of record for the build. Its CONTENT, however, is a translation of the German
-  page input/translations/de/pagecontent/index.md, which carries the migrated
-  original text (guide tree mii-ig-lungenfunktion-de-v2026, main@c2fe7fe).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 ### Introduction
 
 This specification describes the FHIR representation of the Core Dataset (CDS)
@@ -27,9 +18,9 @@ detailed domain introduction is given under [Guidance](guidance.html).
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-09-15    |
-| Version     | 2027.0.0-ballot.1 (CalVer `YYYY.n.n`) |
-| Status      | Ballot        |
+| Date        | 2026-12-18    |
+| Version     | 2027.0.0      |
+| Status      | active        |
 | Realm       | DE            |
 
 ### Target audience
@@ -61,8 +52,7 @@ detailed domain introduction is given under [Guidance](guidance.html).
 
 This module is part of the MII Core Dataset and reuses the modules PERSON,
 FALL (encounter), LABOR (laboratory), DIAGNOSE (diagnosis), PROZEDUR
-(procedure), MEDIKATION (medication) and INTENSIVMEDIZIN (intensive care)
-instead of profiling their content independently; the individual relationships
+(procedure) and MEDIKATION (medication) instead of profiling their content independently; the individual relationships
 are described in the [Guidance for Implementers](implementer-guidance.html).
 The other KDS modules and their dependencies are described at
 [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
@@ -93,6 +83,7 @@ Comments and issues are welcome as *Issues* on
 ### Authors (in alphabetical order)
 
 - Noemi Deppenwiese, Universitätsklinikum Erlangen (UKER)
+- Andreas Hoheisel, Universitätsklinikum Freiburg (UKFr)
 - Thimo Andre Hölter, Charité Berlin (CHA)
 - Jakub Lidke, Universitätsklinikum Marburg (UKGM)
 - Maximilian Meixner, Charité Berlin (CHA)
@@ -115,12 +106,6 @@ specification.
 
 Some of the code systems used are published and maintained by other
 organizations; the copyright of the respective publishers applies.
-
-<!-- TODO:REVIEW (Gate A, DEC-1) The copyright text is carried over verbatim
-     from the source. It names NO SPDX licence; the template default CC-BY-4.0
-     would be a relicensing and was therefore NOT set in sushi-config.yaml.
-     The copyright year also diverges: the source page says "2019+",
-     sushi-config.yaml says "2024+". Both are human decisions. -->
 
 ### Disclaimer
 

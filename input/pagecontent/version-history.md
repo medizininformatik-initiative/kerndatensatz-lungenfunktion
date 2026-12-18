@@ -1,19 +1,10 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Default-language (English) page. Ported from kerndatensatz-basis
-     input/pagecontent/version-history.md (branch main); the release process is
-     the MII meta wiki page "Module Release Workflow"
-     (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow).
-     German mirror: input/translations/de/pagecontent/version-history.md — both
-     files must say the same thing. -->
-
-
 #### Version scheme
 
 The **Lungenfunktion (Pulmonary Function)** module follows the KDS calendar-versioning (CalVer)
 scheme in a SemVer-compatible numeric form:
 
 * format **`YYYY.MINOR.PATCH[-label]`** — the current version is
-  `2027.0.0-ballot`;
+  `2027.0.0`;
 * **`YYYY`** — the year in which the guide applies and is intended to be used;
   it takes the place of the major version;
 * **`MINOR`** — incremented for non-breaking additions and refinements;

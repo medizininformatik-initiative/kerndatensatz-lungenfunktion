@@ -4,7 +4,8 @@ Parent: $MII-Procedure
 Id: mii-pr-lungenfunktion-diffusion-messung
 Title: "MII PR Lungenfunktion Diffusion Messung"
 Description: "Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird"
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII PR Lung function_Diffusion_Measurement)
 * insert Translation(^title, en-US, MII PR Lung function Diffusion Measurement)
@@ -14,22 +15,10 @@ Description: "Beschreibt die Tätigkeiten, wie eine Diffusion durchgeführt wird
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
-/*
-* insert CRMIShareableStructureDefinition
-* insert CRMIPublishableStructureDefinition
-* insert CRMIKnowledgeCapabilitiesStructureDefinition
-* insert CRMIVersionPolicyStrict
-* insert CRMIPackageSourceDefinitionalResource
-* insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2024-03-07)
-* insert CRMIResourceEffectivePeriod
-* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
-* insert CRMIArtifactContributorsInstance
-*/
 //Profile
 * partOf MS
-* category.coding[sct] = $sct#23426006 "Measurement of respiratory function (procedure)"
-* code.coding[sct] = $sct#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
+* category.coding[sct] = $sct-no-ver#23426006 "Measurement of respiratory function (procedure)"
+* code.coding[sct] = $sct-no-ver#36421003 "Carbon monoxide diffusing capacity measurement (procedure)"
 * subject only Reference(Patient)
 * outcome MS
 * outcome from http://hl7.org/fhir/ValueSet/procedure-outcome (preferred)

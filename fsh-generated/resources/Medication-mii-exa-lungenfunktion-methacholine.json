@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-methacholine",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
     ]
   },
   "code": {
@@ -11,12 +11,13 @@
       {
         "code": "00171345",
         "system": "http://fhir.de/CodeSystem/ifa/pzn",
-        "display": "Provokit® 0,33%"
+        "display": "Provokit® 0,33% 10x2 Durchstechfl. N1"
       }
     ]
   },
   "ingredient": [
     {
+      "isActive": true,
       "strength": {
         "denominator": {
           "value": 10,
@@ -36,19 +37,18 @@
           {
             "code": "109196007",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "display": "Methacholine chloride (substance)"
           }
         ]
       }
     },
     {
+      "isActive": false,
       "itemCodeableConcept": {
         "coding": [
           {
             "code": "11713004",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "display": "Water (substance)"
           }
         ]

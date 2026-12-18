@@ -25,6 +25,7 @@ each MII CalVer release is bound to one SNOMED CT International release.
 |---|---|---|
 | `v2025.*` | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
 | `v2026.*` | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
+| `v2027.*` | 2025-07-01 | `http://snomed.info/sct/11000274103/version/20261115` |
 
 The shipped file carries the **verified `v2026.*` pin**, matching the 2026
 dependency line this template pins in `sushi-config.yaml`. When your module moves

@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-bodyplethysmographie-befund",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
     ]
   },
   "category": [
@@ -12,7 +12,6 @@
         {
           "code": "720449003",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
           "display": "Pulmonary function report (record artifact)"
         }
       ]
@@ -24,7 +23,6 @@
       {
         "code": "28275007",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Total body plethysmography (procedure)"
       }
     ]
@@ -60,13 +58,13 @@
       "reference": "Observation/mii-exa-lungenfunktion-frc"
     },
     {
-      "reference": "Observation/mii-exa-lungenfunktion-rvl"
+      "reference": "Observation/mii-exa-lungenfunktion-rv"
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-tlc"
     },
     {
-      "reference": "Observation/mii-exa-lungenfunktion-rvl-tlc"
+      "reference": "Observation/mii-exa-lungenfunktion-rv-tlc"
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-r"
@@ -79,6 +77,9 @@
     },
     {
       "reference": "Observation/mii-exa-lungenfunktion-sr-total"
+    },
+    {
+      "reference": "Observation/mii-exa-lungenfunktion-bf"
     }
   ],
   "conclusion": "Increased lung compliance",
@@ -88,7 +89,6 @@
         {
           "code": "21368004",
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
           "display": "Increased lung compliance (finding)"
         }
       ]

@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-fev1-p4",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     ]
   },
   "category": [
@@ -30,7 +30,6 @@
       {
         "code": "59328004",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Forced expired volume in 1 second (observable entity)"
       }
     ]
@@ -59,7 +58,6 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
@@ -71,7 +69,6 @@
           {
             "code": "310520004",
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "display": "Expected forced expired volume in 1 second (observable entity)"
           }
         ]

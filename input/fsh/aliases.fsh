@@ -30,7 +30,7 @@
 //   MII release (CalVer) | SNOMED CT International release | version string
 //   v2025.*              | 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
 //   v2026.*              | 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
-//   v2027.*              | 2026-07-01 | http://snomed.info/sct/900000000000207008/version/20260701
+//   v2027.*              | 2026-07-01 | http://snomed.info/sct/11000274103/version/20261115
 //
 // The value below is the verified v2026.* pin (this template's dependencies are
 // pinned to the 2026 line). When your module moves to a later CalVer line, look
@@ -38,7 +38,7 @@
 // input/resources/Parameters-expansion-manifest.json — do not guess.
 // Note the policy applies to ValueSet expansion; MII profiles do not currently
 // require Coding.version for SNOMED CT in instance data.
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────
@@ -76,6 +76,7 @@ Alias: $MII-Reference = https://www.medizininformatik-initiative.de/fhir/core/St
 Alias: $MII-Procedure = https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure
 Alias: $MII-Administration = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration
 Alias: $MII-Medikation = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication
+Alias: $MII-Laboruntersuchung = https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab
 
 // ── CRMI (hl7.fhir.uv.crmi, a pinned dependency) ─────────────────────────────
 // The full basis block. The profiles are claimed via the RuleSets in

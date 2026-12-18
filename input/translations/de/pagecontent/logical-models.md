@@ -1,14 +1,4 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  LOGISCHE MODELLE — deutsche Übersetzung der Quellseite
-  input/pagecontent/logical-models.md. Inhalt migriert aus dem Guide-Baum
-  mii-ig-lungenfunktion-de-v2026 (main@c2fe7fe):
-  AnwendungsflleInformationsmodell/Datensaetze_inkl._Beschreibungen.page.md.
-  Die Simplifier-Baumdirektive ist durch das vom IG Publisher erzeugte
-  Snapshot-Fragment ersetzt (FQL-Crosswalk). Migriert 2026-08-28.
--->
-
-### Datensätze und Beschreibungen
+#### Datensätze und Beschreibungen
 
 Das Kerndatensatzmodul Lungenfunktion umfasst Profile zur Abbildung der
 Untersuchungsergebnisse lungenfunktionsdiagnostischer Verfahren (u. a.

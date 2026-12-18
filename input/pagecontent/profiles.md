@@ -1,15 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!--
-  PROFILES — English is the IG's default language; the CONTENT is a translation
-  of input/translations/de/pagecontent/profiles.md, which carries the migrated
-  original text (guide tree mii-ig-lungenfunktion-de-v2026, main@c2fe7fe:
-  TechnischeImplementierung/FHIR-Profile/Index.page.md plus the five family
-  index pages, which in the source consisted of their heading only and become
-  sections here). Per-profile descriptions live as intro notes on the artifact
-  pages (input/intro-notes/).
-  TODO:REVIEW — translation to be confirmed at Gate C. Migrated 2026-08-28.
--->
-
 Wherever possible, the Core Dataset specifications build on international
 standards and terminologies — in particular the
 [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html).
@@ -33,7 +21,7 @@ also apply to this implementation guide.
 The complete, automatically generated list of all artifacts is available in the
 [artifact overview](artifacts.html).
 
-### Base profiles
+### Meta profiles
 
 These profiles form the common basis: the report is the root of every pulmonary
 function test, the others are type base profiles from which the concrete
@@ -49,8 +37,7 @@ measurement profiles derive.
   [1/viscosity](StructureDefinition-mii-pr-lungenfunktion-1-viskositaet.html),
   [diffusing capacity](StructureDefinition-mii-pr-lungenfunktion-diffusionskapazitaet.html),
   [transfer coefficient](StructureDefinition-mii-pr-lungenfunktion-transferkoeffizient.html),
-  [percent](StructureDefinition-mii-pr-lungenfunktion-prozent.html),
-  [weight](StructureDefinition-mii-pr-lungenfunktion-gewicht.html).
+  [percent](StructureDefinition-mii-pr-lungenfunktion-prozent.html).
 
 ### Spirometry
 
@@ -65,7 +52,7 @@ dynamic volumes, flow values, ratios and the breathing frequency.
   [FEV/FVC](StructureDefinition-mii-pr-lungenfunktion-fev-fvc.html),
   [VC](StructureDefinition-mii-pr-lungenfunktion-vc.html),
   [IC](StructureDefinition-mii-pr-lungenfunktion-ic.html),
-  [RV](StructureDefinition-mii-pr-lungenfunktion-irv.html),
+  [IRV + ERV](StructureDefinition-mii-pr-lungenfunktion-irv-erv.html),
   [PEF](StructureDefinition-mii-pr-lungenfunktion-pef.html),
   [MEF](StructureDefinition-mii-pr-lungenfunktion-mef.html),
   [breathing frequency](StructureDefinition-mii-pr-lungenfunktion-bf.html).
@@ -81,8 +68,8 @@ determined plethysmographically.
 * Measured values:
   [FRC](StructureDefinition-mii-pr-lungenfunktion-frc.html),
   [TLC](StructureDefinition-mii-pr-lungenfunktion-tlc.html),
-  [RVL](StructureDefinition-mii-pr-lungenfunktion-rvl.html),
-  [RVL/TLC](StructureDefinition-mii-pr-lungenfunktion-rvl-tlc.html),
+  [RV](StructureDefinition-mii-pr-lungenfunktion-rv.html),
+  [RV/TLC](StructureDefinition-mii-pr-lungenfunktion-rv-tlc.html),
   [R total](StructureDefinition-mii-pr-lungenfunktion-r.html),
   [sR total](StructureDefinition-mii-pr-lungenfunktion-r-spezifisch.html),
   [sR effective](StructureDefinition-mii-pr-lungenfunktion-r-effektiv.html),
@@ -100,8 +87,7 @@ including the haemoglobin value required for the correction.
   [DLCOc](StructureDefinition-mii-pr-lungenfunktion-dlcoc.html),
   [KCO](StructureDefinition-mii-pr-lungenfunktion-kco.html),
   [KCOc](StructureDefinition-mii-pr-lungenfunktion-kcoc.html),
-  [VA](StructureDefinition-mii-pr-lungenfunktion-va.html),
-  [Hb](StructureDefinition-mii-pr-lungenfunktion-hb.html).
+  [VA](StructureDefinition-mii-pr-lungenfunktion-va.html).
 
 ### Provocation test
 
@@ -113,7 +99,8 @@ and the FEV 1 value measured after each step.
   [Measurement](StructureDefinition-mii-pr-lungenfunktion-provokationstest-messung.html)
 * Substance and administration:
   [methacholine](StructureDefinition-mii-pr-lungenfunktion-methacholine.html),
-  [dose](StructureDefinition-mii-pr-lungenfunktion-dosis.html),
+  [dose cumulated](StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.html),
+  [dose threshold](StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.html),
   [dose administration](StructureDefinition-mii-pr-lungenfunktion-dosis-gabe.html).
 
 ### Environmental variables

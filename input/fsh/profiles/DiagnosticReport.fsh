@@ -4,7 +4,8 @@ Parent: DiagnosticReport
 Id: mii-pr-lungenfunktion-befund
 Title: "MII PR Lungenfunktion Template"
 Description: "Diese Ressource beschreibt einen Befunde eines Lungenfunktionstest"
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-befund"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-befund"
+* ^experimental = false
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Lungfunction_Report)
 * insert Translation(^title, en-US, MII PR Lungfunction Report)
@@ -14,18 +15,16 @@ Description: "Diese Ressource beschreibt einen Befunde eines Lungenfunktionstest
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
-/*
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2024-03-07)
+* insert CRMIApprovalDate(2026-09-15)
 * insert CRMIResourceEffectivePeriod
-* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
-* insert CRMIArtifactContributorsInstance
-*/
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C38081)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -43,15 +42,13 @@ Description: "Diese Ressource beschreibt einen Befunde eines Lungenfunktionstest
     sct 1..1 MS
 * category.coding[loinc] = $loinc#58477-1 "Pulmonary function study"
 * category.coding[diagnostic-service-sections] = $v2-0074#PF
-* category.coding[sct] = $sct#720449003 "Pulmonary function report (record artifact)"
+* category.coding[sct] = $sct-no-ver#720449003 "Pulmonary function report (record artifact)"
 * code MS
 * code.coding ^slicing.discriminator.type = #value
 * code.coding ^slicing.discriminator.path = "$this"
 * code.coding ^slicing.rules = #open
 * code.coding contains
-    sct 0..1 MS and
-    loinc 0..1 MS
-* code.coding[loinc] from MII_VS_Lufu_LNC_Procedure
+    sct 0..1 MS
 * code.coding[sct] from MII_VS_Lufu_SCT_Procedure
 * subject 1..1 MS
 * subject only Reference(Patient)
@@ -71,7 +68,7 @@ Description: "Diese Ressource beschreibt einen Befunde eines Lungenfunktionstest
     icd10-gm 0..* MS and
     sct 0..* MS
 * conclusionCode.coding[icd10-gm] ^patternCoding.system = $icd-10-gm
-* conclusionCode.coding[sct] ^patternCoding.system = $sct
+* conclusionCode.coding[sct] ^patternCoding.system = $sct-no-ver
 * conclusionCode.coding[sct] from MII_VS_Lufu_SCT_Findings (required)
 * presentedForm MS
 * insert AddDiagnosticReportTranslation

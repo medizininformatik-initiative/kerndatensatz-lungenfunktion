@@ -1,29 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/metadata.md
-     — beide Dateien müssen dasselbe aussagen. Quelle: kerndatensatz-basis
-     input/pagecontent/metadata.md (Branch main), reduziert auf das, was dieses
-     Gerüst in sushi-config.yaml tatsächlich deklariert.
-
-     Diese Seite wird VON HAND gepflegt. Nichts daran wird erzeugt: der
-     IG-Publisher rendert die Artefaktseiten, schreibt aber diesen Fließtext
-     nicht. Sobald sushi-config.yaml ein CRMI-Profil, eine artifact-*-Extension
-     oder einen Manifest-Parameter gewinnt oder verliert, sind die Tabellen unten
-     in BEIDEN Sprachen nachzuziehen. -->
-<!-- OPTIONAL-PAGE (0..1) — Marker entfernen, wenn die Seite BLEIBT; andernfalls
-     die Seite gemäß docs/optional-pages.md entfernen. Der Konventions-Check
-     (M9) lässt ein Release mit diesem Marker fehlschlagen. -->
-
-<!-- **Optionale Seite (0..1).** Das KDS-Modulmenü führt diese Seite als
- *optional* — behalten Sie sie nur, wenn die Profile Ihres Moduls die hier
- dokumentierten Metadaten-Charakteristiken aufweisen (wie z. B. das
- Basis-Modul). Entscheiden Sie für Ihr Modul: Seite **behalten** — Inhalte
- ausfüllen und dieses Banner samt `OPTIONAL-PAGE`-Marker-Kommentar löschen (in
- dieser Datei UND in der englischen Quellseite) — oder Seite **entfernen**,
- nach der Schritt-für-Schritt-Anleitung in [`docs/optional-pages.md`](https://github.com/medizininformatik-initiative/kerndatensatz-lungenfunktion/blob/main/docs/optional-pages.md) dieses
- Repositories. Ein Release darf dieses Banner nicht enthalten
- (Konventions-Check M9).
-{: .ig-highlight .ig-highlight-grey}-->
-
 Diese Seite beschreibt die maschinenlesbaren Metadaten des Moduls
 **Lungenfunktion (Pulmonary Function)**. Sie existieren, damit die Artefakte dieses Leitfadens
 auffindbar, bewertbar, validierbar, zitierbar, steuerbar und
@@ -117,7 +91,7 @@ CapabilityStatement beanspruchen die CRMI-Profile shareable/publishable
 anzuwenden würde diese verändern — eine Entscheidung der Modulautor:innen, nicht
 der Migration.
 
-##### CodeSystem-Supplements
+#### CodeSystem-Supplements
 
 Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das
 CRMI-Profil *ShareableCodeSystem* verlangt `CodeSystem.caseSensitive`, während
@@ -134,7 +108,7 @@ Das menschenlesbare Versionsschema beschreibt die Seite
 Politik als CRMI-Metadaten ausgedrückt wird.
 
 Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen
-numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0-ballot`. Das
+numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0`. Das
 Kalenderjahr dient als CRMI-`<major>`-Komponente; `MINOR` und `PATCH` behalten
 ihre übliche additive bzw. korrigierende Bedeutung. Stabile Versionen lassen
 sich damit über den deklarierten Versionsalgorithmus `semver` vergleichen. Labels
@@ -173,10 +147,6 @@ vorgehaltene Ressource unter `input/resources/Parameters-expansion-manifest.json
 mit der id `mii-param-lungenfunktion-manifest` und wird aus `sushi-config.yaml`
 über `cqf-expansionParameters`, `path-expansion-params` und `pin-manifest`
 referenziert.
-
-<!-- TODO:REVIEW (Gate A) Das Manifest pinnt SNOMED CT 20250701, der Modul-Alias
-     in input/fsh/Aliase.fsh dagegen 20240701. Siehe den Hinweis auf der Seite
-     Value Sets. -->
 
 #### Bezug zu FAIR
 

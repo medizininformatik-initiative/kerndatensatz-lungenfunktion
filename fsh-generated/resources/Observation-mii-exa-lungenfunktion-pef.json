@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-pef",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
     ]
   },
   "category": [
@@ -14,6 +14,55 @@
           "system": "http://terminology.hl7.org/CodeSystem/observation-category"
         }
       ]
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "1078210003",
+            "system": "http://snomed.info/sct",
+            "display": "Z-score calculation technique (qualifier value)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": -4.1,
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "313192007",
+            "system": "http://snomed.info/sct",
+            "display": "Expected peak expiratory flow rate (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 8.77,
+        "code": "L/s",
+        "system": "http://unitsofmeasure.org"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "401163005",
+            "system": "http://snomed.info/sct",
+            "display": "Percentage of best ever peak expiratory flow rate (observable entity)"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 44,
+        "code": "%",
+        "system": "http://unitsofmeasure.org"
+      }
     }
   ],
   "partOf": [
@@ -27,7 +76,6 @@
       {
         "code": "18491006",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Peak expiratory flow rate (observable entity)"
       }
     ]
@@ -56,7 +104,6 @@
       {
         "code": "249862003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Sitting upright (finding)"
       }
     ]
@@ -66,58 +113,6 @@
       "low": {
         "value": 6.79,
         "code": "L/s",
-        "system": "http://unitsofmeasure.org"
-      }
-    }
-  ],
-  "component": [
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "313192007",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Expected peak expiratory flow rate (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 8.77,
-        "code": "L/s",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "401163005",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Percentage of best ever peak expiratory flow rate (observable entity)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": 44,
-        "code": "%",
-        "system": "http://unitsofmeasure.org"
-      }
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "code": "1078210003",
-            "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-            "display": "Z-score calculation technique (qualifier value)"
-          }
-        ]
-      },
-      "valueQuantity": {
-        "value": -4.1,
         "system": "http://unitsofmeasure.org"
       }
     }

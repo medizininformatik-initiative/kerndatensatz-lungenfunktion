@@ -1,26 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Default-language (English) page. Ported from kerndatensatz-basis
-     input/pagecontent/metadata.md (branch main) and reduced to what THIS
-     scaffold actually declares in sushi-config.yaml.
-     German mirror: input/translations/de/pagecontent/metadata.md — both files
-     must say the same thing.
-
-     This page is HAND-MAINTAINED. Nothing here is generated: the IG Publisher
-     renders the artifact pages, but it does not write this narrative. Whenever
-     sushi-config.yaml gains or loses a CRMI profile, an artifact-* extension or
-     a manifest parameter, update the tables below in BOTH languages. -->
-<!-- OPTIONAL-PAGE (0..1) — remove this marker when you KEEP the page; remove
-     the page per docs/optional-pages.md when you don't. The convention check
-     (M9) fails a release while this marker is present. -->
-
-<!-- **Optional page (0..1).** The KDS module menu lists this page as *optional* — keep it only when your module's profiles carry the metadata characteristics
- it documents (as, for example, the Base module does). Decide for your module:
- **keep** it — fill it in and delete this banner and the `OPTIONAL-PAGE`
- marker comment (in this file AND the German mirror) — or **remove** it,
- following the per-entry procedure in [`docs/optional-pages.md`](https://github.com/medizininformatik-initiative/kerndatensatz-lungenfunktion/blob/main/docs/optional-pages.md) of this
- repository. A release must not ship with this banner (convention check M9).
-{: .ig-highlight .ig-highlight-grey}-->
-
 This page documents the computable metadata of the **Lungenfunktion (Pulmonary Function)** module.
 The metadata exists so that the artifacts of this guide can be discovered,
 evaluated, validated, cited, governed and reused — by people and by software
@@ -128,7 +105,7 @@ The human-readable version scheme is described on the
 is expressed as CRMI metadata.
 
 The module uses calendar versioning in the SemVer-compatible numeric form
-`YYYY.MINOR.PATCH[-label]`, currently `2027.0.0-ballot`. The calendar year
+`YYYY.MINOR.PATCH[-label]`, currently `2027.0.0`. The calendar year
 serves as the CRMI `<major>` component; `MINOR` and `PATCH` keep their usual
 additive and corrective semantics. Stable versions can therefore be compared
 using the declared `semver` version algorithm. Labels carry pre-release or build
@@ -166,10 +143,6 @@ This module pins its expansion parameters. The manifest ships as a predefined
 resource at `input/resources/Parameters-expansion-manifest.json` with the id
 `mii-param-lungenfunktion-manifest`, referenced from `sushi-config.yaml` via
 `cqf-expansionParameters`, `path-expansion-params` and `pin-manifest`.
-
-<!-- TODO:REVIEW (Gate A) The manifest pins SNOMED CT 20250701, whereas the
-     module's own alias in input/fsh/Aliase.fsh pins 20240701. See the note on
-     the Value Sets page. -->
 
 #### Relationship to FAIR
 

@@ -3,7 +3,7 @@
   "id": "mii-exa-lungenfunktion-lufttemperatur",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
     ]
   },
   "category": [
@@ -22,7 +22,6 @@
       {
         "code": "250825003",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Ambient temperature (observable entity)"
       }
     ]
