@@ -8,6 +8,7 @@ Diese Observation beschreibt die verabreichte Dosis des Provokations-Medikament.
 
 * Refer to this Profil: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
 * Examples for this Profil: [Observation/mii-exa-lungenfunktion-dosis-schwellwert](Observation-mii-exa-lungenfunktion-dosis-schwellwert.md)
+* CapabilityStatements using this Profil: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-dosis-schwellwert.json)
 

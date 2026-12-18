@@ -1,11 +1,11 @@
 MII_IG_Lungenfunktion : Validation Results
 =========================================
 
-err = 3, warn = 549, info = 8068, broken links = 2
+err = 3, warn = 544, info = 8068, broken links = 2
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.lungenfunktion#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion)
  Build Errors : 5 / 67 / 0
- /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement : 0 / 7 / 95
+ /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement : 0 / 2 / 95
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-bodyplethysmographie-befund : 0 / 0 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-diffusion-befund : 0 / 0 / 2
  /home/runner/work/kerndatensatz-lungenfunktion/kerndatensatz-lungenfunktion/fsh-generated/resources/DiagnosticReport-mii-exa-lungenfunktion-provokationstest-befund : 0 / 0 / 2
@@ -319,11 +319,6 @@ WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: Capabil
 INFORMATION: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.extension[8].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.rest[0].resource[2].supportedProfile[0]: A definition could not be found for Canonical URL 'https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-gewicht|2027.0.0-ballot.1'
-WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.rest[0].resource[2].supportedProfile[11]: A definition could not be found for Canonical URL 'https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc|2027.0.0-ballot.1'
-WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.rest[0].resource[2].supportedProfile[12]: A definition could not be found for Canonical URL 'https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl|2027.0.0-ballot.1'
-WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.rest[0].resource[2].supportedProfile[19]: A definition could not be found for Canonical URL 'https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb|2027.0.0-ballot.1'
-WARNING: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.rest[0].resource[2].supportedProfile[23]: A definition could not be found for Canonical URL 'https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis|2027.0.0-ballot.1'
 INFORMATION: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-lungenfunktion-capabilitystatement: CapabilityStatement.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)

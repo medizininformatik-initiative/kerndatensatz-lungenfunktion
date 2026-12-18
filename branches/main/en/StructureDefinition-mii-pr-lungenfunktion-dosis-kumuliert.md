@@ -8,6 +8,7 @@ This Observation represents the administered dose of the provocation agent. It c
 
 * Refer to this Profile: [MII PR Lungenfunktion Provokationstest](StructureDefinition-mii-pr-lungenfunktion-provokationstest.md)
 * Examples for this Profile: [Observation/mii-exa-lungenfunktion-dosis-kumuliert](Observation-mii-exa-lungenfunktion-dosis-kumuliert.md)
+* CapabilityStatements using this Profile: [MII CPS Lungenfunktion CapabilityStatement](CapabilityStatement-mii-cps-lungenfunktion-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.lungenfunktion|current/StructureDefinition/StructureDefinition-mii-pr-lungenfunktion-dosis-kumuliert.json)
 
