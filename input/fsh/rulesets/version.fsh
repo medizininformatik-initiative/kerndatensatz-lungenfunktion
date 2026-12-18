@@ -14,6 +14,12 @@ RuleSet: PR_CS_VS_Version
 //* ^extension[=].valueCoding = $version-algorithm#semver "SemVer"
 * ^extension[http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm].valueCoding = $version-algorithm#semver "SemVer"
 
+RuleSet: SupportProfile (profile, expectation)
+// This rule set must follow a SupportResource rule set, and applies to that resource.
+* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0"
+* rest.resource[=].supportedProfile[=].extension[0].url = $exp
+* rest.resource[=].supportedProfile[=].extension[0].valueCode = {expectation}
+
 // switch version inside Package Source Extension for all resources in this IG
 RuleSet: CRMIPackageSource
 //* meta.extension[+].url = "http://hl7.org/fhir/StructureDefinition/package-source"
