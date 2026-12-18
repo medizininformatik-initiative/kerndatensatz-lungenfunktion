@@ -17,7 +17,7 @@ package "Funktionstest" {
         {field} Observation(sR_tot)
         {field} Observation(sR_eff)
         {field} Observation(sG_tot)
-        {field} Observation(FRCpleth)
+        {field} Observation(FRC)
         {field} Observation(RV)
         {field} Observation(TLC)
         {field} Observation(RV/TLC)
@@ -30,7 +30,6 @@ package "Funktionstest" {
         {field} Observation(FEV)
         {field} Observation(PEF)
         {field} Observation(MEF)
-        {field} Observation(FIV_1)
         {field} Observation(BF)
         {field} Observation(RV)
         {field} Observation(FEV1/FVC)
@@ -45,24 +44,25 @@ package "Funktionstest" {
         {field} Observation(Hb)
         {field} Observation(DLCOc)
         {field} Observation(KCOc)
-        {field} Observation(TA)
         {field} Observation(VC)
         {field} Observation(TLC)
         {field} Observation(FRC)
         {field} Observation(ERV)
         {field} Observation(RV)
-        {field} Observation(RV%TLC)
+        {field} Observation(RV/TLC)
     }
     class Provokationstestung <<DiagnosticReport and Procedure>> {
         {field} Procedure(Provokationstestung)
         {field} DiagnosticReport(Provokationstestung)
-        {field} Observation(Sequenznummer)
-        {field} Observation(Durchführungstyp)
-        {field} Observation(Substanz)
+        {field} MedicationAdministration(Dosisgabe)
+        {field} Medication(Substanz)
         {field} Observation(Kumulierte Dosis)
-        {field} Observation(Dosis)
-        {field} Observation(FEV 1 Wert)
-        {field} Observation(Threshold Dose Wert erreicht)
+        {field} Observation(Schwellwertdosis)
+        {field} Observation(FEV 1)
+        {field} Observation(PEF)
+        {field} Observation(R_tot)
+        {field} Observation(sR_tot)
+        {field} Observation(FRC)
     }
 }
 
@@ -96,6 +96,6 @@ Lungenfunktionstest -- "0..1" Lungenfunktionsmessung
 Lungenfunktionstest -- "0..*" Lungenfunktions_Messergebnis
 Vitalparameter_Körpermaße -[hidden]d- Risikofaktoren
 DemografischeDaten -[hidden]d- Blutgase_arteriell
-Spirometrie -[hidden]d- Diffusion_single_breath
+Spirometrie -[hidden]d- Diffusion
 Bodyplethysmographie -[hidden]d- Provokationstestung
-Lungenfunktionsmessung -[hidden]d- Spirometrie
+Lungenfunktionsmessung -[hidden]d- Bodyplethysmographie
