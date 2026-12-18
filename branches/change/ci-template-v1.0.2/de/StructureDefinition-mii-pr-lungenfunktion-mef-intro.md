@@ -1,1 +1,0 @@
-Diese Observation beschreibt den gemessenen maximalen expiratorischen Fluss. Die Messwerte zu FEF können ebenso mit dieser Ressource abgebildet werden. Achtung: Dabei muss der Unterschied MEF 25% = FEF 75%, MEF 75% = FEF 25%  und MEF 50% = FEF 50% beachtet werden.

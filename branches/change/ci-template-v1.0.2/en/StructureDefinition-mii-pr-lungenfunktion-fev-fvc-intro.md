@@ -1,1 +1,0 @@
-This Observation represents the measured ratio of forced expiratory volume to forced vital capacity. Any variant of this measurement can be represented with this resource using the appropriate code from the value set.

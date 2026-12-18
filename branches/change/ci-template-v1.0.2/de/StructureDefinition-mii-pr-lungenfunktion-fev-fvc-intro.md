@@ -1,1 +1,0 @@
-Diese Observation beschreibt das gemessene Verhältnis von forciertem exspiratorischen Volumen zur forcierten Vitalkapazität. Jegliche Varianten dieses Messwerts können über die passende Codes aus dem Valueset mit dieser Ressource abgebildet werden.
