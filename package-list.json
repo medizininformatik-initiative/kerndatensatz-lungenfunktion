@@ -26,7 +26,7 @@
     "desc" : "MII KDS Modul Lungenfunktion 2027.0.0-ballot"
   }],
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.lungenfunktion",
-  "canonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion",
   "title" : "MII Implementation Guide Lungenfunktion (Pulmonary Function)",
   "category" : "Research",
   "introduction" : "FHIR profiles for representing pulmonary function diagnostics - spirometry, body plethysmography, diffusion capacity and associated environmental parameters - as part of the MII core dataset."
