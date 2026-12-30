@@ -1,0 +1,88 @@
+# Änderungshistorie - MII IG Kerndatensatz-Modul Lungenfunktion v2027.0.0
+
+## Änderungshistorie
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
+Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des Moduls **Lungenfunktion (Pulmonary Function)** fest, die neueste Version zuerst. Sie folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem KDS-CalVer-Schema, das die Seite [Versionierung](version-history.md) beschreibt.
+
+Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach Kategorien gruppierten Änderungen:
+
+* **Hinzugefügt** — neue Profile, Extensions, ValueSets, Suchparameter, Seiten.
+* **Geändert** — geänderte Einschränkungen, Bindings, Hinweise oder Dokumentation.
+* **Abgekündigt** — Artefakte, die noch existieren, aber nicht mehr genutzt werden sollen.
+* **Entfernt** — zurückgezogene Artefakte.
+* **Behoben** — Korrekturen von Fehlern.
+* **Sicherheit** — Änderungen mit Auswirkung auf Sicherheit oder Datenschutz.
+
+Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue oder einen Pull-Request zurück, wird darauf verlinkt.
+
+-------
+
+### Version 2027.0.0
+
+**Datum:** 2026-12-18
+
+* **Geändert** **Breaking** "/ext/" aus URLs entfernt
+* **Geändert** **Breaking** CPS-URL an Namenskonventionen angepasst
+* **Geändert** **Breaking** Hb-Profil aus dem KDS Labor
+* **Geändert** **Breaking** Typo in der URL von Observation_RV_TLC
+* **Geändert** **Breaking** LM-URL an Namenskonventionen angepasst
+* **Geändert** **Breaking** Dosisrepresentation auf zwei Profile aufgeteilt
+* **Geändert** **Breaking** Slicing "percentPredicted" in Prozentprofilen gelöscht
+* **Geändert** Keine Einschränkung von Observation.partOf
+* **Behoben** URL Suchparameter
+* **Behoben** IDs in Beispielen
+* **Behoben** Beispiele passend zu Profilen
+* **Behoben** Lizenz in Umgebungsvariablen eingefügt
+* **Behoben** Typo in ValueSet SCT Procedure
+* **Behoben** UCUM Einheiten in BF, sG und Hb
+* **Behoben** Slicing-system zu SNOMED CT ohne Version geändert
+* **Behoben** Slicing-rules angepasst für Validierung
+* **Behoben** Slicing-pattern geändert auf "isActive" in Methacholine Medication
+* **Behoben** Slicing-pattern in jeder Observation.component angepasst
+* **Behoben** Slicing-pattern in jeder Observation.code angepasst
+* **Behoben** Typo in Provocationsmessung.code
+* **Behoben** experimental-Tag in Profilen hinzugefügt
+* **Behoben** Mapping im LogicalModel angepasst
+* **Behoben** Codes in Beispielen angepasst
+* **Hinzugefügt** CRMI zu allen Ressourcen hinzugefügt
+* **Hinzugefügt** VS SCT Findings um Respiratorische Messungen ergänzt
+* **Hinzugefügt** BF-Beispiel in Bodyplethysmographiebefund eingefügt
+* **Entfernt** ValueSet für DiagnosticReport.code aufgrund fehlender Codes entfernt
+* **Entfernt** alle TODO-codes aus Profilen und Beispielen entfernt
+
+### Version 2027.0.0-ballot.1
+
+**Datum:** 2026-09-15
+
+* **Geändert:** Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
+
+### Version 2027.0.0-ballot
+
+**Datum:** 2026-09-15
+
+* **Geändert** Merge License-pages and allign ValueSets to ist
+
+### Version 2027.0.0-ballot.rc2
+
+**Datum:** 2026-09-09
+
+* **Hinzugefügt** Patient- und Encounter-Beispile Ressourcen
+* **Geändert** Nested Slicings in Observation.component umgezogen
+* **Behoben** Typofixes in Beispielen und in Ressourcenbeschreibungen
+* **Geändert** Observation.component.value in component-Slicings eingeordnet
+* **Geändert** SCT-Version auf 2026-07-01 gesetzt
+* **Geändert** Zusammenfügen von separate Aliases-Seite und Anpassung der Ressourcen
+* **Geändert** Umbenennung Residualvolumen Ressource von RVL zu RV
+* **Geändert** Umbenennung Reservevolumen Ressource von RV zu IRV_ERV
+
+### Version 2027.0.0-ballot.rc1
+
+**Datum:** 2026-09-01
+
+#### Hinzugefügt
+
+* Erstveröffentlichung des Moduls **Lungenfunktion** — Profile, ValueSets, das logische Modell, das CapabilityStatement sowie die Beispielinstanzen für Spirometrie, Bodyplethysmographie, Diffusionsmessung und Broncho-Provokationstestung.
+* Erste Ausgabe dieses Implementierungsleitfadens auf dem MII-KDS-Modul-Template (zweisprachig: Englisch als Standardsprache, Deutsch als Übersetzung).
+

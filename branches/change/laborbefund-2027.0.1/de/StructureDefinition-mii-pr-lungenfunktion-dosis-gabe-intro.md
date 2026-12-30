@@ -1,0 +1,1 @@
+Diese MedicationAdministration beschreibt die Verabreichung des Provokations-Medikament.
